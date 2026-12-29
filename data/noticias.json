@@ -1,0 +1,1052 @@
+{
+ "atualizadoEm": "2026-12-29T12:19:00-03:00",
+ "manchete": "cbs-ibs-marco",
+ "categorias": [
+  [
+   "tributos",
+   "Tributos"
+  ],
+  [
+   "reforma",
+   "Reforma Tributária"
+  ],
+  [
+   "trabalho",
+   "Trabalho e DP"
+  ],
+  [
+   "empresas",
+   "Empresas e Legalização"
+  ],
+  [
+   "mei",
+   "MEI e Simples"
+  ],
+  [
+   "irpf",
+   "Pessoa Física/IRPF"
+  ],
+  [
+   "economia",
+   "Economia"
+  ],
+  [
+   "cidade",
+   "Minha Cidade"
+  ]
+ ],
+ "perfis": [
+  [
+   "empresario",
+   "Empresário"
+  ],
+  [
+   "mei",
+   "MEI"
+  ],
+  [
+   "funcionario",
+   "Funcionário"
+  ],
+  [
+   "pessoa",
+   "Pessoa física"
+  ]
+ ],
+ "municipios": {
+  "SP": [
+   {
+    "nome": "Alvinlândia",
+    "site": "https://www.alvinlandia.sp.gov.br/"
+   },
+   {
+    "nome": "Araçatuba",
+    "site": "https://aracatuba.sp.gov.br/"
+   },
+   {
+    "nome": "Araraquara",
+    "site": "https://www.araraquara.sp.gov.br/"
+   },
+   {
+    "nome": "Assis",
+    "site": "https://www.assis.sp.gov.br/"
+   },
+   {
+    "nome": "Campinas",
+    "site": "https://campinas.sp.gov.br/"
+   },
+   {
+    "nome": "Carapicuíba",
+    "site": "http://www.carapicuiba.sp.gov.br/"
+   },
+   {
+    "nome": "Echaporã",
+    "site": "https://www.echapora.sp.gov.br/"
+   },
+   {
+    "nome": "Espírito Santo do Pinhal",
+    "site": "https://www.pinhal.sp.gov.br/"
+   },
+   {
+    "nome": "Garça",
+    "site": "https://www.garca.sp.gov.br/"
+   },
+   {
+    "nome": "Iacri",
+    "site": "https://www.iacri.sp.gov.br/"
+   },
+   {
+    "nome": "Itupeva",
+    "site": "https://www.itupeva.sp.gov.br/"
+   },
+   {
+    "nome": "Jundiaí",
+    "site": "https://jundiai.sp.gov.br/"
+   },
+   {
+    "nome": "Lençóis Paulista",
+    "site": "https://www.lencoispaulista.sp.gov.br/"
+   },
+   {
+    "nome": "Lins",
+    "site": "https://www.lins.sp.gov.br/"
+   },
+   {
+    "nome": "Marília",
+    "site": "https://www.marilia.sp.gov.br/"
+   },
+   {
+    "nome": "Mogi Guaçu",
+    "site": "https://www.mogiguacu.sp.gov.br/"
+   },
+   {
+    "nome": "Mogi Mirim",
+    "site": "https://www.mogimirim.sp.gov.br/"
+   },
+   {
+    "nome": "Oriente",
+    "site": "https://www.oriente.sp.gov.br/"
+   },
+   {
+    "nome": "Ourinhos",
+    "site": "https://www.ourinhos.sp.gov.br/"
+   },
+   {
+    "nome": "Pirassununga",
+    "site": "https://www.pirassununga.sp.gov.br/"
+   },
+   {
+    "nome": "Pompéia",
+    "site": "https://www.pompeia.sp.gov.br/"
+   },
+   {
+    "nome": "Presidente Prudente",
+    "site": "https://www.presidenteprudente.sp.gov.br/"
+   },
+   {
+    "nome": "Santana de Parnaíba",
+    "site": "https://www.santanadeparnaiba.sp.gov.br/"
+   },
+   {
+    "nome": "São Caetano do Sul",
+    "site": "https://www.saocaetanodosul.sp.gov.br/"
+   },
+   {
+    "nome": "São João da Boa Vista",
+    "site": "https://www.saojoao.sp.gov.br/"
+   },
+   {
+    "nome": "São José do Rio Preto",
+    "site": "https://www.riopreto.sp.gov.br/"
+   },
+   {
+    "nome": "São Paulo",
+    "site": "https://prefeitura.sp.gov.br/"
+   },
+   {
+    "nome": "Suzano",
+    "site": "https://suzano.sp.gov.br/"
+   },
+   {
+    "nome": "Valinhos",
+    "site": "https://www.valinhos.sp.gov.br/"
+   },
+   {
+    "nome": "Várzea Paulista",
+    "site": "https://www.varzeapaulista.sp.gov.br/"
+   }
+  ],
+  "AM": [
+   {
+    "nome": "Manaus",
+    "site": "https://www.manaus.am.gov.br/"
+   }
+  ],
+  "MG": [
+   {
+    "nome": "Uberlândia",
+    "site": "https://www.uberlandia.mg.gov.br/"
+   }
+  ],
+  "PR": [
+   {
+    "nome": "Curitiba",
+    "site": "https://www.curitiba.pr.gov.br/"
+   }
+  ],
+  "RO": [
+   {
+    "nome": "Mirante da Serra",
+    "site": "https://www.mirantedaserra.ro.gov.br/"
+   }
+  ],
+  "RR": [
+   {
+    "nome": "Boa Vista",
+    "site": "https://boavista.rr.gov.br/"
+   }
+  ]
+ },
+ "agenda": {
+  "aviso": "ICMS e ISS não aparecem porque os prazos de janeiro de 2027 ainda não foram confirmados em fonte oficial. Eles variam conforme a atividade e o município. Fale com o escritório.",
+  "itens": [
+   {
+    "data": "2027-01-01",
+    "ate": null,
+    "titulo": "Novas alíquotas no destaque de CBS e IBS",
+    "texto": "10,4% e 0,1% na nota de quem já é obrigado. É teste, sem pagamento.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": true
+   },
+   {
+    "data": "2027-01-11",
+    "ate": "2027-01-22",
+    "titulo": "IPVA de São Paulo",
+    "texto": "Cota única com 3% de desconto ou primeira parcela, pelo final da placa.",
+    "esfera": "Estadual",
+    "orgao": "Sefaz-SP",
+    "url": "https://www.sfp.sp.gov.br/sefaz/noticias/calendarioipva",
+    "perfis": [
+     "empresario",
+     "pessoa"
+    ],
+    "uf": "SP",
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-12",
+    "ate": "2027-01-18",
+    "titulo": "IPVA do Paraná",
+    "texto": "Cota única com 6% de desconto ou primeira parcela, pelo final da placa.",
+    "esfera": "Estadual",
+    "orgao": "Fazenda do Paraná",
+    "url": "https://www.fazenda.pr.gov.br/Noticia/Estado-divulga-calendario-de-vencimentos-do-IPVA-2027-confira-datas",
+    "perfis": [
+     "empresario",
+     "pessoa"
+    ],
+    "uf": "PR",
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-15",
+    "ate": null,
+    "titulo": "IPTU de Marília: primeira parcela",
+    "texto": "Para quem escolheu pagar em 12 vezes.",
+    "esfera": "Municipal",
+    "orgao": "Prefeitura de Marília",
+    "url": "https://www.marilia.sp.gov.br/portal/noticias/0/3/17943/iptu-2027-ja-pode-ser-consultado-no-site-da-prefeitura-de-marilia",
+    "perfis": [
+     "empresario",
+     "pessoa"
+    ],
+    "uf": "SP",
+    "municipio": "Marília",
+    "inicio": false
+   },
+   {
+    "data": "2027-01-20",
+    "ate": null,
+    "titulo": "DAS do MEI",
+    "texto": "Guia mensal referente a dezembro.",
+    "esfera": "Federal",
+    "orgao": "Resolução CGSN nº 140/2018, art. 40",
+    "url": "http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=92278",
+    "perfis": [
+     "mei"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-20",
+    "ate": null,
+    "titulo": "DAS do Simples Nacional",
+    "texto": "Guia referente a dezembro.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-20",
+    "ate": null,
+    "titulo": "FGTS",
+    "texto": "Depósito referente à folha de dezembro, pelo FGTS Digital.",
+    "esfera": "Federal",
+    "orgao": "Ministério do Trabalho e Emprego",
+    "url": "https://www.gov.br/pt-br/servicos/emissao-de-guia-para-recolhimento-do-fgts-atraves-do-fgts-digital",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-20",
+    "ate": null,
+    "titulo": "INSS sobre a folha",
+    "texto": "Contribuições da empresa e dos empregados, declaradas na DCTFWeb.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-20",
+    "ate": null,
+    "titulo": "Imposto de renda na fonte",
+    "texto": "Salários, serviços e aluguéis pagos a pessoa física em dezembro.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-20",
+    "ate": null,
+    "titulo": "Retenção de PIS, Cofins e CSLL",
+    "texto": "Sobre serviços pagos a outras empresas.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-02-15",
+    "ate": null,
+    "titulo": "IPTU de Marília: cota única",
+    "texto": "Pagamento integral com 7% de desconto.",
+    "esfera": "Municipal",
+    "orgao": "Prefeitura de Marília",
+    "url": "https://www.marilia.sp.gov.br/portal/noticias/0/3/17943/iptu-2027-ja-pode-ser-consultado-no-site-da-prefeitura-de-marilia",
+    "perfis": [
+     "empresario",
+     "pessoa"
+    ],
+    "uf": "SP",
+    "municipio": "Marília",
+    "inicio": false
+   },
+   {
+    "data": "2027-03-01",
+    "ate": null,
+    "titulo": "Início da cobrança da CBS e das novas alíquotas do IBS",
+    "texto": "Data mantida enquanto valer a decisão do STF.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": true
+   }
+  ]
+ },
+ "noticias": [
+  {
+   "id": "cbs-ibs-marco",
+   "titulo": "Cobrança da CBS e das novas alíquotas do IBS fica para 1º de março",
+   "resumo": "PIS, Cofins e IPI continuam até 28 de fevereiro. O Plenário do STF ainda vai julgar o acordo que adiou a cobrança.",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "A decisão que adiou a cobrança já produz efeitos, mas falta o julgamento no Plenário do STF.",
+   "publicado": "2026-12-23",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "A cobrança dos novos tributos passou de 1º de janeiro para 1º de março de 2027.",
+    "quem": "Empresas que vendem produtos ou prestam serviços.",
+    "fazer": "Manter PIS e Cofins no caixa de janeiro e fevereiro e atualizar o sistema de notas.",
+    "prazo": "1º/03/2027: início da cobrança."
+   },
+   "entenda": [
+    "Um acordo entre a União, o Comitê Gestor do IBS e confederações de empresas adiou por dois meses a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo.",
+    "A nota fiscal muda antes. A partir de 1º de janeiro, quem já é obrigado a destacar CBS e IBS usa as alíquotas de 10,4% e 0,1%, com as reduções cabíveis. Até 28 de fevereiro, esse destaque é teste, sem pagamento.",
+    "Quem está no Simples Nacional e recolhe tudo na guia única não precisa mudar nada até 28 de fevereiro."
+   ],
+   "jaVale": [
+    "PIS, Cofins, IPI e IOF-Seguros cobrados normalmente até 28 de fevereiro.",
+    "Destaque de CBS e IBS na nota, como teste, para quem já é obrigado.",
+    "A decisão do relator, de 21 de dezembro, com efeito para todos."
+   ],
+   "depende": [
+    "O julgamento do acordo no Plenário. O ministro Flávio Dino pediu destaque, e a votação virtual parou em 22 de dezembro.",
+    "Se o Plenário não confirmar o acordo, a data de 1º de março pode mudar."
+   ],
+   "oQueFazer": [
+    "Confirme com o fornecedor do sistema se as alíquotas de 2027 estão atualizadas.",
+    "Mantenha PIS e Cofins de janeiro e fevereiro no planejamento de caixa.",
+    "Use os dois meses para revisar cadastros de produtos, serviços e clientes."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Emenda Constitucional nº 132, de 20/12/2023, art. 2º (ADCT, art. 126)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
+     "detalhe": "Traz as mudanças previstas a partir de 2027."
+    },
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, arts. 1º, 62, 344 e 347",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Cria o IBS e a CBS, trata da nota de serviço nacional e fixa as regras de alíquota para 2027 e 2028."
+    },
+    {
+     "texto": "Lei Complementar nº 227, de 13/01/2026, arts. 1º, 2º e 174",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+     "detalhe": "Cria o Comitê Gestor do IBS e altera a Lei Complementar nº 214/2025."
+    },
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026, art. 1º",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+     "detalhe": "Muda o cronograma dos documentos fiscais."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [
+    {
+     "texto": "STF: andamento da ADI 8.053",
+     "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7761308",
+     "detalhe": null
+    },
+    {
+     "texto": "STF: o que diz o acordo",
+     "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/",
+     "detalhe": null
+    },
+    {
+     "texto": "PGFN: nota sobre a decisão",
+     "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal e Comitê Gestor do IBS",
+    "titulo": "Comunicado conjunto sobre o adiamento",
+    "url": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "salario-minimo-2027",
+   "titulo": "Salário mínimo passa a R$ 1.743,00 em 1º de janeiro",
+   "resumo": "O dia vale R$ 58,10. A hora muda duas vezes em 2027, por causa da redução da jornada.",
+   "categorias": [
+    "trabalho",
+    "economia"
+   ],
+   "perfis": [
+    "empresario",
+    "mei",
+    "funcionario",
+    "pessoa"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Vale a partir de 1º/01/2027.",
+   "publicado": "2026-12-23",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "O salário mínimo sobe para R$ 1.743,00 por mês.",
+    "quem": "Quem recebe ou paga o mínimo, aposentados e o MEI.",
+    "fazer": "Empresas: atualizar a folha de janeiro. Trabalhadores: conferir o holerite.",
+    "prazo": "Vale a partir de 1º/01/2027."
+   },
+   "entenda": [
+    "O valor por dia passa a R$ 58,10.",
+    "A hora vale R$ 8,30 a partir de 1º de janeiro, com divisor 210, e R$ 8,72 a partir de 16 de dezembro de 2027, com divisor 200. O divisor é o número de horas usado para transformar o salário do mês em valor por hora."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Atualize a folha a partir da competência de janeiro.",
+    "Compare com o piso da categoria e com o piso estadual, quando houver. Se forem maiores, são eles que valem.",
+    "Refaça o cálculo da hora extra."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Decreto nº 13.219, de 23/12/2026, arts. 1º e 2º",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm",
+     "detalhe": "Valores por mês, dia e hora, e início da vigência."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Presidência da República",
+    "titulo": "Decreto nº 13.219/2026 (DOU de 23/12/2026, edição extra)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "jornada-42-horas",
+   "titulo": "STF mantém jornada de 42 horas e dois dias de descanso",
+   "resumo": "A regra vale desde 16 de dezembro, sem corte de salário. Em dezembro de 2027, o limite cai para 40 horas.",
+   "categorias": [
+    "trabalho"
+   ],
+   "perfis": [
+    "empresario",
+    "mei",
+    "funcionario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "O STF concluiu em 15/12/2026 o julgamento que manteve a data de início.",
+   "publicado": "2026-12-15",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "O limite semanal caiu de 44 para 42 horas, com dois dias de descanso pagos.",
+    "quem": "Empresas com empregados e trabalhadores com carteira assinada.",
+    "fazer": "Rever escalas, controle de ponto e acordos coletivos.",
+    "prazo": "Vale desde 16/12/2026. Limite de 40 horas a partir de 16/12/2027."
+   },
+   "entenda": [
+    "O salário não pode ser reduzido, nem o piso da categoria.",
+    "As 42 horas podem ser divididas em cinco dias de 8 horas e 24 minutos. Até 15 de dezembro de 2027, segundo o STF, os 24 minutos além da oitava hora não geram hora extra automaticamente.",
+    "Como regra geral, os dois descansos são na mesma semana, um deles de preferência no domingo. Adiar a folga é exceção e depende de acordo ou convenção coletiva.",
+    "Empresas e sindicatos têm 90 dias, contados de 16 de dezembro, para renegociar o que for preciso nos acordos."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Revise escalas e controle de ponto.",
+    "Confira com o sindicato se a convenção coletiva foi atualizada.",
+    "Planeje desde já a segunda etapa, de 40 horas."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Constituição Federal, art. 7º, XIII e XV, na redação da Emenda Constitucional nº 141, de 16/10/2026",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+     "detalhe": "A transição está no art. 6º da emenda; a proteção do salário, no art. 2º."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Supremo Tribunal Federal",
+    "titulo": "STF decide que escala 5x2 começa a valer em 16 de dezembro",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-manter-inicio-da-jornada-5x2-nesta-quarta-feira-16/"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "mei-limite-110-mil",
+   "titulo": "MEI poderá faturar até R$ 110 mil em 2027 e ter dois empregados",
+   "resumo": "A lei também perdoa dívidas do INSS do MEI com a União, mas o atraso das próximas guias pode cancelar o benefício.",
+   "categorias": [
+    "mei"
+   ],
+   "perfis": [
+    "mei"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Efeitos a partir de 1º/01/2027. O limite de R$ 140 mil vale a partir de 2028.",
+   "publicado": "2026-10-21",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "O limite anual sobe de R$ 81 mil para R$ 110 mil, e o MEI pode ter dois empregados.",
+    "quem": "Quem é MEI, quem está perto do limite e quem deve guias antigas.",
+    "fazer": "Somar o faturamento de 2026 e pagar em dia as próximas guias.",
+    "prazo": "1º/01/2027: novo limite."
+   },
+   "entenda": [
+    "Quem abrir o MEI durante 2027 usa R$ 9.166,67 por mês de atividade.",
+    "Os empregados devem receber um salário mínimo ou o piso da categoria.",
+    "O perdão alcança a contribuição ao INSS do MEI devida à União até 13 de outubro de 2026, com juros e multas. O texto não trata de ISS nem de ICMS.",
+    "Para manter o perdão, é preciso pagar em dia as guias que vencem nos seis meses seguintes à entrada em vigor da lei."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Some o faturamento de 2026. O limite deste ano ainda é de R$ 81 mil.",
+    "Pague em dia as próximas guias.",
+    "Se discute a dívida na Justiça, procure orientação: a baixa depende de pedido e de desistência da ação."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 238, de 21/10/2026, arts. 1º, 2º, 5º, 6º e 10",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+     "detalhe": "Limites, empregados, perdão de dívidas e datas de início."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Presidência da República",
+    "titulo": "Lei Complementar nº 238/2026 (DOU de 21/10/2026, edição extra)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "nfse-nacional-simples",
+   "titulo": "Prestador do Simples deve emitir nota de serviço só pelo Emissor Nacional",
+   "resumo": "A regra vale desde 1º de novembro para micro e pequenas empresas. CBS e IBS entram na nota do Simples em março.",
+   "categorias": [
+    "empresas",
+    "mei",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "",
+   "publicado": "2026-08-10",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "A nota de serviço do Simples passou a sair só pelo Emissor Nacional.",
+    "quem": "Micro e pequenas empresas do Simples que prestam serviços.",
+    "fazer": "Confirmar o acesso ao emissor e a integração do sistema.",
+    "prazo": "Obrigatório desde 1º/11/2026."
+   },
+   "entenda": [
+    "A emissão é feita na página do Emissor Nacional ou pela integração com o sistema da empresa.",
+    "A regra também alcança a empresa que aguarda resposta sobre a opção pelo Simples.",
+    "CBS e IBS: para quem recolhe tudo na guia do Simples, a obrigação nos documentos fiscais começa em 1º de março de 2027."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Confirme se a migração do emissor da prefeitura foi concluída.",
+    "Peça ao fornecedor do sistema a integração com o padrão nacional.",
+    "Guarde os arquivos das notas emitidas no sistema antigo."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Resolução CGSN nº 191, de 04/08/2026, arts. 1º e 3º",
+     "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=152781",
+     "detalhe": "Altera o art. 59 da Resolução CGSN nº 140/2018."
+    },
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026, art. 1º",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+     "detalhe": "Início em 1º/03/2027 para o Simples fora do regime regular."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [
+    {
+     "texto": "Receita Federal: explicação da mudança",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/simples-nacional-nfs-e-nacional-sera-obrigatoria-para-me-e-epp-a-partir-de-1o-de-novembro-de-2026",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Resolução CGSN nº 191/2026 (DOU de 10/08/2026)",
+    "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=152781"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "ir-isencao-5-mil",
+   "titulo": "Isenção do Imposto de Renda até R$ 5 mil chega à declaração de 2027",
+   "resumo": "Quem ganhou até R$ 7.350 por mês em 2026 teve redução do imposto. Sócios também precisam olhar os lucros recebidos.",
+   "categorias": [
+    "irpf"
+   ],
+   "perfis": [
+    "pessoa",
+    "funcionario",
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale para rendimentos recebidos desde janeiro de 2026.",
+   "publicado": "2025-11-26",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "Imposto zero para renda tributável de até R$ 5 mil por mês e redução até R$ 7.350.",
+    "quem": "Trabalhadores, aposentados, autônomos e sócios de empresas.",
+    "fazer": "Separar os comprovantes de 2026.",
+    "prazo": "As datas de entrega de 2027 ainda não foram localizadas em fonte oficial."
+   },
+   "entenda": [
+    "No ajuste anual, a redução zera o imposto de quem teve até R$ 60 mil de rendimentos tributáveis no ano. Entre R$ 60 mil e R$ 88,2 mil, ela diminui aos poucos.",
+    "Lucros: quando a mesma empresa paga mais de R$ 50 mil no mês à mesma pessoa, há retenção de 10% sobre o total. Ficam fora os lucros apurados até 2025 cuja distribuição foi aprovada até 31 de dezembro de 2025, nas condições da lei.",
+    "Quem somou mais de R$ 600 mil de rendimentos em 2026 pode ter imposto mínimo a calcular na declaração."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Separe informes de rendimentos, recibos médicos e comprovantes de escola.",
+    "Se teve mais de uma fonte de renda, considere imposto a pagar no ajuste.",
+    "Sócios: confira se houve mês com mais de R$ 50 mil em lucros."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei nº 15.270, de 26/11/2025, art. 2º",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+     "detalhe": "Inclui os arts. 3º-A, 6º-A, 11-A e 16-A na Lei nº 9.250/1995."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Tributação de 2026: tabelas do IRPF",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "selic-1375",
+   "titulo": "Banco Central mantém a Selic em 13,75% ao ano",
+   "resumo": "A decisão saiu na reunião de 8 e 9 de dezembro. Crédito ligado à taxa básica segue caro.",
+   "categorias": [
+    "economia"
+   ],
+   "perfis": [
+    "empresario",
+    "pessoa"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale até a próxima decisão do Copom.",
+   "publicado": "2026-12-09",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "A taxa básica de juros ficou em 13,75% ao ano.",
+    "quem": "Empresas com crédito e pessoas com financiamento ou aplicações.",
+    "fazer": "Comparar o custo total antes de contratar ou renovar crédito.",
+    "prazo": "Sem prazo a cumprir."
+   },
+   "entenda": [
+    "A decisão foi tomada na 283ª reunião do Comitê de Política Monetária (Copom), do Banco Central.",
+    "A Selic é a taxa básica da economia e serve de referência para empréstimos e aplicações."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Compare o custo total antes de renovar capital de giro.",
+    "Confira se o seu contrato acompanha a Selic ou tem taxa fixa."
+   ],
+   "baseLegal": [],
+   "baseNota": "Esta notícia trata de uma decisão do Copom, e não de uma lei. O registro oficial está na fonte abaixo.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Banco Central do Brasil",
+    "titulo": "Relatório de Política Monetária, dezembro de 2026, páginas 7 e 8",
+    "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "ipva-sp-2027",
+   "titulo": "IPVA 2027 em São Paulo tem 3% de desconto em janeiro",
+   "resumo": "Os vencimentos vão de 11 a 22 de janeiro, pelo final da placa. O parcelamento chega a cinco vezes.",
+   "categorias": [
+    "cidade",
+    "irpf",
+    "tributos"
+   ],
+   "perfis": [
+    "pessoa",
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Calendário de 2027.",
+   "publicado": "2026-11-09",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "Saiu o calendário do IPVA 2027 de São Paulo.",
+    "quem": "Donos de veículos usados registrados no estado.",
+    "fazer": "Escolher entre pagar em janeiro com desconto ou parcelar.",
+    "prazo": "De 11 a 22/01/2027, pelo final da placa."
+   },
+   "entenda": [
+    "Datas de janeiro por final da placa: 1, dia 11; 2, dia 12; 3, dia 13; 4, dia 14; 5, dia 15; 6, dia 18; 7, dia 19; 8, dia 20; 9, dia 21; 0, dia 22.",
+    "O pagamento integral em fevereiro não tem desconto. O parcelamento vai de três a cinco vezes, conforme o valor, e começa em janeiro.",
+    "Se uma parcela atrasar, o parcelamento é rompido e o saldo passa a ter multa e juros. Caminhões têm calendário próprio."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Consulte o valor nos canais da Secretaria da Fazenda.",
+    "Compare o desconto de 3% com o rendimento do dinheiro até maio.",
+    "Se parcelar, pague a primeira parcela em dia."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Decreto estadual nº 70.960, de 06/11/2026, arts. 1º a 5º, 9º e 10",
+     "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70960-06.11.2026.html",
+     "detalhe": "Desconto, datas, parcelas e atraso."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Secretaria da Fazenda e Planejamento de São Paulo",
+    "titulo": "Calendário do IPVA 2027",
+    "url": "https://www.sfp.sp.gov.br/sefaz/noticias/calendarioipva"
+   },
+   "uf": "SP",
+   "municipio": null
+  },
+  {
+   "id": "ipva-pr-2027",
+   "titulo": "IPVA 2027 no Paraná tem 6% de desconto à vista",
+   "resumo": "A cota única e a primeira parcela vencem entre 12 e 18 de janeiro, pelo final da placa.",
+   "categorias": [
+    "cidade",
+    "irpf"
+   ],
+   "perfis": [
+    "pessoa",
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Calendário de 2027.",
+   "publicado": "2026-12-07",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "Saiu o calendário do IPVA 2027 do Paraná.",
+    "quem": "Donos de veículos registrados no estado.",
+    "fazer": "Escolher entre cota única com desconto e cinco parcelas.",
+    "prazo": "De 12 a 18/01/2027, pelo final da placa."
+   },
+   "entenda": [
+    "Datas de janeiro por final da placa: 1 e 2, dia 12; 3 e 4, dia 13; 5 e 6, dia 14; 7 e 8, dia 15; 9 e 0, dia 18.",
+    "Quem parcela paga em até cinco vezes, de janeiro a maio, sem o desconto."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Confira o final da placa e anote a data.",
+    "Compare o desconto de 6% com o rendimento do dinheiro até maio."
+   ],
+   "baseLegal": [],
+   "baseNota": "A Secretaria da Fazenda do Paraná não cita o número da norma, e não localizamos o texto oficial.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Secretaria da Fazenda do Paraná",
+    "titulo": "Calendário do IPVA 2027",
+    "url": "https://www.fazenda.pr.gov.br/Noticia/Estado-divulga-calendario-de-vencimentos-do-IPVA-2027-confira-datas"
+   },
+   "uf": "PR",
+   "municipio": null
+  },
+  {
+   "id": "iptu-marilia-2027",
+   "titulo": "IPTU 2027 de Marília tem 7% de desconto na cota única",
+   "resumo": "A cota única vence em 15 de fevereiro. Em 12 vezes, a primeira parcela vence em 15 de janeiro.",
+   "categorias": [
+    "cidade",
+    "irpf",
+    "tributos"
+   ],
+   "perfis": [
+    "pessoa",
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Calendário de 2027.",
+   "publicado": "2026-12-11",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "O IPTU 2027 já pode ser consultado pela internet.",
+    "quem": "Donos e responsáveis por imóveis em Marília.",
+    "fazer": "Conferir o carnê e escolher a forma de pagamento.",
+    "prazo": "15/01/2027: primeira parcela. 15/02/2027: cota única."
+   },
+   "entenda": [
+    "Os carnês começaram a ser entregues pelos Correios em 9 de dezembro.",
+    "Quem paga tudo até 15 de fevereiro tem 7% de desconto. A outra opção são 12 parcelas, com vencimento no dia 15 de cada mês."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Se o carnê não chegar, emita a segunda via e selecione o exercício de 2027.",
+    "Confira os dados do imóvel antes de pagar.",
+    "No aluguel comercial, veja no contrato quem paga o IPTU."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Código Tributário do Município de Marília (Lei Complementar nº 889, de 20/12/2019)",
+     "url": "https://www.marilia.sp.gov.br/portal/leis_decretos/61094",
+     "detalhe": "Página oficial da lei, com o texto para baixar e a lista de alterações."
+    }
+   ],
+   "baseNota": "Não localizamos o ato municipal que fixa o desconto de 7% para 2027. O percentual vem da notícia oficial da Prefeitura.",
+   "apoio": [
+    {
+     "texto": "Segunda via do IPTU",
+     "url": "https://servicos.marilia.sp.gov.br/imovel-2via",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Prefeitura de Marília",
+    "titulo": "IPTU 2027 já pode ser consultado",
+    "url": "https://www.marilia.sp.gov.br/portal/noticias/0/3/17943/iptu-2027-ja-pode-ser-consultado-no-site-da-prefeitura-de-marilia"
+   },
+   "uf": "SP",
+   "municipio": "Marília"
+  },
+  {
+   "id": "nfse-marilia",
+   "titulo": "Em Marília, toda nota de serviço sai pelo Portal Nacional",
+   "resumo": "A mudança alcança todos os prestadores da cidade, e não só os do Simples Nacional.",
+   "categorias": [
+    "cidade",
+    "empresas"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "",
+   "publicado": "2026-10-20",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "O emissor da Prefeitura deu lugar ao Portal Nacional da NFS-e.",
+    "quem": "Todos os prestadores de serviços de Marília que emitem nota.",
+    "fazer": "Garantir o acesso ao Emissor Nacional.",
+    "prazo": "Obrigatório desde 1º/11/2026."
+   },
+   "entenda": [
+    "A Prefeitura informou que a nota de serviço passa a ser emitida exclusivamente pelo Portal Nacional, seja qual for o regime de tributação da empresa.",
+    "Quem usa sistema próprio precisa da integração com o padrão nacional."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Garanta o acesso ao Emissor Nacional e guarde a senha com segurança.",
+    "Confirme com o fornecedor do sistema se a integração funciona."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, art. 62",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Obriga os municípios a autorizar a nota nacional ou compartilhar as notas do emissor próprio."
+    },
+    {
+     "texto": "Resolução CGSN nº 191, de 04/08/2026, art. 1º",
+     "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=152781",
+     "detalhe": "Regra para quem é do Simples Nacional."
+    }
+   ],
+   "baseNota": "Não localizamos o ato municipal que torna o Portal Nacional exclusivo para todos os regimes. Essa parte vem da notícia oficial da Prefeitura.",
+   "apoio": [
+    {
+     "texto": "Emissor Nacional da NFS-e",
+     "url": "https://www.nfse.gov.br/EmissorNacional/Login",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Prefeitura de Marília",
+    "titulo": "Emissão exclusiva pelo Portal Nacional",
+    "url": "https://www.marilia.sp.gov.br/portal/noticias/0/3/17608/marilia-adota-emissao-exclusiva-de-notas-fiscais-de-servicos-pelo-portal-nacional-a-partir-de-novembro"
+   },
+   "uf": "SP",
+   "municipio": "Marília"
+  },
+  {
+   "id": "marilia-ano-novo",
+   "titulo": "Prefeitura de Marília fecha de 31 de dezembro a 3 de janeiro",
+   "resumo": "Secretarias, Ganha Tempo e Procon voltam a atender na segunda-feira, 4 de janeiro.",
+   "categorias": [
+    "cidade",
+    "empresas"
+   ],
+   "perfis": [
+    "empresario",
+    "mei",
+    "pessoa"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "",
+   "publicado": "2026-12-28",
+   "verificado": "2026-12-29",
+   "emDezSegundos": {
+    "mudou": "A Prefeitura não terá atendimento no feriado prolongado.",
+    "quem": "Quem precisa de atendimento presencial.",
+    "fazer": "Resolver pendências até 30 de dezembro ou usar a internet.",
+    "prazo": "Atendimento volta em 04/01/2027."
+   },
+   "entenda": [
+    "Paço Municipal, secretarias, Ganha Tempo e Procon ficam fechados de quinta-feira a domingo.",
+    "As UPAs Norte e Sul funcionam 24 horas. A coleta de lixo para nos dias 1º e 3 de janeiro."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Vá até quarta-feira, 30 de dezembro, ou use os serviços pela internet."
+   ],
+   "baseLegal": [],
+   "baseNota": "A Prefeitura cita o Decreto municipal nº 15.169, publicado em 16/12/2026. Não localizamos o texto do decreto no portal.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Prefeitura de Marília",
+    "titulo": "Abre e fecha no Ano Novo",
+    "url": "https://www.marilia.sp.gov.br/portal/noticias/0/3/18020/servicos-municipais-confira-o-abre-e-fecha-da-prefeitura-durante-o-feriado-de-ano-novo"
+   },
+   "uf": "SP",
+   "municipio": "Marília"
+  }
+ ]
+}
