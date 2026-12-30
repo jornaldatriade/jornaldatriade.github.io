@@ -1,5 +1,14 @@
 # Registro de atualizações
 
+## 30/12/2026, inclusão manual (10:40)
+
+- Notícia nova: **Contadores pedem que o acerto do regime de caixa do Simples passe para fevereiro**
+  - Fonte: Fenacon e CFC, https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/
+  - Ofícios nº 2170 e nº 2171/2026. É pedido, sem decisão.
+  - Base legal da regra em vigor: Resolução CGSN nº 196, de 16/11/2026.
+- Atualizada a notícia do fim do regime de caixa, com a informação do pedido.
+- Fontes a acompanhar em toda atualização: https://fenacon.org.br/noticias/ e https://cfc.org.br
+
 ## 30/12/2026, segunda atualização (08:23)
 
 - Varredura extraordinária da Reforma Tributária e do Simples Nacional: 7 notícias novas, 2 notícias atualizadas, 6 prazos novos e 2 prazos revisados.

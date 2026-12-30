@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T08:23:00-03:00",
+ "atualizadoEm": "2026-12-30T10:40:00-03:00",
  "manchete": "cbs-ibs-marco",
  "categorias": [
   [
@@ -734,6 +734,73 @@
    "municipio": null
   },
   {
+   "id": "simples-regime-caixa-pedido-adiamento",
+   "titulo": "Contadores pedem que o acerto do regime de caixa do Simples passe para fevereiro",
+   "resumo": "É só um pedido de Fenacon e CFC. Por enquanto, a regra continua valendo para dezembro.",
+   "categorias": [
+    "mei",
+    "reforma"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Pedido, sem decisão",
+   "situacaoNota": "Até a data desta verificação, não encontramos resposta oficial a este pedido.",
+   "publicado": "2026-12-29",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Nada ainda. Fenacon e CFC pediram a mudança à Receita Federal e ao Comitê Gestor do IBS.",
+    "quem": "Empresas do Simples que usaram o regime de caixa em 2026.",
+    "fazer": "Seguir a regra atual e levantar o que ainda não foi recebido.",
+    "prazo": "20/01/2027: guia referente a dezembro."
+   },
+   "entenda": [
+    "Regra atual: o que foi vendido até 31 de dezembro de 2026 e ainda não foi recebido entra no cálculo de dezembro.",
+    "O pedido: transferir essa regra para fevereiro de 2027, já que a cobrança da CBS foi adiada para 1º de março.",
+    "As entidades também pedem a reabertura dos prazos de opção e de cancelamento, porque o cancelamento terminou em 20 de dezembro, um dia antes da decisão do adiamento.",
+    "Pedem ainda que as novas tabelas do Simples sejam aplicadas só a partir de março.",
+    "Para a contabilidade: não conte com o adiamento. Prepare a apuração de dezembro pela regra em vigor."
+   ],
+   "jaVale": [
+    "A regra da Resolução CGSN nº 196/2026 para a apuração de dezembro."
+   ],
+   "depende": [
+    "Uma nova norma do Comitê Gestor do Simples Nacional. O pedido, sozinho, não muda prazo nem cálculo."
+   ],
+   "oQueFazer": [
+    "Faça a lista do que está em aberto em 31 de dezembro.",
+    "Reserve dinheiro para a guia de 20 de janeiro.",
+    "Fale com o escritório antes de fechar dezembro."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Resolução CGSN nº 196, de 16/11/2026",
+     "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
+     "detalhe": "Regra em vigor para os valores não recebidos."
+    }
+   ],
+   "baseNota": "O pedido está nos Ofícios nº 2170 e nº 2171/2026, de Fenacon e CFC. Ofício não é norma.",
+   "apoio": [
+    {
+     "texto": "Ofício nº 2170/2026 (Fenacon e CFC)",
+     "url": "https://fenacon.org.br/wp-content/uploads/2026/12/fenacon_cfc_reforma_tributaria_Oficio_N__2170.pdf",
+     "detalhe": null
+    },
+    {
+     "texto": "Ofício nº 2171/2026 (Fenacon e CFC)",
+     "url": "https://fenacon.org.br/wp-content/uploads/2026/12/fenacon_cfc_reforma_tributaria_Oficio_N__2171.pdf",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Fenacon e Conselho Federal de Contabilidade",
+    "titulo": "Pedido de ajustes após o adiamento da Reforma",
+    "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
    "id": "simples-fim-regime-caixa",
    "titulo": "Simples: o que não foi recebido até 31 de dezembro entra na guia de janeiro",
    "resumo": "O regime de caixa acaba em 2027. Quem usava essa opção soma as vendas a receber no cálculo de dezembro.",
@@ -763,7 +830,9 @@
     "Para a contabilidade: é preciso conferir a lista de valores a receber com as notas emitidas e revisar o PGDAS-D de dezembro. A Defis de 2026 deve ser entregue até 31 de março de 2027."
    ],
    "jaVale": [],
-   "depende": [],
+   "depende": [
+    "Fenacon e CFC pediram que o acerto passe para fevereiro de 2027. Não há decisão: a regra atual continua valendo."
+   ],
    "oQueFazer": [
     "Faça a lista de clientes, notas e parcelas em aberto em 31 de dezembro.",
     "Envie a lista ao escritório no início de janeiro.",
@@ -792,6 +861,11 @@
     {
      "texto": "Receita Federal: perguntas e respostas do Simples, item 5.7",
      "url": "https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/perguntaosn.pdf",
+     "detalhe": null
+    },
+    {
+     "texto": "Fenacon: pedido de ajustes após o adiamento",
+     "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/",
      "detalhe": null
     }
    ],
