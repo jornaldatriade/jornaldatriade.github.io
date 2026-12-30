@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T06:45:00-03:00",
+ "atualizadoEm": "2026-12-30T08:23:00-03:00",
  "manchete": "cbs-ibs-marco",
  "categorias": [
   [
@@ -229,10 +229,10 @@
     "data": "2027-01-04",
     "ate": "2027-01-29",
     "titulo": "Opção pelo Simei para 2027",
-    "texto": "Para quem já tem empresa e quer ser MEI. Pendências também até o dia 29.",
+    "texto": "Para quem já tem empresa e para o MEI que faturou de R$ 97.200,01 a R$ 110 mil em 2026.",
     "esfera": "Federal",
-    "orgao": "Fazenda do Paraná",
-    "url": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-orienta-que-opcao-ao-Simei-para-2027-devera-ser-solicitada-entre-4-e-29-de-janeiro",
+    "orgao": "Portal do Simples Nacional",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7",
     "perfis": [
      "mei",
      "empresario"
@@ -341,7 +341,7 @@
     "data": "2027-01-20",
     "ate": null,
     "titulo": "DAS do Simples Nacional",
-    "texto": "Guia referente a dezembro.",
+    "texto": "Guia referente a dezembro. Quem usava o regime de caixa inclui o que ainda não recebeu.",
     "esfera": "Federal",
     "orgao": "Receita Federal",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027",
@@ -422,6 +422,21 @@
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027",
     "perfis": [
      "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-20",
+    "ate": null,
+    "titulo": "Receitas anteriores no Simples",
+    "texto": "Conferir receita e folha de dezembro, para quem entra no Simples em janeiro.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+    "perfis": [
+     "empresario"
     ],
     "uf": null,
     "municipio": null,
@@ -538,6 +553,36 @@
     "inicio": false
    },
    {
+    "data": "2027-02-28",
+    "ate": null,
+    "titulo": "Correção de CBS e IBS nas notas",
+    "texto": "Fim do prazo para corrigir as inconsistências avisadas pelo Fisco.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-02-28",
+    "ate": null,
+    "titulo": "CNPJ de pessoa física",
+    "texto": "Cadastro sem penalidade para quem vai pagar CBS e IBS, como em aluguéis acima do limite.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+    "perfis": [
+     "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
     "data": "2027-03-01",
     "ate": null,
     "titulo": "Início da cobrança da CBS e das novas alíquotas do IBS",
@@ -551,6 +596,51 @@
     "uf": null,
     "municipio": null,
     "inicio": true
+   },
+   {
+    "data": "2027-03-31",
+    "ate": null,
+    "titulo": "Defis de 2026",
+    "texto": "Declaração anual das empresas do Simples Nacional.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-03-31",
+    "ate": null,
+    "titulo": "Exportação: fim da liberação provisória",
+    "texto": "Depois desta data, a suspensão de CBS e IBS depende de pedido aprovado.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-04-30",
+    "ate": null,
+    "titulo": "Primeiro pagamento de CBS e IBS",
+    "texto": "IBS de março e estimativa da CBS de março. A data ainda pode mudar.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
    }
   ]
  },
@@ -644,6 +734,76 @@
    "municipio": null
   },
   {
+   "id": "simples-fim-regime-caixa",
+   "titulo": "Simples: o que não foi recebido até 31 de dezembro entra na guia de janeiro",
+   "resumo": "O regime de caixa acaba em 2027. Quem usava essa opção soma as vendas a receber no cálculo de dezembro.",
+   "categorias": [
+    "mei",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "A regra de transição já vale para o cálculo de dezembro de 2026. O regime de competência vale para todos a partir de 1º/01/2027.",
+   "publicado": "2026-11-24",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Acaba a opção de pagar o Simples só quando o cliente paga. A partir de 2027, conta o mês da venda.",
+    "quem": "Empresas do Simples que usaram o regime de caixa em 2026.",
+    "fazer": "Levantar tudo o que foi vendido até 31/12/2026 e ainda não foi recebido.",
+    "prazo": "20/01/2027: guia referente a dezembro."
+   },
+   "entenda": [
+    "Como era: a empresa podia escolher entre o regime de caixa, em que o imposto acompanha o recebimento, e o de competência, em que acompanha a venda.",
+    "Como fica: só existe o regime de competência. A venda a prazo entra inteira no mês em que é feita, mesmo que o cliente pague depois.",
+    "Na passagem, o que foi vendido até 31 de dezembro de 2026 e ainda não foi recebido entra no cálculo de dezembro. Quando o dinheiro chegar, em 2027, não há novo imposto.",
+    "Exemplo: a empresa vendeu R$ 30 mil em três parcelas e recebeu R$ 10 mil até 31 de dezembro. Os outros R$ 20 mil entram no cálculo de dezembro.",
+    "Efeito no caixa: a guia que vence em 20 de janeiro pode ficar bem maior que o normal. Depois, o imposto pode vencer antes de o cliente pagar.",
+    "Para a contabilidade: é preciso conferir a lista de valores a receber com as notas emitidas e revisar o PGDAS-D de dezembro. A Defis de 2026 deve ser entregue até 31 de março de 2027."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Faça a lista de clientes, notas e parcelas em aberto em 31 de dezembro.",
+    "Envie a lista ao escritório no início de janeiro.",
+    "Reserve dinheiro para a guia de 20 de janeiro.",
+    "Reveja os prazos de pagamento dados aos clientes em 2027."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Resolução CGSN nº 196, de 16/11/2026",
+     "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
+     "detalhe": "Traz a transição para quem usou o regime de caixa em 2026."
+    },
+    {
+     "texto": "Lei Complementar nº 123, de 14/12/2006, art. 18, § 3º",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+     "detalhe": "Base do cálculo mensal sobre a receita."
+    }
+   ],
+   "baseNota": "O conteúdo da resolução foi conferido na notícia oficial da Receita Federal. O texto no Diário Oficial não abriu na data da verificação.",
+   "apoio": [
+    {
+     "texto": "Portal do Simples Nacional: PGDAS-D deixa de pedir a escolha entre caixa e competência",
+     "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=92a6104d-cbde-490c-9aa0-aebcca3d3310",
+     "detalhe": null
+    },
+    {
+     "texto": "Receita Federal: perguntas e respostas do Simples, item 5.7",
+     "url": "https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/perguntaosn.pdf",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Novas regras para o Simples Nacional e para a transição",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
    "id": "esocial-jornada-15-janeiro",
    "titulo": "Empresas têm até 15 de janeiro para informar a nova jornada no eSocial",
    "resumo": "Todos os contratos ativos precisam ser atualizados, até os de quem já folgava dois dias por semana.",
@@ -702,6 +862,202 @@
     "orgao": "eSocial",
     "titulo": "Empregadores devem informar as mudanças até 15 de janeiro",
     "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "aliquotas-cbs-ibs-2027",
+   "titulo": "Saíram as alíquotas de CBS e IBS para 2027, inclusive para setores especiais",
+   "resumo": "A regra geral é de 10,4% e 0,1%. Imóveis, bancos e vendas ao governo têm percentuais próprios.",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale para operações de 1º/01 a 31/12/2027. Até 28/02, o destaque na nota é teste, sem pagamento.",
+   "publicado": "2026-12-29",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "A Receita Federal e o Comitê Gestor fixaram as alíquotas de 2027.",
+    "quem": "Empresas que destacam CBS e IBS na nota fiscal.",
+    "fazer": "Conferir se o sistema de notas usa os percentuais certos.",
+    "prazo": "1º/01/2027 na nota. 1º/03/2027 para a cobrança."
+   },
+   "entenda": [
+    "Regra geral: CBS de 10,4% e IBS de 0,1%, sendo 0,05% do estado e 0,05% do município. As reduções de cada setor são aplicadas sobre esses percentuais.",
+    "Somando os dois tributos: serviços financeiros, 10,85%, ou 8,85% quando também há ISS; operações ligadas ao FGTS, 1%.",
+    "Imóveis, para quem fez a opção pelas regras de transição: incorporação, 2,08% ou 0,53%, conforme o caso; venda de lotes, 3,65%; aluguel, 3,65%.",
+    "Nas vendas a órgãos públicos, autarquias e fundações públicas, as alíquotas caem 39,7%, com algumas exceções.",
+    "Para a contabilidade: o ato manda arredondar as alíquotas reduzidas para três casas decimais. Vale conferir os cadastros de produtos e serviços."
+   ],
+   "jaVale": [
+    "As alíquotas de 2027, usadas no destaque da nota."
+   ],
+   "depende": [
+    "O início em 1º de março vem de decisão que ainda será julgada no Plenário do STF."
+   ],
+   "oQueFazer": [
+    "Peça ao fornecedor do sistema a confirmação das alíquotas de 2027.",
+    "Se vende para órgão público, teste a nota com a redução.",
+    "Se atua com imóveis, confirme com o escritório se a opção de transição foi feita."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026, arts. 2º a 8º",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+     "detalhe": "Fixa as alíquotas de 2027, as reduções e o arredondamento."
+    }
+   ],
+   "baseNota": "O ato cita a Resolução do Senado Federal nº 61/2026, que fixou a alíquota de referência da CBS em 10,5%.",
+   "apoio": [
+    {
+     "texto": "Comunicado conjunto sobre o adiamento",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal e Comitê Gestor do IBS",
+    "titulo": "Ato Conjunto nº 29/2026",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "conformidade-28-fevereiro",
+   "titulo": "Empresas ganham até 28 de fevereiro para corrigir erros de CBS e IBS na nota",
+   "resumo": "O programa que protege quem está se adaptando à Reforma foi estendido por dois meses.",
+   "categorias": [
+    "reforma",
+    "empresas"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale enquanto durar a decisão do STF que adiou a cobrança.",
+   "publicado": "2026-12-29",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "O programa de conformidade de 2026 continua em janeiro e fevereiro de 2027.",
+    "quem": "Empresas que já emitem notas com CBS e IBS.",
+    "fazer": "Corrigir as inconsistências avisadas pelo Fisco.",
+    "prazo": "28/02/2027."
+   },
+   "entenda": [
+    "Como era: a empresa tinha até 31 de dezembro de 2026 para corrigir as inconsistências comunicadas. Como fica: o prazo vai até 28 de fevereiro de 2027.",
+    "Quem ainda tem falhas permanece no programa se cumprir quatro condições: melhorar de forma contínua o preenchimento das notas, responder aos avisos no prazo, corrigir os erros apontados e manter um contador responsável.",
+    "A Receita informou que não haverá responsabilização por erros nesse período para quem cumprir os requisitos.",
+    "Para a contabilidade: a empresa pode indicar o contador em sistema eletrônico para receber as comunicações, com autorização expressa."
+   ],
+   "jaVale": [
+    "O programa e o prazo de correção até 28 de fevereiro."
+   ],
+   "depende": [
+    "Se a decisão do STF deixar de valer, a extensão também cai."
+   ],
+   "oQueFazer": [
+    "Verifique se há avisos na caixa postal eletrônica da empresa.",
+    "Corrija os erros de CBS e IBS nas notas.",
+    "Combine com o escritório quem recebe e responde às comunicações."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 28, de 29/12/2026, arts. 1º e 2º",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+     "detalhe": "Estende o programa e o prazo de correção."
+    },
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026, arts. 2º e 3º",
+     "url": "https://www.cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf",
+     "detalhe": "Traz as condições do programa e o papel do contador."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [
+    {
+     "texto": "Comunicado conjunto sobre o adiamento",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+     "detalhe": null
+    },
+    {
+     "texto": "Programa de conformidade de 2027: proteção para dúvidas de interpretação",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal e Comitê Gestor do IBS",
+    "titulo": "Ato Conjunto nº 28/2026",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "simei-opcao-janeiro",
+   "titulo": "Quem quer ser MEI em 2027 deve pedir a opção de 4 a 29 de janeiro",
+   "resumo": "O prazo vale para quem já tem empresa e para quem faturou de R$ 97.200,01 a R$ 110 mil em 2026.",
+   "categorias": [
+    "mei"
+   ],
+   "perfis": [
+    "mei",
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "O prazo abre em 04/01/2027.",
+   "publicado": "2026-12-18",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "A Receita explicou quem precisa pedir a opção e quem volta a ser MEI de forma automática.",
+    "quem": "Quem já tem empresa e quer ser MEI, e o MEI que passou do limite em 2026.",
+    "fazer": "Consultar pendências e fazer o pedido no Portal do Simples Nacional.",
+    "prazo": "De 04/01 a 29/01/2027."
+   },
+   "entenda": [
+    "O pedido é feito no Portal do Simples Nacional, em Solicitação de Enquadramento no Simei. O resultado final está previsto para 13 de fevereiro.",
+    "A opção é feita no início do ano e vale para o ano inteiro.",
+    "O prazo para optar só pelo Simples Nacional em 2027 já terminou, em 30 de setembro de 2026.",
+    "Passou de R$ 81 mil em 2026 e avisou a Receita? Quem faturou até R$ 97.200 volta a ser MEI de forma automática em 1º de janeiro. Quem faturou de R$ 97.200,01 a R$ 110 mil precisa pedir a opção de 4 a 29 de janeiro.",
+    "Para quem abriu o MEI durante 2026, os limites são proporcionais aos meses de atividade. A orientação não alcança quem passou de R$ 110 mil nem quem foi excluído por outro motivo."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Consulte as pendências logo no início de janeiro.",
+    "Some o faturamento de 2026 e veja em qual faixa você está.",
+    "Faça o pedido e acompanhe o resultado no portal."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 123, de 14/12/2006, art. 18-A, § 5º",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+     "detalhe": "A opção é feita no início do ano e vale para o ano todo."
+    }
+   ],
+   "baseNota": "A orientação cita a Resolução CGSN nº 198/2026 e a Lei Complementar nº 238/2026. O conteúdo foi conferido na notícia do Portal do Simples Nacional.",
+   "apoio": [
+    {
+     "texto": "Receita Federal: opção pelo Simei permanece em janeiro",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/opcao-pelo-simei-permanece-em-janeiro",
+     "detalhe": null
+    },
+    {
+     "texto": "Fazenda do Paraná: passo a passo da opção",
+     "url": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-orienta-que-opcao-ao-Simei-para-2027-devera-ser-solicitada-entre-4-e-29-de-janeiro",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Portal do Simples Nacional",
+    "titulo": "Orientação para MEI que passou do limite em 2026",
+    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7"
    },
    "uf": null,
    "municipio": null
@@ -878,6 +1234,260 @@
    "municipio": null
   },
   {
+   "id": "aluguel-pessoa-fisica-cnpj",
+   "titulo": "Quem aluga quatro imóveis ou mais pode ter de pagar CBS e IBS",
+   "resumo": "A regra alcança a pessoa física que também passou de cerca de R$ 260,5 mil em aluguéis em 2026.",
+   "categorias": [
+    "irpf",
+    "reforma"
+   ],
+   "perfis": [
+    "pessoa"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "A cobrança começa em 1º/03/2027.",
+   "publicado": "2026-12-24",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "A pessoa física com muitos aluguéis passa a ser contribuinte e precisa de CNPJ cadastral.",
+    "quem": "Quem alugou quatro imóveis ou mais e passou do limite de receita em 2026.",
+    "fazer": "Somar os aluguéis de 2026 e contar os imóveis alugados.",
+    "prazo": "28/02/2027: regularizar o cadastro sem penalidade."
+   },
+   "entenda": [
+    "As duas condições precisam acontecer juntas: quatro imóveis ou mais alugados e receita de aluguéis acima do limite. O valor é corrigido pela inflação, e R$ 260,5 mil é a referência de outubro de 2026.",
+    "Quem aluga até três imóveis, ou ficou abaixo do limite, não entra na regra e não precisa de CNPJ por causa do aluguel.",
+    "Também entra durante o próprio ano quem passar de 20% acima do limite, cerca de R$ 312,6 mil, com quatro imóveis ou mais.",
+    "Cada unidade independente conta como um imóvel. Parte em condomínio também conta, com a receita proporcional.",
+    "O CNPJ é só um cadastro. Ele não transforma a pessoa em empresa, e o imposto de renda sobre o aluguel continua."
+   ],
+   "jaVale": [
+    "O cadastro já está aberto."
+   ],
+   "depende": [
+    "O início em 1º de março vem de decisão que ainda será julgada no Plenário do STF."
+   ],
+   "oQueFazer": [
+    "Liste os imóveis alugados em 2026 e o total recebido.",
+    "Se passou das duas condições, fale com o escritório antes de fevereiro.",
+    "Faça o cadastro pelos canais da Receita Federal. É gratuito."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, art. 251, §§ 1º e 2º",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Define quando o aluguel de pessoa física paga CBS e IBS."
+    }
+   ],
+   "baseNota": "O valor do limite vem da cartilha da Receita Federal. O valor oficial atualizado é divulgado pela Receita e pelo Comitê Gestor.",
+   "apoio": [
+    {
+     "texto": "Receita Federal: CNPJ da pessoa física",
+     "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica",
+     "detalhe": null
+    },
+    {
+     "texto": "Comunicado conjunto: cadastro até 28 de fevereiro sem penalidade",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Cartilha sobre locação de imóveis (PDF)",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_locacao_imoveis.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "cbs-ibs-prazos-pagamento",
+   "titulo": "CBS e IBS terão prazo maior para pagamento até outubro de 2027",
+   "resumo": "O valor final vence no segundo mês depois da venda, mas a empresa antecipa uma estimativa no mês seguinte.",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Com a cobrança a partir de março, os primeiros pagamentos ficam para o fim de abril.",
+   "publicado": "2026-12-16",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Os prazos de pagamento de 2027 terão uma fase de adaptação.",
+    "quem": "Empresas que vão pagar CBS e IBS fora da guia única do Simples.",
+    "fazer": "Incluir as novas datas no planejamento de caixa.",
+    "prazo": "Fim de abril de 2027: primeiros pagamentos, referentes a março."
+   },
+   "entenda": [
+    "Vendas de março: o IBS vence no último dia útil de abril. O saldo da CBS vence no último dia útil de maio.",
+    "Vendas de abril e maio: o saldo dos dois tributos vence no último dia útil do segundo mês seguinte. De junho a outubro, vence no dia 15 do segundo mês seguinte.",
+    "Até o último dia útil do mês seguinte à venda, a empresa paga uma estimativa: o imposto das vendas menos os créditos das compras. Quem pagar o total nessa data não precisa calcular a estimativa.",
+    "Se o vencimento cair em dia sem expediente, o pagamento é antecipado para o dia útil anterior.",
+    "Para a contabilidade: serão dois controles por mês, o da estimativa e o do saldo. A importação de bens fica fora dessa regra."
+   ],
+   "jaVale": [
+    "O ato com os prazos de 2027 está publicado."
+   ],
+   "depende": [
+    "O início em 1º de março vem de decisão que ainda será julgada no Plenário do STF.",
+    "O ato foi escrito antes do adiamento, e a Receita avisou que ajustaria normas já publicadas. As datas podem mudar."
+   ],
+   "oQueFazer": [
+    "Projete o caixa de abril a dezembro com as novas datas.",
+    "Organize as notas de compra, que geram os créditos.",
+    "Confirme com o escritório se a empresa vai usar a estimativa ou pagar o total."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 1º a 7º",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+     "detalhe": "Fixa os prazos e o pagamento da estimativa."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [
+    {
+     "texto": "Receita Federal: explicação dos prazos",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal e Comitê Gestor do IBS",
+    "titulo": "Ato Conjunto nº 15/2026",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "credito-pis-cofins-cbs",
+   "titulo": "Crédito de PIS e Cofins poderá ser usado para pagar a CBS",
+   "resumo": "A empresa precisa fazer um pedido antes. Sem ele, o saldo não é aproveitado de forma automática.",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "O uso começa com a cobrança da CBS, em 1º/03/2027.",
+   "publicado": "2026-12-14",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Foi criado o pedido para usar saldos de PIS e Cofins no pagamento da CBS.",
+    "quem": "Empresas com créditos de PIS e Cofins não usados, em geral as do lucro real.",
+    "fazer": "Conferir os saldos e preparar o pedido.",
+    "prazo": "Fazer o pedido antes de usar o crédito."
+   },
+   "entenda": [
+    "O PIS e a Cofins serão substituídos pela CBS. O saldo de crédito que sobrar pode abater a CBS da própria empresa.",
+    "O pedido se chama PUC e é feito no PER/DCOMP. Ele usa os créditos informados na EFD-Contribuições e deve incluir todo o saldo de cada trimestre.",
+    "Depois da aprovação, o abatimento é automático. Se o pedido for negado, a empresa pode contestar.",
+    "A norma trata do saldo de 31 de dezembro de 2026. A Receita informou que os créditos de janeiro e fevereiro de 2027 também poderão ser usados a partir de março.",
+    "Para a contabilidade: revise a EFD-Contribuições antes do pedido, porque erro na escrituração trava o crédito."
+   ],
+   "jaVale": [
+    "O pedido já está regulamentado."
+   ],
+   "depende": [
+    "O início em 1º de março vem de decisão que ainda será julgada no Plenário do STF.",
+    "Falta ver se a norma será ajustada para os créditos de janeiro e fevereiro."
+   ],
+   "oQueFazer": [
+    "Levante os saldos de PIS e Cofins por trimestre.",
+    "Corrija a EFD-Contribuições, se houver diferença.",
+    "Combine com o escritório o melhor momento do pedido."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, art. 378",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Permite o uso dos saldos na transição para a CBS."
+    }
+   ],
+   "baseNota": "O pedido é regulado pela Instrução Normativa RFB nº 2.355, de 04/12/2026. O conteúdo foi conferido na notícia oficial da Receita, que traz o manual.",
+   "apoio": [
+    {
+     "texto": "Comunicado conjunto sobre o adiamento",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Uso de saldos credores de PIS e Cofins na CBS",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "exportacao-suspensao-cbs-ibs",
+   "titulo": "Comercial exportadora certificada compra sem CBS e IBS até 31 de março",
+   "resumo": "Depois dessa data, é preciso ter um pedido aprovado pela Receita Federal.",
+   "categorias": [
+    "reforma",
+    "empresas"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Vale de 1º/01 a 31/12/2027, com fase inicial até 31/03.",
+   "publicado": "2026-12-29",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Saíram as regras para comprar com suspensão de CBS e IBS mercadorias destinadas à exportação.",
+    "quem": "Comerciais exportadoras e indústrias que compram produto agropecuário para exportar.",
+    "fazer": "Conferir os requisitos e fazer o pedido no início de 2027.",
+    "prazo": "31/03/2027: fim da liberação provisória."
+   },
+   "entenda": [
+    "A comercial exportadora com certificação OEA até 31 de dezembro de 2026 fica liberada de 1º de janeiro a 31 de março de 2027, sem pedido. Os outros requisitos serão conferidos depois.",
+    "Entre os requisitos estão patrimônio líquido de pelo menos R$ 1 milhão, regularidade fiscal e escrituração digital.",
+    "A indústria que compra produto agropecuário in natura para exportar não precisa da certificação, mas também não tem liberação automática. Ela precisa de pedido aprovado e de mais de 30% da receita vinda de exportação nos três anos anteriores.",
+    "Se um requisito for descumprido, a liberação é cancelada e os tributos suspensos são cobrados com acréscimos.",
+    "Os pedidos podem ser feitos a partir de 1º de janeiro. Da resposta negativa cabe recurso em dez dias úteis."
+   ],
+   "jaVale": [
+    "As regras de habilitação estão publicadas."
+   ],
+   "depende": [
+    "O início em 1º de março vem de decisão que ainda será julgada no Plenário do STF."
+   ],
+   "oQueFazer": [
+    "Confirme a situação da certificação OEA.",
+    "Regularize pendências federais, estaduais e municipais.",
+    "Faça o pedido com folga antes de 31 de março."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 24, de 22/12/2026, arts. 2º a 9º",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+     "detalhe": "Traz requisitos, pedido, recurso e fase inicial."
+    },
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, art. 82",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Prevê a suspensão na venda para exportação."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Orientação às empresas exportadoras",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
    "id": "jornada-42-horas",
    "titulo": "STF mantém jornada de 42 horas e dois dias de descanso",
    "resumo": "A regra vale desde 16 de dezembro, sem corte de salário. Em dezembro de 2027, o limite cai para 40 horas.",
@@ -930,63 +1540,6 @@
    "municipio": null
   },
   {
-   "id": "simei-opcao-janeiro",
-   "titulo": "Quem quer ser MEI em 2027 deve pedir a opção de 4 a 29 de janeiro",
-   "resumo": "O prazo é para quem já tem empresa e quer entrar no Simei. As pendências também devem ser resolvidas até o dia 29.",
-   "categorias": [
-    "mei"
-   ],
-   "perfis": [
-    "mei",
-    "empresario"
-   ],
-   "situacao": "Publicada com vigência futura",
-   "situacaoNota": "O prazo abre em 04/01/2027.",
-   "publicado": "2026-12-15",
-   "verificado": "2026-12-30",
-   "emDezSegundos": {
-    "mudou": "Está definido o período de opção pelo Simei, o regime do MEI, para 2027.",
-    "quem": "Quem já tem empresa e quer passar a ser MEI em 2027.",
-    "fazer": "Consultar pendências e fazer o pedido no Portal do Simples Nacional.",
-    "prazo": "De 04/01 a 29/01/2027."
-   },
-   "entenda": [
-    "O pedido é feito no Portal do Simples Nacional, em Solicitação de Enquadramento no Simei. O resultado final está previsto para 13 de fevereiro.",
-    "A opção é feita no início do ano e vale para o ano inteiro.",
-    "O prazo para optar só pelo Simples Nacional em 2027 já terminou, em 30 de setembro de 2026.",
-    "A Fazenda do Paraná informa que a receita de 2026 será comparada com o novo limite, de R$ 110 mil. A lei não trata desse ponto de forma expressa. Se você passou de R$ 81 mil em 2026, fale com o escritório antes de pedir."
-   ],
-   "jaVale": [],
-   "depende": [],
-   "oQueFazer": [
-    "Consulte as pendências logo no início de janeiro.",
-    "Some o faturamento de 2026.",
-    "Faça o pedido e acompanhe o resultado no portal."
-   ],
-   "baseLegal": [
-    {
-     "texto": "Lei Complementar nº 123, de 14/12/2006, art. 18-A, § 5º",
-     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
-     "detalhe": "A opção é feita no início do ano e vale para o ano todo."
-    }
-   ],
-   "baseNota": "Os dias 4 e 29 vêm da Fazenda do Paraná. A Receita Federal confirma a opção em janeiro, sem citar os dias.",
-   "apoio": [
-    {
-     "texto": "Receita Federal: opção pelo Simei permanece em janeiro",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/opcao-pelo-simei-permanece-em-janeiro",
-     "detalhe": null
-    }
-   ],
-   "fonte": {
-    "orgao": "Secretaria da Fazenda do Paraná",
-    "titulo": "Opção ao Simei para 2027",
-    "url": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-orienta-que-opcao-ao-Simei-para-2027-devera-ser-solicitada-entre-4-e-29-de-janeiro"
-   },
-   "uf": null,
-   "municipio": null
-  },
-  {
    "id": "mei-limite-110-mil",
    "titulo": "MEI poderá faturar até R$ 110 mil em 2027 e ter dois empregados",
    "resumo": "A lei também perdoa dívidas do INSS do MEI com a União, mas o atraso das próximas guias pode cancelar o benefício.",
@@ -999,7 +1552,7 @@
    "situacao": "Publicada com vigência futura",
    "situacaoNota": "Efeitos a partir de 1º/01/2027. O limite de R$ 140 mil vale a partir de 2028.",
    "publicado": "2026-10-21",
-   "verificado": "2026-12-29",
+   "verificado": "2026-12-30",
    "emDezSegundos": {
     "mudou": "O limite anual sobe de R$ 81 mil para R$ 110 mil, e o MEI pode ter dois empregados.",
     "quem": "Quem é MEI, quem está perto do limite e quem deve guias antigas.",
@@ -1010,7 +1563,8 @@
     "Quem abrir o MEI durante 2027 usa R$ 9.166,67 por mês de atividade.",
     "Os empregados devem receber um salário mínimo ou o piso da categoria.",
     "O perdão alcança a contribuição ao INSS do MEI devida à União até 13 de outubro de 2026, com juros e multas. O texto não trata de ISS nem de ICMS.",
-    "Para manter o perdão, é preciso pagar em dia as guias que vencem nos seis meses seguintes à entrada em vigor da lei."
+    "Para manter o perdão, é preciso pagar em dia as guias que vencem nos seis meses seguintes à entrada em vigor da lei.",
+    "Quem passou de R$ 81 mil em 2026, mas ficou em até R$ 110 mil, pode continuar como MEI em 2027. Até R$ 97.200, a volta é automática. Acima disso, é preciso pedir a opção de 4 a 29 de janeiro. A regra vale para quem comunicou o excesso."
    ],
    "jaVale": [],
    "depende": [],
@@ -1027,7 +1581,13 @@
     }
    ],
    "baseNota": "",
-   "apoio": [],
+   "apoio": [
+    {
+     "texto": "Portal do Simples Nacional: orientação para MEI que passou do limite em 2026",
+     "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7",
+     "detalhe": null
+    }
+   ],
    "fonte": {
     "orgao": "Presidência da República",
     "titulo": "Lei Complementar nº 238/2026 (DOU de 21/10/2026, edição extra)",

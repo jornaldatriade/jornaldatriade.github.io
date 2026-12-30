@@ -1,5 +1,51 @@
 # Registro de atualizações
 
+## 30/12/2026, segunda atualização (08:23)
+
+- Varredura extraordinária da Reforma Tributária e do Simples Nacional: 7 notícias novas, 2 notícias atualizadas, 6 prazos novos e 2 prazos revisados.
+- Nenhuma notícia foi retirada.
+
+### Notícias novas
+
+- **Simples: o que não foi recebido até 31 de dezembro entra na guia de janeiro**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria
+  - Base legal: Resolução CGSN nº 196, de 16/11/2026; Lei Complementar nº 123, de 14/12/2006, art. 18, § 3º. O conteúdo da resolução foi conferido na notícia oficial da Receita Federal. O texto no Diário Oficial não abriu na data da verificação.
+- **Saíram as alíquotas de CBS e IBS para 2027, inclusive para setores especiais**
+  - Fonte: Receita Federal e Comitê Gestor do IBS, https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf
+  - Base legal: Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026, arts. 2º a 8º. O ato cita a Resolução do Senado Federal nº 61/2026, que fixou a alíquota de referência da CBS em 10,5%.
+- **Empresas ganham até 28 de fevereiro para corrigir erros de CBS e IBS na nota**
+  - Fonte: Receita Federal e Comitê Gestor do IBS, https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf
+  - Base legal: Ato Conjunto RFB/CGIBS nº 28, de 29/12/2026, arts. 1º e 2º; Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026, arts. 2º e 3º
+- **CBS e IBS terão prazo maior para pagamento até outubro de 2027**
+  - Fonte: Receita Federal e Comitê Gestor do IBS, https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf
+  - Base legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 1º a 7º
+- **Crédito de PIS e Cofins poderá ser usado para pagar a CBS**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs
+  - Base legal: Lei Complementar nº 214, de 16/01/2025, art. 378. O pedido é regulado pela Instrução Normativa RFB nº 2.355, de 04/12/2026. O conteúdo foi conferido na notícia oficial da Receita, que traz o manual.
+- **Quem aluga quatro imóveis ou mais pode ter de pagar CBS e IBS**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_locacao_imoveis.pdf
+  - Base legal: Lei Complementar nº 214, de 16/01/2025, art. 251, §§ 1º e 2º. O valor do limite vem da cartilha da Receita Federal. O valor oficial atualizado é divulgado pela Receita e pelo Comitê Gestor.
+- **Comercial exportadora certificada compra sem CBS e IBS até 31 de março**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs
+  - Base legal: Ato Conjunto RFB/CGIBS nº 24, de 22/12/2026, arts. 2º a 9º; Lei Complementar nº 214, de 16/01/2025, art. 82
+
+### Notícias atualizadas
+
+- **Quem quer ser MEI em 2027 deve pedir a opção de 4 a 29 de janeiro**: a dúvida sobre o faturamento de 2026 foi resolvida pela orientação oficial de 18/12/2026.
+- **MEI poderá faturar até R$ 110 mil em 2027 e ter dois empregados**: entrou a regra para quem passou de R$ 81 mil em 2026.
+  - Fonte das duas: Portal do Simples Nacional, https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7
+
+### Agenda
+
+- Entraram: receitas anteriores no Simples, correção de CBS e IBS nas notas, CNPJ de pessoa física, Defis de 2026, fim da liberação provisória na exportação e primeiro pagamento de CBS e IBS.
+- Revisados: DAS do Simples Nacional e opção pelo Simei.
+
+### Pendente de confirmação
+
+- Resolução CGSN nº 200, de 28/12/2026 (DOU de 29/12/2026, edição extra): o texto oficial não abriu. Não foi publicada.
+- Resolução CGSN nº 199, de 18/12/2026: o texto oficial não abriu, e parte dela pode ter sido suspensa pela nº 200. Não foi publicada.
+- Sem acesso nesta data: Diário Oficial da União, Confaz e Portal da NF-e.
+
 ## 30/12/2026
 
 - 8 notícias novas, 1 notícia atualizada e 10 prazos novos na agenda.
