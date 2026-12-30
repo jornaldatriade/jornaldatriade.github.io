@@ -1,5 +1,48 @@
 # Registro de atualizações
 
+## 30/12/2026
+
+- 8 notícias novas, 1 notícia atualizada e 10 prazos novos na agenda.
+- Nenhum aviso venceu nesta data.
+
+### Notícias novas
+
+- **Empresas têm até 15 de janeiro para informar a nova jornada no eSocial**
+  - Fonte: eSocial, https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro
+  - Base legal: Emenda Constitucional nº 141, de 16/10/2026, arts. 1º e 6º; Nota Técnica eSocial S-1.3 nº 08/2026. O prazo de 15 de janeiro vem da notícia oficial do eSocial.
+- **Licença-paternidade passa a 10 dias em 1º de janeiro**
+  - Fonte: INSS, https://www.gov.br/inss/pt-br/noticias/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027
+  - Base legal: Lei nº 15.371, de 31/03/2026, arts. 3º, 4º, 7º, 11 e 14; Decreto nº 13.213, de 23/12/2026
+- **Lucro presumido: imposto sobe para quem fatura mais de R$ 5 milhões por ano**
+  - Fonte: Presidência da República, https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm
+  - Base legal: Lei Complementar nº 239, de 24/11/2026, arts. 4º e 15; Lei Complementar nº 224/2025, art. 4º, § 4º, VII, e § 5º
+- **Quem quer ser MEI em 2027 deve pedir a opção de 4 a 29 de janeiro**
+  - Fonte: Secretaria da Fazenda do Paraná, https://www.fazenda.pr.gov.br/Noticia/Fazenda-orienta-que-opcao-ao-Simei-para-2027-devera-ser-solicitada-entre-4-e-29-de-janeiro
+  - Base legal: Lei Complementar nº 123, de 14/12/2006, art. 18-A, § 5º. Os dias 4 e 29 vêm da Fazenda do Paraná. A Receita Federal confirma a opção em janeiro, sem citar os dias.
+- **Abono salarial de 2027 começa em 15 de fevereiro**
+  - Fonte: Ministério do Trabalho e Emprego, https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores
+  - Base legal: Lei nº 7.998, de 11/01/1990, arts. 9º e 9º-A. Não localizamos a resolução que fixa o calendário. As datas e o limite de renda vêm da notícia oficial do Ministério.
+- **INSS paga os benefícios de janeiro a partir do dia 25**
+  - Fonte: INSS, https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel
+  - Base legal: O INSS não cita norma na divulgação do calendário.
+- **IPVA 2027 de Minas Gerais vence a partir de 15 de fevereiro**
+  - Fonte: Secretaria de Fazenda de Minas Gerais, https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/index.html
+  - Base legal: Resolução SEF nº 6.097, de 14/12/2026, arts. 3º a 5º
+- **IPTU 2027 de Ourinhos tem até 10% de desconto à vista**
+  - Fonte: Prefeitura de Ourinhos, https://www.ourinhos.sp.gov.br/portal/noticias/0/3/10223/iptu-2027-ja-esta-disponivel-online-com-desconto-de-ate-10-para-pagamento-a-vista
+  - Base legal: A Prefeitura não cita a norma que fixa os descontos, e não localizamos o texto oficial.
+
+### Notícia atualizada
+
+- **IPVA 2027 em São Paulo tem 3% de desconto em janeiro**: entrou a alíquota de 1% para híbridos compatíveis com etanol e veículos a hidrogênio.
+  - Fonte: Secretaria da Fazenda e Planejamento de São Paulo, https://www.sfp.sp.gov.br/sefaz/noticias/veiculos_hibridos_e_a_hidrogenio_terao_aliquota_reduzida_de_ipva_em_2027
+  - Base legal: Lei estadual nº 13.296/2008, citada pela Sefaz. O texto da lei não foi conferido.
+
+### Agenda
+
+- Entraram: opção pelo Simei, nova jornada no eSocial, guia do eSocial Doméstico, IRPJ e CSLL do trimestre, pagamentos do INSS, consulta e pagamento do abono salarial, IPVA de Minas Gerais e IPTU de Ourinhos (duas datas).
+  - Fonte dos prazos da Receita Federal: https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027 e https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-29-01-2027
+
 ## 29/12/2026, quarta rodada da prévia
 
 - Cabeçalho com marca única: a logo Tríade e, abaixo dela, a partir da letra A, NOTÍCIAS, em letra grossa, cinza-escura e com ponto final.

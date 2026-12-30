@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-29T12:19:00-03:00",
+ "atualizadoEm": "2026-12-30T06:45:00-03:00",
  "manchete": "cbs-ibs-marco",
  "categorias": [
   [
@@ -226,6 +226,22 @@
     "inicio": true
    },
    {
+    "data": "2027-01-04",
+    "ate": "2027-01-29",
+    "titulo": "Opção pelo Simei para 2027",
+    "texto": "Para quem já tem empresa e quer ser MEI. Pendências também até o dia 29.",
+    "esfera": "Federal",
+    "orgao": "Fazenda do Paraná",
+    "url": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-orienta-que-opcao-ao-Simei-para-2027-devera-ser-solicitada-entre-4-e-29-de-janeiro",
+    "perfis": [
+     "mei",
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
     "data": "2027-01-11",
     "ate": "2027-01-22",
     "titulo": "IPVA de São Paulo",
@@ -254,6 +270,39 @@
      "pessoa"
     ],
     "uf": "PR",
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-12",
+    "ate": null,
+    "titulo": "IPTU de Ourinhos: 10% de desconto",
+    "texto": "À vista, para quem aderiu ao IPTU Digital.",
+    "esfera": "Municipal",
+    "orgao": "Prefeitura de Ourinhos",
+    "url": "https://www.ourinhos.sp.gov.br/portal/noticias/0/3/10223/iptu-2027-ja-esta-disponivel-online-com-desconto-de-ate-10-para-pagamento-a-vista",
+    "perfis": [
+     "empresario",
+     "pessoa"
+    ],
+    "uf": "SP",
+    "municipio": "Ourinhos",
+    "inicio": false
+   },
+   {
+    "data": "2027-01-15",
+    "ate": null,
+    "titulo": "Nova jornada no eSocial",
+    "texto": "Atualização de todos os contratos ativos, inclusive de domésticos.",
+    "esfera": "Federal",
+    "orgao": "eSocial",
+    "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+    "perfis": [
+     "empresario",
+     "mei",
+     "pessoa"
+    ],
+    "uf": null,
     "municipio": null,
     "inicio": false
    },
@@ -364,6 +413,83 @@
     "inicio": false
    },
    {
+    "data": "2027-01-20",
+    "ate": null,
+    "titulo": "Guia do eSocial Doméstico",
+    "texto": "DAE referente a dezembro.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027",
+    "perfis": [
+     "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-25",
+    "ate": null,
+    "titulo": "INSS: pagamentos de janeiro",
+    "texto": "Até um salário mínimo. Acima disso, a partir de 1º de fevereiro.",
+    "esfera": "Federal",
+    "orgao": "INSS",
+    "url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
+    "perfis": [
+     "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": true
+   },
+   {
+    "data": "2027-01-26",
+    "ate": null,
+    "titulo": "IPTU de Ourinhos: 5% de desconto",
+    "texto": "À vista, para quem não aderiu ao IPTU Digital.",
+    "esfera": "Municipal",
+    "orgao": "Prefeitura de Ourinhos",
+    "url": "https://www.ourinhos.sp.gov.br/portal/noticias/0/3/10223/iptu-2027-ja-esta-disponivel-online-com-desconto-de-ate-10-para-pagamento-a-vista",
+    "perfis": [
+     "empresario",
+     "pessoa"
+    ],
+    "uf": "SP",
+    "municipio": "Ourinhos",
+    "inicio": false
+   },
+   {
+    "data": "2027-01-29",
+    "ate": null,
+    "titulo": "IRPJ e CSLL do trimestre",
+    "texto": "Cota referente a outubro, novembro e dezembro, para lucro presumido e lucro real trimestral.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-29-01-2027",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-02-05",
+    "ate": null,
+    "titulo": "Consulta ao abono salarial",
+    "texto": "Na Carteira de Trabalho Digital ou no portal gov.br.",
+    "esfera": "Federal",
+    "orgao": "Ministério do Trabalho e Emprego",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores",
+    "perfis": [
+     "funcionario",
+     "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": true
+   },
+   {
     "data": "2027-02-15",
     "ate": null,
     "titulo": "IPTU de Marília: cota única",
@@ -377,6 +503,38 @@
     ],
     "uf": "SP",
     "municipio": "Marília",
+    "inicio": false
+   },
+   {
+    "data": "2027-02-15",
+    "ate": null,
+    "titulo": "Pagamento do abono salarial",
+    "texto": "Primeiro grupo: nascidos em janeiro.",
+    "esfera": "Federal",
+    "orgao": "Ministério do Trabalho e Emprego",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores",
+    "perfis": [
+     "funcionario",
+     "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": true
+   },
+   {
+    "data": "2027-02-15",
+    "ate": "2027-02-19",
+    "titulo": "IPVA de Minas Gerais",
+    "texto": "Cota única com 3% de desconto ou primeira parcela, pelo final da placa.",
+    "esfera": "Estadual",
+    "orgao": "Fazenda de Minas Gerais",
+    "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/resolucoes/2026/rr6097_2026.html",
+    "perfis": [
+     "empresario",
+     "pessoa"
+    ],
+    "uf": "MG",
+    "municipio": null,
     "inicio": false
    },
    {
@@ -486,6 +644,69 @@
    "municipio": null
   },
   {
+   "id": "esocial-jornada-15-janeiro",
+   "titulo": "Empresas têm até 15 de janeiro para informar a nova jornada no eSocial",
+   "resumo": "Todos os contratos ativos precisam ser atualizados, até os de quem já folgava dois dias por semana.",
+   "categorias": [
+    "trabalho"
+   ],
+   "perfis": [
+    "empresario",
+    "mei",
+    "pessoa"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "O prazo de 15 de janeiro é só para o envio. A nova jornada já vale desde 16/12/2026.",
+   "publicado": "2026-11-27",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "O eSocial ganhou novos códigos de jornada, e todos os contratos ativos devem ser atualizados.",
+    "quem": "Empresas, MEI com empregado e quem tem empregado doméstico.",
+    "fazer": "Conferir jornada e folgas de cada empregado e enviar a alteração.",
+    "prazo": "15/01/2027."
+   },
+   "entenda": [
+    "Nas empresas, a mudança é enviada no evento S-2206, de alteração do contrato. Entram a jornada e a carga horária semanal de cada empregado.",
+    "Também precisa ser atualizado quem já tinha duas folgas e trabalhava menos de 42 horas, porque a maioria dos códigos antigos deixa de ser aceita.",
+    "Quem foi admitido a partir de 16 de dezembro já deve entrar com os novos códigos.",
+    "O empregador doméstico faz a alteração no próprio eSocial, com a conta gov.br, em Gestão de Empregados, Dados Contratuais."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Liste os empregados ativos, com horário e dias de folga.",
+    "Confira se a semana não passa de 42 horas e se há dois dias de descanso.",
+    "Envie as informações ao escritório com antecedência, para o envio até 15 de janeiro."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Emenda Constitucional nº 141, de 16/10/2026, arts. 1º e 6º",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+     "detalhe": "Limite de 42 horas e dois dias de descanso por semana."
+    },
+    {
+     "texto": "Nota Técnica eSocial S-1.3 nº 08/2026",
+     "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf",
+     "detalhe": "Cria os novos códigos de jornada."
+    }
+   ],
+   "baseNota": "O prazo de 15 de janeiro vem da notícia oficial do eSocial.",
+   "apoio": [
+    {
+     "texto": "eSocial: orientação ao empregador doméstico",
+     "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o-contrato-de-todos-os-empregados-no-esocial",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "eSocial",
+    "titulo": "Empregadores devem informar as mudanças até 15 de janeiro",
+    "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
    "id": "salario-minimo-2027",
    "titulo": "Salário mínimo passa a R$ 1.743,00 em 1º de janeiro",
    "resumo": "O dia vale R$ 58,10. A hora muda duas vezes em 2027, por causa da redução da jornada.",
@@ -538,6 +759,125 @@
    "municipio": null
   },
   {
+   "id": "licenca-paternidade-10-dias",
+   "titulo": "Licença-paternidade passa a 10 dias em 1º de janeiro",
+   "resumo": "A empresa paga o salário do período e depois é reembolsada. MEI e autônomo pedem direto ao INSS.",
+   "categorias": [
+    "trabalho"
+   ],
+   "perfis": [
+    "empresario",
+    "mei",
+    "funcionario",
+    "pessoa"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Vale a partir de 1º/01/2027.",
+   "publicado": "2026-12-23",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "A licença-paternidade passa a 10 dias, e nasce o salário-paternidade.",
+    "quem": "Pais com carteira assinada, domésticos, MEI, autônomos e outros segurados do INSS. Vale também para adoção.",
+    "fazer": "Empregado: avisar a empresa com 30 dias de antecedência. Empresa: ajustar a folha.",
+    "prazo": "Vale a partir de 1º/01/2027."
+   },
+   "entenda": [
+    "O prazo cresce aos poucos: 10 dias em 2027, 15 em 2028 e 20 em 2029. Os 20 dias dependem do cumprimento da meta fiscal do governo.",
+    "Para o empregado, a empresa paga a remuneração integral e tem direito ao reembolso. Para doméstico, MEI, autônomo e empregado de MEI, o INSS paga diretamente.",
+    "O empregado não pode ser dispensado sem justa causa do início da licença até um mês depois do fim.",
+    "O afastamento do trabalho é obrigatório. Se a mãe ou o bebê ficar internado por complicações do parto, o prazo é prorrogado."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Empregado: entregue o aviso com o atestado que mostra a data provável do parto e, depois, a certidão de nascimento.",
+    "Empresa: atualize a política interna e o sistema da folha.",
+    "MEI, autônomo e doméstico: peça pelo Meu INSS ou pelo telefone 135."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei nº 15.371, de 31/03/2026, arts. 3º, 4º, 7º, 11 e 14",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm",
+     "detalhe": "Aviso, proteção contra dispensa, pagamento, duração e início."
+    },
+    {
+     "texto": "Decreto nº 13.213, de 23/12/2026",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm",
+     "detalhe": "Regulamenta a licença e o salário-paternidade."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "INSS",
+    "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro",
+    "url": "https://www.gov.br/inss/pt-br/noticias/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "lucro-presumido-2027",
+   "titulo": "Lucro presumido: imposto sobe para quem fatura mais de R$ 5 milhões por ano",
+   "resumo": "O acréscimo na base de cálculo passa de 10% para 20%, só sobre a receita acima do limite.",
+   "categorias": [
+    "tributos",
+    "empresas"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "IRPJ a partir de 1º/01/2027. CSLL a partir de 1º/03/2027.",
+   "publicado": "2026-11-24",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "O acréscimo na base do lucro presumido sobe de 10% para 20%.",
+    "quem": "Empresas do lucro presumido com receita acima de R$ 5 milhões por ano.",
+    "fazer": "Projetar a receita de 2027 e comparar os regimes de tributação.",
+    "prazo": "1º/01/2027 para o IRPJ e 1º/03/2027 para a CSLL."
+   },
+   "entenda": [
+    "No lucro presumido, o imposto é calculado sobre uma porcentagem da receita. Na parcela acima do limite, essa porcentagem fica 20% maior.",
+    "Exemplo do IRPJ: em serviços com base de 32%, a parcela acima do limite usa 38,4%. No comércio com base de 8%, usa 9,6%.",
+    "O limite é proporcional ao período: R$ 1,25 milhão por trimestre. Até esse valor, nada muda."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Some a receita prevista para cada trimestre de 2027.",
+    "Reserve caixa para o aumento, se a empresa passar do limite.",
+    "Peça ao escritório a comparação entre lucro presumido e lucro real."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 239, de 24/11/2026, arts. 4º e 15",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm",
+     "detalhe": "Aumenta o acréscimo para 20% e fixa as datas de início."
+    },
+    {
+     "texto": "Lei Complementar nº 224/2025, art. 4º, § 4º, VII, e § 5º",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm",
+     "detalhe": "Aplica o acréscimo só à receita anual acima de R$ 5 milhões."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [
+    {
+     "texto": "Receita Federal: perguntas e respostas sobre o cálculo (escritas para o acréscimo anterior, de 10%)",
+     "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/beneficios-fiscais/perguntas-e-respostas-reducao-dos-incentivos-e-beneficios-tributarios-v5-final.pdf",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Presidência da República",
+    "titulo": "Lei Complementar nº 239/2026 (DOU de 24/11/2026, edição extra)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
    "id": "jornada-42-horas",
    "titulo": "STF mantém jornada de 42 horas e dois dias de descanso",
    "resumo": "A regra vale desde 16 de dezembro, sem corte de salário. Em dezembro de 2027, o limite cai para 40 horas.",
@@ -585,6 +925,63 @@
     "orgao": "Supremo Tribunal Federal",
     "titulo": "STF decide que escala 5x2 começa a valer em 16 de dezembro",
     "url": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-manter-inicio-da-jornada-5x2-nesta-quarta-feira-16/"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "simei-opcao-janeiro",
+   "titulo": "Quem quer ser MEI em 2027 deve pedir a opção de 4 a 29 de janeiro",
+   "resumo": "O prazo é para quem já tem empresa e quer entrar no Simei. As pendências também devem ser resolvidas até o dia 29.",
+   "categorias": [
+    "mei"
+   ],
+   "perfis": [
+    "mei",
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "O prazo abre em 04/01/2027.",
+   "publicado": "2026-12-15",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Está definido o período de opção pelo Simei, o regime do MEI, para 2027.",
+    "quem": "Quem já tem empresa e quer passar a ser MEI em 2027.",
+    "fazer": "Consultar pendências e fazer o pedido no Portal do Simples Nacional.",
+    "prazo": "De 04/01 a 29/01/2027."
+   },
+   "entenda": [
+    "O pedido é feito no Portal do Simples Nacional, em Solicitação de Enquadramento no Simei. O resultado final está previsto para 13 de fevereiro.",
+    "A opção é feita no início do ano e vale para o ano inteiro.",
+    "O prazo para optar só pelo Simples Nacional em 2027 já terminou, em 30 de setembro de 2026.",
+    "A Fazenda do Paraná informa que a receita de 2026 será comparada com o novo limite, de R$ 110 mil. A lei não trata desse ponto de forma expressa. Se você passou de R$ 81 mil em 2026, fale com o escritório antes de pedir."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Consulte as pendências logo no início de janeiro.",
+    "Some o faturamento de 2026.",
+    "Faça o pedido e acompanhe o resultado no portal."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 123, de 14/12/2006, art. 18-A, § 5º",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+     "detalhe": "A opção é feita no início do ano e vale para o ano todo."
+    }
+   ],
+   "baseNota": "Os dias 4 e 29 vêm da Fazenda do Paraná. A Receita Federal confirma a opção em janeiro, sem citar os dias.",
+   "apoio": [
+    {
+     "texto": "Receita Federal: opção pelo Simei permanece em janeiro",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/opcao-pelo-simei-permanece-em-janeiro",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Secretaria da Fazenda do Paraná",
+    "titulo": "Opção ao Simei para 2027",
+    "url": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-orienta-que-opcao-ao-Simei-para-2027-devera-ser-solicitada-entre-4-e-29-de-janeiro"
    },
    "uf": null,
    "municipio": null
@@ -753,6 +1150,106 @@
    "municipio": null
   },
   {
+   "id": "abono-salarial-2027",
+   "titulo": "Abono salarial de 2027 começa em 15 de fevereiro",
+   "resumo": "Recebe quem ganhou em média até R$ 2.874 por mês em 2025 e cumpre os outros requisitos. A consulta abre em 5 de fevereiro.",
+   "categorias": [
+    "trabalho",
+    "economia"
+   ],
+   "perfis": [
+    "funcionario",
+    "pessoa"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Calendário de 2027.",
+   "publicado": "2026-12-09",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Saiu o calendário do abono salarial (PIS/Pasep) de 2027.",
+    "quem": "Quem trabalhou com carteira assinada ou no serviço público em 2025, dentro dos requisitos.",
+    "fazer": "Consultar o direito na Carteira de Trabalho Digital.",
+    "prazo": "Consulta em 05/02/2027. Pagamentos a partir de 15/02/2027."
+   },
+   "entenda": [
+    "Datas por mês de nascimento: janeiro, 15/02; fevereiro, 15/03; março e abril, 15/04; maio e junho, 17/05; julho e agosto, 15/06; setembro e outubro, 15/07; novembro e dezembro, 16/08.",
+    "É preciso ter cadastro no PIS/Pasep há pelo menos cinco anos, ter trabalhado ao menos 30 dias em 2025 e ter os dados informados corretamente pelo empregador.",
+    "O valor depende dos meses trabalhados em 2025 e chega a um salário mínimo. O saque pode ser feito até 30 de dezembro de 2027."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Consulte a partir de 5 de fevereiro na Carteira de Trabalho Digital ou no portal gov.br.",
+    "Confira os dados do seu vínculo de 2025.",
+    "Se tiver dúvida, ligue para o telefone 158."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei nº 7.998, de 11/01/1990, arts. 9º e 9º-A",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l7998.htm",
+     "detalhe": "Requisitos, valor e forma de pagamento."
+    }
+   ],
+   "baseNota": "Não localizamos a resolução que fixa o calendário. As datas e o limite de renda vêm da notícia oficial do Ministério.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Ministério do Trabalho e Emprego",
+    "titulo": "Abono Salarial 2027 começa a ser pago em 15 de fevereiro",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "inss-calendario-2027",
+   "titulo": "INSS paga os benefícios de janeiro a partir do dia 25",
+   "resumo": "Quem recebe até um salário mínimo começa em 25 de janeiro. Acima disso, os pagamentos vão de 1º a 5 de fevereiro.",
+   "categorias": [
+    "economia",
+    "irpf"
+   ],
+   "perfis": [
+    "pessoa"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Calendário de 2027.",
+   "publicado": "2026-12-08",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Saiu o calendário de pagamentos do INSS de 2027.",
+    "quem": "Aposentados, pensionistas e quem recebe auxílio do INSS.",
+    "fazer": "Conferir o final do benefício e anotar a data.",
+    "prazo": "De 25/01 a 05/02/2027, pelo final do benefício."
+   },
+   "entenda": [
+    "Até um salário mínimo, por final: 1, dia 25/01; 2, dia 26/01; 3, dia 27/01; 4, dia 28/01; 5, dia 29/01; 6, dia 1º/02; 7, dia 02/02; 8, dia 03/02; 9, dia 04/02; 0, dia 05/02.",
+    "Acima de um salário mínimo, por final: 1 e 6, dia 1º/02; 2 e 7, dia 02/02; 3 e 8, dia 03/02; 4 e 9, dia 04/02; 5 e 0, dia 05/02.",
+    "O final é o último número antes do traço. No benefício 010.123.456-8, por exemplo, é o 6."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Veja o número do benefício no extrato ou no Meu INSS.",
+    "Consulte a tabela oficial para os outros meses."
+   ],
+   "baseLegal": [],
+   "baseNota": "O INSS não cita norma na divulgação do calendário.",
+   "apoio": [
+    {
+     "texto": "Tabela de pagamentos de 2027 (PDF)",
+     "url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel/TabeladePagamentodeBenefcios2027Corrigido.pdf",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "INSS",
+    "titulo": "Calendário de pagamentos de 2027",
+    "url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
    "id": "selic-1375",
    "titulo": "Banco Central mantém a Selic em 13,75% ao ano",
    "resumo": "A decisão saiu na reunião de 8 e 9 de dezembro. Crédito ligado à taxa básica segue caro.",
@@ -820,7 +1317,8 @@
    "entenda": [
     "Datas de janeiro por final da placa: 1, dia 11; 2, dia 12; 3, dia 13; 4, dia 14; 5, dia 15; 6, dia 18; 7, dia 19; 8, dia 20; 9, dia 21; 0, dia 22.",
     "O pagamento integral em fevereiro não tem desconto. O parcelamento vai de três a cinco vezes, conforme o valor, e começa em janeiro.",
-    "Se uma parcela atrasar, o parcelamento é rompido e o saldo passa a ter multa e juros. Caminhões têm calendário próprio."
+    "Se uma parcela atrasar, o parcelamento é rompido e o saldo passa a ter multa e juros. Caminhões têm calendário próprio.",
+    "Carros híbridos compatíveis com etanol e veículos movidos só a hidrogênio pagam 1% em 2027. A isenção deles termina em 31 de dezembro de 2026. O valor do veículo não pode passar de R$ 273.732,36, e há requisitos técnicos para os híbridos. A redução é automática."
    ],
    "jaVale": [],
    "depende": [],
@@ -836,8 +1334,14 @@
      "detalhe": "Desconto, datas, parcelas e atraso."
     }
    ],
-   "baseNota": "",
-   "apoio": [],
+   "baseNota": "Para a alíquota de híbridos e veículos a hidrogênio, a Sefaz cita a Lei estadual nº 13.296/2008. Não conferimos o texto dessa lei.",
+   "apoio": [
+    {
+     "texto": "Sefaz-SP: alíquota de híbridos e veículos a hidrogênio, 24/12/2026",
+     "url": "https://www.sfp.sp.gov.br/sefaz/noticias/veiculos_hibridos_e_a_hidrogenio_terao_aliquota_reduzida_de_ipva_em_2027",
+     "detalhe": null
+    }
+   ],
    "fonte": {
     "orgao": "Secretaria da Fazenda e Planejamento de São Paulo",
     "titulo": "Calendário do IPVA 2027",
@@ -887,6 +1391,58 @@
     "url": "https://www.fazenda.pr.gov.br/Noticia/Estado-divulga-calendario-de-vencimentos-do-IPVA-2027-confira-datas"
    },
    "uf": "PR",
+   "municipio": null
+  },
+  {
+   "id": "ipva-mg-2027",
+   "titulo": "IPVA 2027 de Minas Gerais vence a partir de 15 de fevereiro",
+   "resumo": "A cota única tem 3% de desconto, e quem está em dia ganha mais 3%. Também dá para pagar em três parcelas.",
+   "categorias": [
+    "cidade",
+    "irpf",
+    "tributos"
+   ],
+   "perfis": [
+    "pessoa",
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Calendário de 2027.",
+   "publicado": "2026-12-15",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "Saiu o calendário do IPVA 2027 de Minas Gerais.",
+    "quem": "Donos de veículos registrados no estado.",
+    "fazer": "Escolher entre cota única com desconto e três parcelas.",
+    "prazo": "De 15 a 19/02/2027, pelo final da placa."
+   },
+   "entenda": [
+    "Cota única ou primeira parcela, por final da placa: 1 e 2, dia 15/02; 3 e 4, dia 16/02; 5 e 6, dia 17/02; 7 e 8, dia 18/02; 9 e 0, dia 19/02.",
+    "As outras parcelas vencem de 15 a 19 de março e de 14 a 20 de abril. Imposto abaixo de R$ 200 não pode ser parcelado.",
+    "O desconto extra de 3% é automático para o veículo que teve os débitos de 2025 e 2026 pagos em dia.",
+    "A taxa de licenciamento é de R$ 36,09 e vence em 31 de março."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Consulte o valor com o Renavam no site da Fazenda ou no MG App.",
+    "Pague só pelos canais oficiais. A Fazenda não envia boleto nem link por mensagem."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Resolução SEF nº 6.097, de 14/12/2026, arts. 3º a 5º",
+     "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/resolucoes/2026/rr6097_2026.html",
+     "detalhe": "Descontos, parcelas e datas."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Secretaria de Fazenda de Minas Gerais",
+    "titulo": "IPVA 2027: valores e datas",
+    "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/index.html"
+   },
+   "uf": "MG",
    "municipio": null
   },
   {
@@ -1047,6 +1603,51 @@
    },
    "uf": "SP",
    "municipio": "Marília"
+  },
+  {
+   "id": "ourinhos-iptu-2027",
+   "titulo": "IPTU 2027 de Ourinhos tem até 10% de desconto à vista",
+   "resumo": "O desconto maior é para quem aderiu ao IPTU Digital e paga até 12 de janeiro. Para os demais, são 5% até o dia 26.",
+   "categorias": [
+    "cidade",
+    "irpf",
+    "tributos"
+   ],
+   "perfis": [
+    "pessoa",
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Calendário de 2027.",
+   "publicado": "2026-12-17",
+   "verificado": "2026-12-30",
+   "emDezSegundos": {
+    "mudou": "O IPTU 2027 já está disponível pela internet.",
+    "quem": "Donos e responsáveis por imóveis em Ourinhos.",
+    "fazer": "Emitir o carnê e escolher a forma de pagamento.",
+    "prazo": "12/01/2027: 10% com IPTU Digital. 26/01/2027: 5% para os demais."
+   },
+   "entenda": [
+    "O pagamento à vista tem 10% de desconto até 12 de janeiro para quem aderiu ao IPTU Digital, e 5% até 26 de janeiro para os demais contribuintes.",
+    "Também é possível parcelar em até 12 vezes. A notícia da Prefeitura não informa as datas das parcelas."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Emita a segunda via no site da Prefeitura e selecione o exercício de 2027.",
+    "Confira os dados do imóvel antes de pagar.",
+    "No aluguel comercial, veja no contrato quem paga o IPTU."
+   ],
+   "baseLegal": [],
+   "baseNota": "A Prefeitura não cita a norma que fixa os descontos, e não localizamos o texto oficial.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Prefeitura de Ourinhos",
+    "titulo": "IPTU 2027 já está disponível online",
+    "url": "https://www.ourinhos.sp.gov.br/portal/noticias/0/3/10223/iptu-2027-ja-esta-disponivel-online-com-desconto-de-ate-10-para-pagamento-a-vista"
+   },
+   "uf": "SP",
+   "municipio": "Ourinhos"
   }
  ]
 }
