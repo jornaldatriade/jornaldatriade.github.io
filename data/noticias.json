@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T10:40:00-03:00",
+ "atualizadoEm": "2026-12-31T06:00:00-03:00",
  "manchete": "cbs-ibs-marco",
  "categorias": [
   [
@@ -211,6 +211,37 @@
   "aviso": "ICMS e ISS não aparecem porque os prazos de janeiro de 2027 ainda não foram confirmados em fonte oficial. Eles variam conforme a atividade e o município. Fale com o escritório.",
   "itens": [
    {
+    "data": "2026-12-31",
+    "ate": null,
+    "titulo": "Beneficiário final (e-BEF)",
+    "texto": "Informação anual das empresas já obrigadas em 2026.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-e-BEF/manual_ebef_v02_rev060426.pdf",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2026-12-31",
+    "ate": null,
+    "titulo": "Cadin e isenção do IPVA",
+    "texto": "Quitar débitos para manter a isenção de 2027 em São Paulo.",
+    "esfera": "Estadual",
+    "orgao": "Sefaz-SP",
+    "url": "https://www.sfp.sp.gov.br/sefaz/noticias/contribuintes_tem_ate_31_de_dezembro_para_regularizar_pendencias_no_cadin_e_manter_isencao_do_ipva_2027.",
+    "perfis": [
+     "empresario",
+     "pessoa"
+    ],
+    "uf": "SP",
+    "municipio": null,
+    "inicio": false
+   },
+   {
     "data": "2027-01-01",
     "ate": null,
     "titulo": "Novas alíquotas no destaque de CBS e IBS",
@@ -240,6 +271,21 @@
     "uf": null,
     "municipio": null,
     "inicio": false
+   },
+   {
+    "data": "2027-01-10",
+    "ate": null,
+    "titulo": "Consulta ao perdão das dívidas do MEI",
+    "texto": "No portal Regularize, para conferir a baixa automática.",
+    "esfera": "Federal",
+    "orgao": "PGFN",
+    "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+    "perfis": [
+     "mei"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": true
    },
    {
     "data": "2027-01-11",
@@ -489,6 +535,23 @@
     "inicio": false
    },
    {
+    "data": "2027-01-29",
+    "ate": null,
+    "titulo": "Negociação de dívida ativa",
+    "texto": "Fim da adesão às 19h, inclusive para MEI.",
+    "esfera": "Federal",
+    "orgao": "PGFN",
+    "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026",
+    "perfis": [
+     "empresario",
+     "mei",
+     "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
     "data": "2027-02-05",
     "ate": null,
     "titulo": "Consulta ao abono salarial",
@@ -596,6 +659,21 @@
     "uf": null,
     "municipio": null,
     "inicio": true
+   },
+   {
+    "data": "2027-03-20",
+    "ate": null,
+    "titulo": "Dirbi de janeiro",
+    "texto": "Primeira declaração com a lista nova. Cai em um sábado: prefira entregar até o dia 19.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
    },
    {
     "data": "2027-03-31",
@@ -729,6 +807,71 @@
     "orgao": "Receita Federal e Comitê Gestor do IBS",
     "titulo": "Comunicado conjunto sobre o adiamento",
     "url": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "beneficiario-final-ebef",
+   "titulo": "Beneficiário final: prazo anual termina em 31 de dezembro, e mais empresas entram em 2027",
+   "resumo": "A empresa informa à Receita quem são as pessoas que a controlam de fato. Quem não informa pode ter o CNPJ suspenso.",
+   "categorias": [
+    "empresas",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "A segunda leva de empresas entra em 1º/01/2027, e a terceira, em 1º/01/2028.",
+   "publicado": "2025-10-31",
+   "verificado": "2026-12-31",
+   "emDezSegundos": {
+    "mudou": "A informação passou a ser feita em um formulário próprio, o e-BEF, e a lista de obrigados cresce a cada ano.",
+    "quem": "Desde 2026, entre outras, as limitadas que têm outra empresa como sócia. Em 2027, as sociedades com receita acima de R$ 78 milhões.",
+    "fazer": "Confirmar com o escritório se a empresa é obrigada e se já enviou o formulário.",
+    "prazo": "31/12/2026: informação anual de quem já é obrigado."
+   },
+   "entenda": [
+    "Beneficiário final é a pessoa física que, no fim da cadeia, controla a empresa ou tem influência significativa nela.",
+    "Como era: a informação fazia parte do cadastro do CNPJ. Como fica: ela vai no e-BEF, no Portal de Serviços da Receita, com conta gov.br prata ou ouro.",
+    "Já em 2026: a limitada com pessoa jurídica no quadro de sócios é obrigada, com qualquer faturamento.",
+    "A partir de 1º de janeiro de 2027: sociedades simples e limitadas com receita acima de R$ 78 milhões no ano anterior. A partir de 1º de janeiro de 2028: acima de R$ 4,8 milhões.",
+    "Há dispensa para MEI, empresário individual e sociedade unipessoal, entre outros. A dispensa não precisa ser declarada, mas os documentos devem ser guardados.",
+    "Os prazos: 30 dias após a inscrição no CNPJ, a mudança de beneficiário ou o fim da dispensa. Se nada disso ocorrer no ano, o envio é feito até o último dia do ano.",
+    "Para a contabilidade: revise o quadro de sócios de cada cliente. Uma sócia pessoa jurídica muda a obrigação, mesmo em empresa pequena."
+   ],
+   "jaVale": [
+    "A obrigação das limitadas com sócia pessoa jurídica.",
+    "A suspensão do CNPJ de quem não informa, depois de intimação com 30 dias para regularizar. O CNPJ suspenso impede operações bancárias. O atraso também gera multa."
+   ],
+   "depende": [
+    "O manual não traz uma data própria para o primeiro envio de quem entra em 2027. A regra geral dá 30 dias a quem deixa de ser dispensado."
+   ],
+   "oQueFazer": [
+    "Veja se há outra empresa entre os sócios.",
+    "Se a empresa é obrigada e ainda não enviou em 2026, faça o envio até 31 de dezembro.",
+    "Se perdeu o prazo, regularize antes de receber a intimação.",
+    "Separe os documentos que mostram quem controla a empresa."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Instrução Normativa RFB nº 2.119, de 06/12/2022, arts. 53 a 56",
+     "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00002290&orgao=RFB%2FMF&seqAto=000&tipo=INM&valorAno=2025",
+     "detalhe": "Quem informa, prazos e sanções, na redação dada pela IN RFB nº 2.290/2025."
+    },
+    {
+     "texto": "Instrução Normativa RFB nº 2.290, de 30/10/2025, art. 5º e Anexo Único",
+     "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00002290&orgao=RFB%2FMF&seqAto=000&tipo=INM&valorAno=2025",
+     "detalhe": "Início da obrigação e etapas de 2027 e 2028."
+    }
+   ],
+   "baseNota": "O texto foi conferido na base de legislação da ANTT, órgão federal, e no manual da Receita. O valor da multa não aparece nesses documentos.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Manual do e-BEF",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-e-BEF/manual_ebef_v02_rev060426.pdf"
    },
    "uf": null,
    "municipio": null
@@ -1074,6 +1217,67 @@
    "municipio": null
   },
   {
+   "id": "divida-ativa-negociacao-janeiro",
+   "titulo": "Dívida com a União pode ser negociada até 29 de janeiro",
+   "resumo": "Os prazos de defesa na Procuradoria estão parados até 20 de janeiro, mas parcelas e guias continuam vencendo.",
+   "categorias": [
+    "tributos",
+    "empresas"
+   ],
+   "perfis": [
+    "empresario",
+    "mei",
+    "pessoa"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "",
+   "publicado": "2026-12-22",
+   "verificado": "2026-12-31",
+   "emDezSegundos": {
+    "mudou": "A Procuradoria da Fazenda parou os prazos de defesa no fim do ano. A negociação de dívidas segue aberta.",
+    "quem": "Empresas, MEIs e pessoas com débito em dívida ativa da União.",
+    "fazer": "Conferir a dívida no Regularize e simular o acordo.",
+    "prazo": "29/01/2027, às 19h: fim da adesão."
+   },
+   "entenda": [
+    "Dívida ativa é o débito que não foi pago e passou para a cobrança da Procuradoria-Geral da Fazenda Nacional, a PGFN.",
+    "Negociação: o prazo foi prorrogado. A adesão ao edital geral e ao edital do MEI, abertos desde outubro, vai até 29 de janeiro de 2027.",
+    "Em geral, entram débitos inscritos até 3 de julho de 2026. Na negociação de pequeno valor, a inscrição deve ter ocorrido até 1º de outubro de 2025.",
+    "Defesa: de 20 de dezembro a 20 de janeiro, ficam parados os prazos de revisão de dívida, de recursos e de entrega de documentos no Regularize. Eles voltam a correr no primeiro dia útil seguinte, pelo tempo que faltava.",
+    "O que não para: parcelas, guias, prazo de adesão aos editais e validade de garantias.",
+    "Para a contabilidade: MEI com dívida só de INSS deve conferir antes o perdão automático, para não negociar um débito que será cancelado."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Consulte os débitos no portal Regularize.",
+    "Pague as parcelas de janeiro na data normal.",
+    "Peça ao escritório para comparar as opções antes de aderir."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Edital PGDAU nº 10, de 30/09/2026, arts. 1º e 3º",
+     "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026/edital-de-transacao-por-adesao-pgdau-no-10-de-30-de-setembro-de-2026.pdf",
+     "detalhe": "Prorroga até 29/01/2027 os Editais nº 6 (geral) e nº 9 (MEI), de 2026."
+    }
+   ],
+   "baseNota": "A suspensão dos prazos de defesa está na Portaria PGFN/MF nº 3.759/2026. O conteúdo foi conferido na notícia oficial, e não no texto da portaria.",
+   "apoio": [
+    {
+     "texto": "PGFN: página do Edital nº 6/2026",
+     "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Ministério da Fazenda",
+    "titulo": "PGFN suspende prazos de manifestação",
+    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
    "id": "simei-opcao-janeiro",
    "titulo": "Quem quer ser MEI em 2027 deve pedir a opção de 4 a 29 de janeiro",
    "resumo": "O prazo vale para quem já tem empresa e para quem faturou de R$ 97.200,01 a R$ 110 mil em 2026.",
@@ -1303,6 +1507,58 @@
     "orgao": "Presidência da República",
     "titulo": "Lei Complementar nº 239/2026 (DOU de 24/11/2026, edição extra)",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "dirbi-novos-beneficios-2027",
+   "titulo": "Declaração de benefícios fiscais, a Dirbi, ganha 38 itens em janeiro",
+   "resumo": "Empresas que usam incentivos precisam conferir a nova lista, que passa a incluir a CBS.",
+   "categorias": [
+    "tributos",
+    "reforma"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Os itens novos valem a partir dos benefícios usados em janeiro de 2027.",
+   "publicado": "2026-12-17",
+   "verificado": "2026-12-31",
+   "emDezSegundos": {
+    "mudou": "A lista de benefícios que devem ser declarados passou de 173 para 211 itens.",
+    "quem": "Empresas que usam algum benefício da lista, em geral as do lucro presumido e do lucro real.",
+    "fazer": "Comparar os benefícios usados com a nova lista.",
+    "prazo": "20/03/2027: declaração referente a janeiro."
+   },
+   "entenda": [
+    "A Dirbi é a declaração mensal em que a empresa informa os incentivos fiscais que usou e quanto deixou de pagar.",
+    "Como era: 173 benefícios. Como fica: 211, com a CBS entre os tributos declarados e datas de início e fim para cada item.",
+    "A entrega vai até o dia 20 do segundo mês seguinte. O prazo de janeiro cai em 20 de março, um sábado. A notícia da Receita não diz se a data muda, então o mais seguro é entregar até sexta-feira, 19 de março.",
+    "As empresas do Simples Nacional são dispensadas, exceto as que pagam a contribuição ao INSS sobre a receita bruta.",
+    "Para a contabilidade: inclua a conferência da lista no fechamento de janeiro e guarde o cálculo de cada benefício."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Liste os benefícios fiscais que a empresa usa.",
+    "Veja com o escritório se algum está entre os itens novos.",
+    "Guarde os documentos que comprovam o direito."
+   ],
+   "baseLegal": [],
+   "baseNota": "A mudança está na Instrução Normativa RFB nº 2.353, de 30/11/2026, que atualiza a lista da Instrução Normativa RFB nº 2.198, de 17/06/2024. O conteúdo foi conferido na notícia oficial, que não cita os artigos.",
+   "apoio": [
+    {
+     "texto": "Gov.br: quem declara e quem é dispensado da Dirbi",
+     "url": "https://www.gov.br/pt-br/servicos/declarar-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Receita amplia a lista de benefícios da Dirbi",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi"
    },
    "uf": null,
    "municipio": null
@@ -1616,7 +1872,7 @@
   {
    "id": "mei-limite-110-mil",
    "titulo": "MEI poderá faturar até R$ 110 mil em 2027 e ter dois empregados",
-   "resumo": "A lei também perdoa dívidas do INSS do MEI com a União, mas o atraso das próximas guias pode cancelar o benefício.",
+   "resumo": "O perdão das dívidas de INSS do MEI com a União será automático, mas o atraso das próximas guias pode cancelar o benefício.",
    "categorias": [
     "mei"
    ],
@@ -1626,7 +1882,7 @@
    "situacao": "Publicada com vigência futura",
    "situacaoNota": "Efeitos a partir de 1º/01/2027. O limite de R$ 140 mil vale a partir de 2028.",
    "publicado": "2026-10-21",
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "emDezSegundos": {
     "mudou": "O limite anual sobe de R$ 81 mil para R$ 110 mil, e o MEI pode ter dois empregados.",
     "quem": "Quem é MEI, quem está perto do limite e quem deve guias antigas.",
@@ -1636,15 +1892,17 @@
    "entenda": [
     "Quem abrir o MEI durante 2027 usa R$ 9.166,67 por mês de atividade.",
     "Os empregados devem receber um salário mínimo ou o piso da categoria.",
-    "O perdão alcança a contribuição ao INSS do MEI devida à União até 13 de outubro de 2026, com juros e multas. O texto não trata de ISS nem de ICMS.",
-    "Para manter o perdão, é preciso pagar em dia as guias que vencem nos seis meses seguintes à entrada em vigor da lei.",
+    "O perdão alcança a contribuição ao INSS do MEI devida à União até 13 de outubro de 2026, com juros e multas. ISS e ICMS não são perdoados.",
+    "O cancelamento é automático em 1º de janeiro, sem pedido e sem taxa. Desconfie de quem cobrar por isso. Na dívida ativa, os débitos perdoados têm o código 1537.",
+    "Para manter o perdão, o MEI ativo precisa pagar em dia as guias de janeiro a junho de 2027. Segundo a Procuradoria da Fazenda, elas vencem de 20 de fevereiro a 20 de julho.",
     "Quem passou de R$ 81 mil em 2026, mas ficou em até R$ 110 mil, pode continuar como MEI em 2027. Até R$ 97.200, a volta é automática. Acima disso, é preciso pedir a opção de 4 a 29 de janeiro. A regra vale para quem comunicou o excesso."
    ],
    "jaVale": [],
    "depende": [],
    "oQueFazer": [
     "Some o faturamento de 2026. O limite deste ano ainda é de R$ 81 mil.",
-    "Pague em dia as próximas guias.",
+    "Pague em dia as próximas guias, inclusive a de 20 de janeiro.",
+    "A partir de 10 de janeiro, confira no portal Regularize se a dívida foi baixada.",
     "Se discute a dívida na Justiça, procure orientação: a baixa depende de pedido e de desistência da ação."
    ],
    "baseLegal": [
@@ -1654,11 +1912,21 @@
      "detalhe": "Limites, empregados, perdão de dívidas e datas de início."
     }
    ],
-   "baseNota": "",
+   "baseNota": "A baixa é regulada pela Portaria Conjunta RFB/PGFN nº 740/2026, citada pela Procuradoria. Não conferimos o texto da portaria.",
    "apoio": [
     {
      "texto": "Portal do Simples Nacional: orientação para MEI que passou do limite em 2026",
      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7",
+     "detalhe": null
+    },
+    {
+     "texto": "PGFN: perdão das dívidas do MEI será automático, 22/12/2026",
+     "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+     "detalhe": null
+    },
+    {
+     "texto": "PGFN: perguntas frequentes sobre o perdão",
+     "url": "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei",
      "detalhe": null
     }
    ],
@@ -1779,6 +2047,60 @@
     "orgao": "Receita Federal",
     "titulo": "Tributação de 2026: tabelas do IRPF",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "lci-lca-imposto-5",
+   "titulo": "LCI, LCA e outros títulos passam a ter 5% de Imposto de Renda em 2027",
+   "resumo": "O imposto vale para títulos novos. O que foi emitido e pago até 31 de dezembro de 2026 segue a regra antiga.",
+   "categorias": [
+    "irpf",
+    "economia"
+   ],
+   "perfis": [
+    "pessoa",
+    "empresario",
+    "funcionario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Efeitos a partir de 1º/01/2027.",
+   "publicado": "2026-12-16",
+   "verificado": "2026-12-31",
+   "emDezSegundos": {
+    "mudou": "O rendimento de LCI, LCA, CRI, CRA e LIG passa a ter desconto de 5% de Imposto de Renda.",
+    "quem": "Pessoas físicas que investem nesses títulos e cotistas de fundos imobiliários e Fiagros que aplicam neles.",
+    "fazer": "Conferir no extrato a data de emissão de cada título.",
+    "prazo": "1º/01/2027: começo da nova regra."
+   },
+   "entenda": [
+    "Como era: a pessoa física não pagava Imposto de Renda sobre o rendimento desses títulos. Como fica: há retenção de 5% sobre o rendimento, e não sobre o valor aplicado.",
+    "Exemplo: em R$ 1.000,00 de rendimento, o desconto é de R$ 50,00.",
+    "Os títulos emitidos e integralizados, ou seja, totalmente pagos, até 31 de dezembro de 2026 continuam na regra anterior. Isso vale mesmo se forem vendidos depois.",
+    "Os fundos imobiliários e os Fiagros também terão 5% retidos sobre o que recebem desses títulos.",
+    "Para a contabilidade: na declaração, será preciso separar os títulos antigos dos novos."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Peça ao banco ou à corretora a data de emissão dos seus títulos.",
+    "Guarde os extratos de dezembro de 2026.",
+    "Ao comparar investimentos em 2027, olhe o rendimento já com o desconto."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei nº 15.588, de 15/12/2026, arts. 36, 38 e 40",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm",
+     "detalhe": "Imposto de 5%, títulos que ficam na regra antiga e data de início."
+    }
+   ],
+   "baseNota": "Lei publicada no Diário Oficial de 16/12/2026 e retificada em 17/12/2026. Não conferimos o texto da retificação. O artigo não diz se a retenção encerra o imposto da pessoa física. Esta notícia é informativa e não recomenda investimento.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Presidência da República",
+    "titulo": "Lei nº 15.588/2026",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
    },
    "uf": null,
    "municipio": null
@@ -1980,6 +2302,53 @@
     "orgao": "Secretaria da Fazenda e Planejamento de São Paulo",
     "titulo": "Calendário do IPVA 2027",
     "url": "https://www.sfp.sp.gov.br/sefaz/noticias/calendarioipva"
+   },
+   "uf": "SP",
+   "municipio": null
+  },
+  {
+   "id": "cadin-isencao-ipva-sp",
+   "titulo": "Isenção de IPVA em São Paulo: dívida no Cadin deve ser resolvida até 31 de dezembro",
+   "resumo": "Quem tem isenção e está com débito vencido no Cadin Estadual pode perder o benefício em 2027.",
+   "categorias": [
+    "cidade",
+    "tributos"
+   ],
+   "perfis": [
+    "pessoa",
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "",
+   "publicado": "2026-12-22",
+   "verificado": "2026-12-31",
+   "emDezSegundos": {
+    "mudou": "A regra não mudou. A Secretaria da Fazenda lembrou o prazo para manter a isenção de 2027.",
+    "quem": "Pessoas com deficiência, taxistas, mototaxistas, transporte escolar, ônibus e micro-ônibus que já têm isenção.",
+    "fazer": "Consultar o Cadin Estadual e quitar o que estiver vencido.",
+    "prazo": "31/12/2026."
+   },
+   "entenda": [
+    "O Cadin Estadual é a lista de quem tem dívida vencida com o estado de São Paulo.",
+    "A isenção não é permanente. Ela depende, entre outros requisitos, de não haver débito vencido nessa lista.",
+    "Quem perder a isenção recebe a cobrança do IPVA de 2027.",
+    "Depois do prazo ainda há dois caminhos: contestar por escrito no Sipet ou quitar o débito e fazer um novo pedido de isenção no Sivei.",
+    "Para a contabilidade: confira também as empresas de transporte escolar e de transporte público com veículos isentos."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Consulte o Cadin Estadual com o CPF ou o CNPJ do dono do veículo.",
+    "Pague o débito e guarde o comprovante.",
+    "Se receber a cobrança do IPVA, procure o escritório antes de pagar ou contestar."
+   ],
+   "baseLegal": [],
+   "baseNota": "A Secretaria cita a legislação paulista, sem informar o número da norma.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Secretaria da Fazenda e Planejamento de São Paulo",
+    "titulo": "Cadin e isenção do IPVA 2027",
+    "url": "https://www.sfp.sp.gov.br/sefaz/noticias/contribuintes_tem_ate_31_de_dezembro_para_regularizar_pendencias_no_cadin_e_manter_isencao_do_ipva_2027."
    },
    "uf": "SP",
    "municipio": null

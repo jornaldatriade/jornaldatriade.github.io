@@ -1,5 +1,51 @@
 # Registro de atualizações
 
+## 31/12/2026 (06:00)
+
+- Varredura de 30/12/2026, às 12:09, aprovada em 31/12/2026: 5 notícias novas, 1 notícia atualizada e 5 prazos novos.
+- Nenhuma notícia foi retirada.
+
+### Notícias novas
+
+- **Beneficiário final: prazo anual termina em 31 de dezembro, e mais empresas entram em 2027**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-e-BEF/manual_ebef_v02_rev060426.pdf
+  - Base legal: Instrução Normativa RFB nº 2.119, de 06/12/2022, arts. 53 a 56; Instrução Normativa RFB nº 2.290, de 30/10/2025, art. 5º e Anexo Único. O texto foi conferido na base de legislação da ANTT, órgão federal, e no manual da Receita. O valor da multa não aparece nesses documentos.
+- **Isenção de IPVA em São Paulo: dívida no Cadin deve ser resolvida até 31 de dezembro**
+  - Fonte: Secretaria da Fazenda e Planejamento de São Paulo, https://www.sfp.sp.gov.br/sefaz/noticias/contribuintes_tem_ate_31_de_dezembro_para_regularizar_pendencias_no_cadin_e_manter_isencao_do_ipva_2027.
+  - Base legal: A Secretaria cita a legislação paulista, sem informar o número da norma.
+- **LCI, LCA e outros títulos passam a ter 5% de Imposto de Renda em 2027**
+  - Fonte: Presidência da República, https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm
+  - Base legal: Lei nº 15.588, de 15/12/2026, arts. 36, 38 e 40. Lei publicada no Diário Oficial de 16/12/2026 e retificada em 17/12/2026. Não conferimos o texto da retificação. O artigo não diz se a retenção encerra o imposto da pessoa física. Esta notícia é informativa e não recomenda investimento.
+- **Dívida com a União pode ser negociada até 29 de janeiro**
+  - Fonte: Ministério da Fazenda, https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts
+  - Base legal: Edital PGDAU nº 10, de 30/09/2026, arts. 1º e 3º. A suspensão dos prazos de defesa está na Portaria PGFN/MF nº 3.759/2026. O conteúdo foi conferido na notícia oficial, e não no texto da portaria.
+- **Declaração de benefícios fiscais, a Dirbi, ganha 38 itens em janeiro**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi
+  - Base legal: A mudança está na Instrução Normativa RFB nº 2.353, de 30/11/2026, que atualiza a lista da Instrução Normativa RFB nº 2.198, de 17/06/2024. O conteúdo foi conferido na notícia oficial, que não cita os artigos.
+
+### Notícia atualizada
+
+- **MEI poderá faturar até R$ 110 mil em 2027 e ter dois empregados**: o perdão é automático, com o código 1537 na dívida ativa. As guias que mantêm o benefício são as de janeiro a junho de 2027.
+  - Fonte: PGFN, https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico e https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei
+  - Base legal: Lei Complementar nº 238, de 21/10/2026, arts. 5º, 6º e 10. A Portaria Conjunta RFB/PGFN nº 740/2026 é citada pela PGFN, e o texto não foi conferido.
+
+### Agenda
+
+- Entraram: beneficiário final (e-BEF), Cadin e isenção do IPVA, consulta ao perdão do MEI, negociação de dívida ativa e Dirbi de janeiro.
+
+### Não publicado
+
+- Guias da dívida ativa com vencimento em 30/12/2026: o prazo passou antes da aprovação.
+
+### Pendente de confirmação
+
+- Resolução CGSN nº 200, de 28/12/2026: o texto oficial não abriu. Cópias em sites privados indicam que ela suspende regras do Simples até 28/02/2027 e mantém o fim do regime de caixa. Se confirmado, rever simples-regime-caixa-pedido-adiamento.
+- Resolução CGSN nº 199, de 18/12/2026: texto lido em cópia do STJ, https://www.stj.jus.br/internet_docs/biblioteca/clippinglegislacao/Res_199_2026_CGSN.pdf. Falta saber o que a nº 200 suspendeu.
+- Instrução Normativa RFB nº 2.357, de 23/12/2026 (regras previdenciárias): localizada só em site privado.
+- Imposto Seletivo, Lei nº 15.588/2026: falta ler a retificação de 17/12/2026.
+- Portaria Conjunta RFB/PGFN nº 740/2026, Portaria PGFN/MF nº 3.759/2026 e Instrução Normativa RFB nº 2.353/2026: textos não conferidos.
+- Sem acesso em 30/12/2026: Diário Oficial da União, Confaz, Portal da NF-e e notícias do STF.
+
 ## 30/12/2026, inclusão manual (10:40)
 
 - Notícia nova: **Contadores pedem que o acerto do regime de caixa do Simples passe para fevereiro**
