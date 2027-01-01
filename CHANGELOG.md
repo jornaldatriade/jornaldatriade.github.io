@@ -1,5 +1,81 @@
 # Registro de atualizações
 
+## 01/01/2027 (09:44)
+
+- Varredura de 01/01/2027, às 06:12, aprovada no mesmo dia: 7 notícias novas, 4 notícias atualizadas, 6 notícias com situação revista e 1 notícia retirada.
+
+### Notícias novas
+
+- **Receitanet fica parado até 4 de janeiro, às 8h**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao
+  - Base legal: É um aviso de manutenção. A Receita não cita norma.
+- **Simples mantém as tabelas de 2026 em janeiro e fevereiro**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027
+  - Base legal: Resolução CGSN nº 200, de 28/12/2026. O conteúdo foi conferido na notícia oficial da Receita, que não cita os artigos. O texto da resolução não abriu na data da verificação.
+- **Obra de pessoa física perde desconto no INSS a partir de janeiro**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil
+  - Base legal: Instrução Normativa RFB nº 2.349/2026. O conteúdo foi conferido na notícia oficial da Receita, que não cita os artigos. O texto da instrução não abriu na data da verificação.
+- **Estoque de 28 de fevereiro pode virar crédito de CBS**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf
+  - Base legal: Lei Complementar nº 214, de 16/01/2025, art. 381; Decreto nº 12.955/2026, arts. 605 a 611. O Perguntas e Respostas orienta, mas não é norma. Os arts. 605 a 607 do decreto foram conferidos pelo que a Receita cita nesse documento.
+- **Reforma: CNPJ de pessoa física passa a ser obrigatório em 1º de março**
+  - Fonte: Receita Federal e Comitê Gestor do IBS, https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf
+  - Base legal: Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026, arts. 2º a 8º.
+- **Split payment será opcional e só entre empresas**
+  - Fonte: Receita Federal e Comitê Gestor do IBS, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs
+  - Base legal: Lei Complementar nº 214, de 16/01/2025, arts. 27 e 47. O calendário está em comunicado oficial, que informa uma previsão e não é norma.
+- **Combustíveis: imposto menor na gasolina e no etanol vai até 31 de janeiro**
+  - Fonte: Presidência da República, https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm
+  - Base legal: Decreto nº 13.226, de 30/12/2026, arts. 1º a 4º; Decreto nº 13.134/2026, art. 2º; Ato Conjunto RFB/CGIBS nº 31, de 30/12/2026, arts. 3º a 10.
+
+### Notícias atualizadas
+
+- **Simples: orientações oficiais divergem sobre o acerto do regime de caixa** (simples-fim-regime-caixa): a notícia da Receita de novembro aponta dezembro de 2026. O Perguntas e Respostas de 30/12/2026, questão 7, aponta fevereiro de 2027. Dezembro foi mantido como referência.
+  - Fonte: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf
+  - Base legal: Resolução CGSN nº 140/2018, arts. 20, II, "b", e 144-C; Resolução CGSN nº 196, de 16/11/2026. Os textos das resoluções não foram conferidos.
+- **Contadores pedem que o acerto do regime de caixa do Simples passe para fevereiro**: o pedido sobre as tabelas foi atendido pela Resolução CGSN nº 200/2026. Os pedidos sobre o regime de caixa e a reabertura dos prazos seguem sem resposta.
+  - Fonte: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027
+- **Quem aluga quatro imóveis ou mais pode ter de pagar CBS e IBS**: o CNPJ passa a ser obrigatório em 1º/03/2027.
+  - Base legal: Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026, art. 6º.
+- **Beneficiário final: empresas com receita acima de R$ 78 milhões entram na regra em 2027**: saiu o prazo de 31/12/2026, e entrou a fase de 2027. A fonte não mudou.
+
+### Situação revista para "Em vigor"
+
+- Salário mínimo, licença-paternidade, MEI de R$ 110 mil, LCI e LCA, Dirbi e lucro presumido. Neste último, a CSLL começa em 1º/03/2027.
+
+### Notícia retirada
+
+- Isenção de IPVA em São Paulo e Cadin: o prazo terminou em 31/12/2026. A ilustração também saiu.
+
+### Agenda
+
+- Entraram: volta do Receitanet, fim da redução nos combustíveis, estoque para o crédito de CBS e prazo para apurar esse crédito.
+- Revisados: DAS do Simples Nacional e CNPJ de pessoa física.
+- Saíram, por prazo vencido: beneficiário final de 2026 e Cadin.
+
+### A retirar na próxima atualização
+
+- Aviso de fechamento da Prefeitura de Marília, a partir de 04/01/2027.
+- Parada do Receitanet, depois das 8h de 04/01/2027.
+
+### Não publicado
+
+- Atos Conjuntos RFB/CGIBS nº 32 (importador OEA) e nº 33 (remessas internacionais), de 30/12/2026: assuntos de nicho.
+
+### Pendente de confirmação
+
+- Mês do acerto do regime de caixa no Simples: dezembro de 2026 ou fevereiro de 2027. Consultar a Receita antes de 20/01/2027.
+- Instrução Normativa RFB nº 2.360, de 30/12/2026: localizada só em site privado. Indica regra própria para o lucro presumido no 1º trimestre de 2027. Se confirmada, rever lucro-presumido-2027.
+- Instrução Normativa RFB nº 2.357, de 23/12/2026 (regras previdenciárias): localizada só em site privado.
+- Instrução Normativa RFB nº 2.349/2026: falta ler o texto e saber se há regra para obras em andamento.
+- Resoluções CGSN nº 196 e nº 200/2026: textos oficiais não abriram.
+- Estoque para a CBS: a Lei Complementar nº 214/2025 e o Decreto nº 12.955/2026 ainda trazem as datas antigas. Acompanhar se serão alterados.
+- São Paulo: Decreto nº 71.135, de 23/12/2026 (benefícios de ICMS), e Comunicado DICAR nº 89/2026 (UFESP de 2027): textos oficiais não abriram.
+- Imposto Seletivo, Lei nº 15.588/2026: falta ler a retificação de 17/12/2026.
+- Portaria Conjunta RFB/PGFN nº 740/2026, Portaria PGFN/MF nº 3.759/2026 e Instrução Normativa RFB nº 2.353/2026: textos não conferidos.
+- Ainda não localizados: tabela do INSS de 2027, seguro-desemprego de 2027 e data do julgamento no STF.
+- Sem acesso em 01/01/2027: Diário Oficial da União, Confaz, Portal da NF-e, notícias do STF e Caixa.
+
 ## 31/12/2026 (06:00)
 
 - Varredura de 30/12/2026, às 12:09, aprovada em 31/12/2026: 5 notícias novas, 1 notícia atualizada e 5 prazos novos.

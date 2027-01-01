@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T06:00:00-03:00",
+ "atualizadoEm": "2027-01-01T09:44:00-03:00",
  "manchete": "cbs-ibs-marco",
  "categorias": [
   [
@@ -211,37 +211,6 @@
   "aviso": "ICMS e ISS não aparecem porque os prazos de janeiro de 2027 ainda não foram confirmados em fonte oficial. Eles variam conforme a atividade e o município. Fale com o escritório.",
   "itens": [
    {
-    "data": "2026-12-31",
-    "ate": null,
-    "titulo": "Beneficiário final (e-BEF)",
-    "texto": "Informação anual das empresas já obrigadas em 2026.",
-    "esfera": "Federal",
-    "orgao": "Receita Federal",
-    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-e-BEF/manual_ebef_v02_rev060426.pdf",
-    "perfis": [
-     "empresario"
-    ],
-    "uf": null,
-    "municipio": null,
-    "inicio": false
-   },
-   {
-    "data": "2026-12-31",
-    "ate": null,
-    "titulo": "Cadin e isenção do IPVA",
-    "texto": "Quitar débitos para manter a isenção de 2027 em São Paulo.",
-    "esfera": "Estadual",
-    "orgao": "Sefaz-SP",
-    "url": "https://www.sfp.sp.gov.br/sefaz/noticias/contribuintes_tem_ate_31_de_dezembro_para_regularizar_pendencias_no_cadin_e_manter_isencao_do_ipva_2027.",
-    "perfis": [
-     "empresario",
-     "pessoa"
-    ],
-    "uf": "SP",
-    "municipio": null,
-    "inicio": false
-   },
-   {
     "data": "2027-01-01",
     "ate": null,
     "titulo": "Novas alíquotas no destaque de CBS e IBS",
@@ -271,6 +240,21 @@
     "uf": null,
     "municipio": null,
     "inicio": false
+   },
+   {
+    "data": "2027-01-04",
+    "ate": null,
+    "titulo": "Volta do Receitanet",
+    "texto": "Às 8h. Até lá, não há envio de arquivos pelo programa.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": true
    },
    {
     "data": "2027-01-10",
@@ -387,7 +371,7 @@
     "data": "2027-01-20",
     "ate": null,
     "titulo": "DAS do Simples Nacional",
-    "texto": "Guia referente a dezembro. Quem usava o regime de caixa inclui o que ainda não recebeu.",
+    "texto": "Guia referente a dezembro. Quem usava o regime de caixa deve falar com o escritório antes de fechar o cálculo.",
     "esfera": "Federal",
     "orgao": "Receita Federal",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-20-01-2027",
@@ -552,6 +536,21 @@
     "inicio": false
    },
    {
+    "data": "2027-01-31",
+    "ate": null,
+    "titulo": "Combustíveis: fim da redução",
+    "texto": "Último dia de PIS e Cofins menores na gasolina e zerados no etanol.",
+    "esfera": "Federal",
+    "orgao": "Presidência da República",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
     "data": "2027-02-05",
     "ate": null,
     "titulo": "Consulta ao abono salarial",
@@ -634,12 +633,27 @@
     "data": "2027-02-28",
     "ate": null,
     "titulo": "CNPJ de pessoa física",
-    "texto": "Cadastro sem penalidade para quem vai pagar CBS e IBS, como em aluguéis acima do limite.",
+    "texto": "Último dia do cadastro sem penalidade para quem vai pagar CBS e IBS, como em aluguéis acima do limite. Obrigatório a partir de 1º de março.",
     "esfera": "Federal",
     "orgao": "Receita Federal e CGIBS",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
     "perfis": [
      "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-02-28",
+    "ate": null,
+    "titulo": "Estoque para o crédito de CBS",
+    "texto": "Posição do estoque que pode gerar crédito. Cai em um domingo.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf",
+    "perfis": [
+     "empresario"
     ],
     "uf": null,
     "municipio": null,
@@ -713,6 +727,21 @@
     "esfera": "Federal",
     "orgao": "Receita Federal e CGIBS",
     "url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-08-31",
+    "ate": null,
+    "titulo": "Crédito de CBS sobre o estoque",
+    "texto": "Fim do prazo para apurar o crédito do estoque de 28 de fevereiro.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf",
     "perfis": [
      "empresario"
     ],
@@ -812,141 +841,9 @@
    "municipio": null
   },
   {
-   "id": "beneficiario-final-ebef",
-   "titulo": "Beneficiário final: prazo anual termina em 31 de dezembro, e mais empresas entram em 2027",
-   "resumo": "A empresa informa à Receita quem são as pessoas que a controlam de fato. Quem não informa pode ter o CNPJ suspenso.",
-   "categorias": [
-    "empresas",
-    "tributos"
-   ],
-   "perfis": [
-    "empresario"
-   ],
-   "situacao": "Em vigor",
-   "situacaoNota": "A segunda leva de empresas entra em 1º/01/2027, e a terceira, em 1º/01/2028.",
-   "publicado": "2025-10-31",
-   "verificado": "2026-12-31",
-   "emDezSegundos": {
-    "mudou": "A informação passou a ser feita em um formulário próprio, o e-BEF, e a lista de obrigados cresce a cada ano.",
-    "quem": "Desde 2026, entre outras, as limitadas que têm outra empresa como sócia. Em 2027, as sociedades com receita acima de R$ 78 milhões.",
-    "fazer": "Confirmar com o escritório se a empresa é obrigada e se já enviou o formulário.",
-    "prazo": "31/12/2026: informação anual de quem já é obrigado."
-   },
-   "entenda": [
-    "Beneficiário final é a pessoa física que, no fim da cadeia, controla a empresa ou tem influência significativa nela.",
-    "Como era: a informação fazia parte do cadastro do CNPJ. Como fica: ela vai no e-BEF, no Portal de Serviços da Receita, com conta gov.br prata ou ouro.",
-    "Já em 2026: a limitada com pessoa jurídica no quadro de sócios é obrigada, com qualquer faturamento.",
-    "A partir de 1º de janeiro de 2027: sociedades simples e limitadas com receita acima de R$ 78 milhões no ano anterior. A partir de 1º de janeiro de 2028: acima de R$ 4,8 milhões.",
-    "Há dispensa para MEI, empresário individual e sociedade unipessoal, entre outros. A dispensa não precisa ser declarada, mas os documentos devem ser guardados.",
-    "Os prazos: 30 dias após a inscrição no CNPJ, a mudança de beneficiário ou o fim da dispensa. Se nada disso ocorrer no ano, o envio é feito até o último dia do ano.",
-    "Para a contabilidade: revise o quadro de sócios de cada cliente. Uma sócia pessoa jurídica muda a obrigação, mesmo em empresa pequena."
-   ],
-   "jaVale": [
-    "A obrigação das limitadas com sócia pessoa jurídica.",
-    "A suspensão do CNPJ de quem não informa, depois de intimação com 30 dias para regularizar. O CNPJ suspenso impede operações bancárias. O atraso também gera multa."
-   ],
-   "depende": [
-    "O manual não traz uma data própria para o primeiro envio de quem entra em 2027. A regra geral dá 30 dias a quem deixa de ser dispensado."
-   ],
-   "oQueFazer": [
-    "Veja se há outra empresa entre os sócios.",
-    "Se a empresa é obrigada e ainda não enviou em 2026, faça o envio até 31 de dezembro.",
-    "Se perdeu o prazo, regularize antes de receber a intimação.",
-    "Separe os documentos que mostram quem controla a empresa."
-   ],
-   "baseLegal": [
-    {
-     "texto": "Instrução Normativa RFB nº 2.119, de 06/12/2022, arts. 53 a 56",
-     "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00002290&orgao=RFB%2FMF&seqAto=000&tipo=INM&valorAno=2025",
-     "detalhe": "Quem informa, prazos e sanções, na redação dada pela IN RFB nº 2.290/2025."
-    },
-    {
-     "texto": "Instrução Normativa RFB nº 2.290, de 30/10/2025, art. 5º e Anexo Único",
-     "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00002290&orgao=RFB%2FMF&seqAto=000&tipo=INM&valorAno=2025",
-     "detalhe": "Início da obrigação e etapas de 2027 e 2028."
-    }
-   ],
-   "baseNota": "O texto foi conferido na base de legislação da ANTT, órgão federal, e no manual da Receita. O valor da multa não aparece nesses documentos.",
-   "apoio": [],
-   "fonte": {
-    "orgao": "Receita Federal",
-    "titulo": "Manual do e-BEF",
-    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-e-BEF/manual_ebef_v02_rev060426.pdf"
-   },
-   "uf": null,
-   "municipio": null
-  },
-  {
-   "id": "simples-regime-caixa-pedido-adiamento",
-   "titulo": "Contadores pedem que o acerto do regime de caixa do Simples passe para fevereiro",
-   "resumo": "É só um pedido de Fenacon e CFC. Por enquanto, a regra continua valendo para dezembro.",
-   "categorias": [
-    "mei",
-    "reforma"
-   ],
-   "perfis": [
-    "empresario"
-   ],
-   "situacao": "Pedido, sem decisão",
-   "situacaoNota": "Até a data desta verificação, não encontramos resposta oficial a este pedido.",
-   "publicado": "2026-12-29",
-   "verificado": "2026-12-30",
-   "emDezSegundos": {
-    "mudou": "Nada ainda. Fenacon e CFC pediram a mudança à Receita Federal e ao Comitê Gestor do IBS.",
-    "quem": "Empresas do Simples que usaram o regime de caixa em 2026.",
-    "fazer": "Seguir a regra atual e levantar o que ainda não foi recebido.",
-    "prazo": "20/01/2027: guia referente a dezembro."
-   },
-   "entenda": [
-    "Regra atual: o que foi vendido até 31 de dezembro de 2026 e ainda não foi recebido entra no cálculo de dezembro.",
-    "O pedido: transferir essa regra para fevereiro de 2027, já que a cobrança da CBS foi adiada para 1º de março.",
-    "As entidades também pedem a reabertura dos prazos de opção e de cancelamento, porque o cancelamento terminou em 20 de dezembro, um dia antes da decisão do adiamento.",
-    "Pedem ainda que as novas tabelas do Simples sejam aplicadas só a partir de março.",
-    "Para a contabilidade: não conte com o adiamento. Prepare a apuração de dezembro pela regra em vigor."
-   ],
-   "jaVale": [
-    "A regra da Resolução CGSN nº 196/2026 para a apuração de dezembro."
-   ],
-   "depende": [
-    "Uma nova norma do Comitê Gestor do Simples Nacional. O pedido, sozinho, não muda prazo nem cálculo."
-   ],
-   "oQueFazer": [
-    "Faça a lista do que está em aberto em 31 de dezembro.",
-    "Reserve dinheiro para a guia de 20 de janeiro.",
-    "Fale com o escritório antes de fechar dezembro."
-   ],
-   "baseLegal": [
-    {
-     "texto": "Resolução CGSN nº 196, de 16/11/2026",
-     "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
-     "detalhe": "Regra em vigor para os valores não recebidos."
-    }
-   ],
-   "baseNota": "O pedido está nos Ofícios nº 2170 e nº 2171/2026, de Fenacon e CFC. Ofício não é norma.",
-   "apoio": [
-    {
-     "texto": "Ofício nº 2170/2026 (Fenacon e CFC)",
-     "url": "https://fenacon.org.br/wp-content/uploads/2026/12/fenacon_cfc_reforma_tributaria_Oficio_N__2170.pdf",
-     "detalhe": null
-    },
-    {
-     "texto": "Ofício nº 2171/2026 (Fenacon e CFC)",
-     "url": "https://fenacon.org.br/wp-content/uploads/2026/12/fenacon_cfc_reforma_tributaria_Oficio_N__2171.pdf",
-     "detalhe": null
-    }
-   ],
-   "fonte": {
-    "orgao": "Fenacon e Conselho Federal de Contabilidade",
-    "titulo": "Pedido de ajustes após o adiamento da Reforma",
-    "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/"
-   },
-   "uf": null,
-   "municipio": null
-  },
-  {
    "id": "simples-fim-regime-caixa",
-   "titulo": "Simples: o que não foi recebido até 31 de dezembro entra na guia de janeiro",
-   "resumo": "O regime de caixa acaba em 2027. Quem usava essa opção soma as vendas a receber no cálculo de dezembro.",
+   "titulo": "Simples: orientações oficiais divergem sobre o acerto do regime de caixa",
+   "resumo": "Em novembro, a Receita informou que as vendas a receber entram no cálculo de dezembro. Um documento de 30 de dezembro fala em fevereiro.",
    "categorias": [
     "mei",
     "tributos"
@@ -955,31 +852,39 @@
     "empresario"
    ],
    "situacao": "Em vigor",
-   "situacaoNota": "A regra de transição já vale para o cálculo de dezembro de 2026. O regime de competência vale para todos a partir de 1º/01/2027.",
+   "situacaoNota": "O regime de caixa acabou em 1º/01/2027. O mês do acerto tem orientações diferentes, e dezembro segue como referência.",
    "publicado": "2026-11-24",
-   "verificado": "2026-12-30",
+   "verificado": "2027-01-01",
    "emDezSegundos": {
-    "mudou": "Acaba a opção de pagar o Simples só quando o cliente paga. A partir de 2027, conta o mês da venda.",
+    "mudou": "Acabou a opção de pagar o Simples só quando o cliente paga. Há dúvida sobre o mês em que entram as vendas antigas.",
     "quem": "Empresas do Simples que usaram o regime de caixa em 2026.",
-    "fazer": "Levantar tudo o que foi vendido até 31/12/2026 e ainda não foi recebido.",
+    "fazer": "Levantar o que não foi recebido até 31/12/2026 e falar com o escritório antes de fechar a guia.",
     "prazo": "20/01/2027: guia referente a dezembro."
    },
    "entenda": [
     "Como era: a empresa podia escolher entre o regime de caixa, em que o imposto acompanha o recebimento, e o de competência, em que acompanha a venda.",
     "Como fica: só existe o regime de competência. A venda a prazo entra inteira no mês em que é feita, mesmo que o cliente pague depois.",
-    "Na passagem, o que foi vendido até 31 de dezembro de 2026 e ainda não foi recebido entra no cálculo de dezembro. Quando o dinheiro chegar, em 2027, não há novo imposto.",
-    "Exemplo: a empresa vendeu R$ 30 mil em três parcelas e recebeu R$ 10 mil até 31 de dezembro. Os outros R$ 20 mil entram no cálculo de dezembro.",
-    "Efeito no caixa: a guia que vence em 20 de janeiro pode ficar bem maior que o normal. Depois, o imposto pode vencer antes de o cliente pagar.",
-    "Para a contabilidade: é preciso conferir a lista de valores a receber com as notas emitidas e revisar o PGDAS-D de dezembro. A Defis de 2026 deve ser entregue até 31 de março de 2027."
+    "Orientação 1, de novembro: o que foi vendido até 31 de dezembro de 2026 e não foi recebido entra no cálculo de dezembro. A guia vence em 20 de janeiro.",
+    "Orientação 2, de 30 de dezembro: o Perguntas e Respostas da Receita diz que os valores não recebidos de vendas feitas até 28 de fevereiro entram no cálculo de fevereiro.",
+    "No mesmo dia 30, outra notícia da Receita confirmou que o fim do regime de caixa em janeiro não foi adiado, sem tratar do mês do acerto. Por isso, mantemos dezembro como referência até haver esclarecimento.",
+    "Nas duas orientações, quando o dinheiro chegar depois, não há novo imposto.",
+    "Exemplo, pela referência de dezembro: a empresa vendeu R$ 30 mil em três parcelas e recebeu R$ 10 mil até 31 de dezembro. Os outros R$ 20 mil entram no cálculo de dezembro.",
+    "Efeito no caixa: a guia do mês do acerto pode ficar bem maior que o normal. Depois, o imposto pode vencer antes de o cliente pagar.",
+    "Para a contabilidade: confira a lista de valores a receber com as notas emitidas e registre qual orientação foi usada. A Defis de 2026 deve ser entregue até 31 de março de 2027."
    ],
-   "jaVale": [],
+   "jaVale": [
+    "O fim do regime de caixa, desde 1º de janeiro.",
+    "A orientação de novembro, baseada na Resolução CGSN nº 196/2026, que aponta dezembro."
+   ],
    "depende": [
-    "Fenacon e CFC pediram que o acerto passe para fevereiro de 2027. Não há decisão: a regra atual continua valendo."
+    "Um esclarecimento oficial sobre o mês do acerto: dezembro ou fevereiro.",
+    "Fenacon e CFC pediram que o acerto passe para fevereiro. Não encontramos resposta ao pedido."
    ],
    "oQueFazer": [
     "Faça a lista de clientes, notas e parcelas em aberto em 31 de dezembro.",
     "Envie a lista ao escritório no início de janeiro.",
     "Reserve dinheiro para a guia de 20 de janeiro.",
+    "Não feche dezembro sem falar com o escritório.",
     "Reveja os prazos de pagamento dados aos clientes em 2027."
    ],
    "baseLegal": [
@@ -994,8 +899,18 @@
      "detalhe": "Base do cálculo mensal sobre a receita."
     }
    ],
-   "baseNota": "O conteúdo da resolução foi conferido na notícia oficial da Receita Federal. O texto no Diário Oficial não abriu na data da verificação.",
+   "baseNota": "A Resolução CGSN nº 196 foi conferida na notícia oficial de novembro. O Perguntas e Respostas cita os arts. 20 e 144-C da Resolução CGSN nº 140/2018 e a Resolução CGSN nº 190/2026. Ele orienta, mas não é norma. Os textos das resoluções não abriram na data da verificação.",
    "apoio": [
+    {
+     "texto": "Receita Federal: perguntas e respostas de 30/12/2026, questão 7 (PDF)",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf",
+     "detalhe": null
+    },
+    {
+     "texto": "Receita Federal: o que muda e o que não muda no Simples em janeiro",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+     "detalhe": null
+    },
     {
      "texto": "Portal do Simples Nacional: PGDAS-D deixa de pedir a escolha entre caixa e competência",
      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=92a6104d-cbde-490c-9aa0-aebcca3d3310",
@@ -1016,6 +931,182 @@
     "orgao": "Receita Federal",
     "titulo": "Novas regras para o Simples Nacional e para a transição",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "receitanet-parada-janeiro",
+   "titulo": "Receitanet fica parado até 4 de janeiro, às 8h",
+   "resumo": "A Receita faz manutenção no sistema. Até lá, não é possível enviar arquivos pelo Receitanet.",
+   "categorias": [
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "A parada começou à 0h de 1º/01/2027 e vai até as 8h de 4/01/2027.",
+   "publicado": "2026-12-30",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "O envio de arquivos pelo Receitanet está parado para manutenção.",
+    "quem": "Empresas e escritórios que transmitem arquivos por esse programa.",
+    "fazer": "Deixar os arquivos prontos e enviar depois da volta.",
+    "prazo": "04/01/2027, às 8h: volta prevista."
+   },
+   "entenda": [
+    "O Receitanet é o programa que transmite arquivos de declarações e da escrituração para a Receita Federal.",
+    "Como era: o envio estava disponível. Como fica: não há envio de 0h de 1º de janeiro até as 8h de 4 de janeiro, uma segunda-feira.",
+    "O aviso da Receita fala só do envio pelo Receitanet e não cita outros serviços.",
+    "Para a contabilidade: programe as transmissões para depois da volta e guarde os recibos."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Separe os arquivos que precisam ser enviados.",
+    "Transmita a partir das 8h de 4 de janeiro.",
+    "Confira o recibo de cada envio."
+   ],
+   "baseLegal": [],
+   "baseNota": "É um aviso de manutenção. A Receita não cita norma.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Parada programada do Receitanet",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "simples-tabelas-ate-fevereiro",
+   "titulo": "Simples mantém as tabelas de 2026 em janeiro e fevereiro",
+   "resumo": "As mudanças da Reforma na guia do Simples ficam para março. O fim do regime de caixa não foi adiado.",
+   "categorias": [
+    "mei",
+    "reforma"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "As regras adiadas passam a valer em 1º/03/2027.",
+   "publicado": "2026-12-30",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "O cálculo do Simples continua com as tabelas de 2026 por mais dois meses.",
+    "quem": "Empresas do Simples Nacional.",
+    "fazer": "Calcular janeiro e fevereiro com as tabelas de 2026, pelo mês da venda.",
+    "prazo": "1º/03/2027: começam as novas regras."
+   },
+   "entenda": [
+    "Como era: as mudanças da Reforma no Simples começariam em 1º de janeiro. Como fica: começam em 1º de março.",
+    "Ficam para março: a CBS e o IBS e seus créditos, o conceito mais amplo de receita bruta, os novos períodos para somar a receita e a folha de 12 meses, a nova separação de receitas e as mudanças em IPI, PIS e Cofins.",
+    "Quem já escolheu pagar CBS e IBS fora da guia do Simples, pelo regime regular, não precisa escolher de novo. A opção continua válida, com efeito a partir de 1º de março.",
+    "Para a contabilidade: em janeiro e fevereiro, mude só o critério da receita, que passa a ser o mês da venda. As tabelas e os períodos de cálculo continuam os mesmos."
+   ],
+   "jaVale": [
+    "As tabelas de 2026, para janeiro e fevereiro.",
+    "O fim do regime de caixa: conta o mês da venda, e não o do recebimento.",
+    "As opções pelo Simples feitas em 2026, com efeito desde 1º de janeiro.",
+    "O limite único de R$ 3,6 milhões para pagar ICMS e ISS dentro do Simples."
+   ],
+   "depende": [
+    "O início em 1º de março vem de decisão que ainda será julgada no Plenário do STF."
+   ],
+   "oQueFazer": [
+    "Confirme se o sistema não aplicou as novas tabelas antes da hora.",
+    "Registre as vendas a prazo no mês em que foram feitas.",
+    "Use os dois meses para simular a guia de março."
+   ],
+   "baseLegal": [],
+   "baseNota": "Resolução CGSN nº 200, de 28/12/2026. O conteúdo foi conferido na notícia oficial da Receita, que não cita os artigos. O texto da resolução não abriu na data da verificação.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Mudanças no Simples ficam para março de 2027",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "simples-regime-caixa-pedido-adiamento",
+   "titulo": "Contadores pedem que o acerto do regime de caixa do Simples passe para fevereiro",
+   "resumo": "O pedido de Fenacon e CFC segue sem resposta nesse ponto. Já as novas tabelas do Simples ficaram para março, como as entidades pediram.",
+   "categorias": [
+    "mei",
+    "reforma"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Pedido, sem decisão",
+   "situacaoNota": "Não encontramos resposta oficial sobre o regime de caixa nem sobre a reabertura dos prazos de opção. As tabelas do Simples foram adiadas para março.",
+   "publicado": "2026-12-29",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "No regime de caixa, não há decisão. Só o adiamento das novas tabelas do Simples saiu.",
+    "quem": "Empresas do Simples que usaram o regime de caixa em 2026.",
+    "fazer": "Usar dezembro como referência e levantar o que ainda não foi recebido.",
+    "prazo": "20/01/2027: guia referente a dezembro."
+   },
+   "entenda": [
+    "Regra de referência: o que foi vendido até 31 de dezembro de 2026 e ainda não foi recebido entra no cálculo de dezembro.",
+    "O pedido: transferir essa regra para fevereiro de 2027, já que a cobrança da CBS foi adiada para 1º de março.",
+    "Em 30 de dezembro, um Perguntas e Respostas da Receita falou em fevereiro. O documento não é norma, não cita o pedido e diverge da orientação de novembro.",
+    "As entidades também pediram a reabertura dos prazos de opção e de cancelamento, porque o cancelamento terminou em 20 de dezembro, um dia antes da decisão do adiamento. Não encontramos resposta.",
+    "Pediram ainda que as novas tabelas do Simples fossem aplicadas só a partir de março. Isso foi feito pela Resolução CGSN nº 200/2026.",
+    "Para a contabilidade: não conte com fevereiro antes de um esclarecimento oficial. Deixe a apuração de dezembro pronta."
+   ],
+   "jaVale": [
+    "Dezembro como referência para o acerto, conforme a orientação sobre a Resolução CGSN nº 196/2026.",
+    "As tabelas de 2026 em janeiro e fevereiro."
+   ],
+   "depende": [
+    "Uma norma ou um esclarecimento oficial sobre o mês do acerto. O pedido, sozinho, não muda prazo nem cálculo.",
+    "A reabertura dos prazos de opção e de cancelamento."
+   ],
+   "oQueFazer": [
+    "Faça a lista do que está em aberto em 31 de dezembro.",
+    "Reserve dinheiro para a guia de 20 de janeiro.",
+    "Fale com o escritório antes de fechar dezembro."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Resolução CGSN nº 196, de 16/11/2026",
+     "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
+     "detalhe": "Regra em vigor para os valores não recebidos."
+    }
+   ],
+   "baseNota": "O pedido está nos Ofícios nº 2170 e nº 2171/2026, de Fenacon e CFC. Ofício não é norma.",
+   "apoio": [
+    {
+     "texto": "Receita Federal: mudanças no Simples ficam para março",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+     "detalhe": null
+    },
+    {
+     "texto": "Receita Federal: perguntas e respostas de 30/12/2026, questão 7 (PDF)",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf",
+     "detalhe": null
+    },
+    {
+     "texto": "Ofício nº 2170/2026 (Fenacon e CFC)",
+     "url": "https://fenacon.org.br/wp-content/uploads/2026/12/fenacon_cfc_reforma_tributaria_Oficio_N__2170.pdf",
+     "detalhe": null
+    },
+    {
+     "texto": "Ofício nº 2171/2026 (Fenacon e CFC)",
+     "url": "https://fenacon.org.br/wp-content/uploads/2026/12/fenacon_cfc_reforma_tributaria_Oficio_N__2171.pdf",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Fenacon e Conselho Federal de Contabilidade",
+    "titulo": "Pedido de ajustes após o adiamento da Reforma",
+    "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/"
    },
    "uf": null,
    "municipio": null
@@ -1079,6 +1170,316 @@
     "orgao": "eSocial",
     "titulo": "Empregadores devem informar as mudanças até 15 de janeiro",
     "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "obra-fator-ajuste-inss",
+   "titulo": "Obra de pessoa física perde desconto no INSS a partir de janeiro",
+   "resumo": "Acabou o fator de ajuste, que podia dispensar o restante da contribuição na regularização da obra.",
+   "categorias": [
+    "irpf",
+    "tributos"
+   ],
+   "perfis": [
+    "pessoa"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale desde 1º/01/2027.",
+   "publicado": "2026-12-31",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "A Receita extinguiu o fator de ajuste no cálculo do INSS da obra.",
+    "quem": "Pessoa física responsável por obra de construção civil.",
+    "fazer": "Refazer a conta do INSS antes de regularizar a obra.",
+    "prazo": "Vale desde 1º/01/2027."
+   },
+   "entenda": [
+    "Ao terminar a obra, o dono calcula o INSS da mão de obra para conseguir a regularização.",
+    "Como era: quem declarava um percentual mínimo de mão de obra durante a construção ficava dispensado da contribuição restante. Como fica: essa dispensa acabou.",
+    "Segundo a Receita, houve uso indevido, com trabalhadores declarados como MEI ou autônomos quando deveria haver carteira assinada.",
+    "A isenção para obra de pessoa física com até 70 m² continua.",
+    "Para a contabilidade: revise as estimativas já entregues a clientes com obra aberta e confira o vínculo dos trabalhadores declarados."
+   ],
+   "jaVale": [
+    "O fim do fator de ajuste.",
+    "A isenção de obras com até 70 m²."
+   ],
+   "depende": [
+    "A notícia da Receita não explica o que acontece com obras em andamento ou concluídas antes de 2027."
+   ],
+   "oQueFazer": [
+    "Separe os documentos da obra e dos pagamentos feitos aos trabalhadores.",
+    "Peça ao escritório um novo cálculo do INSS.",
+    "Não feche orçamento contando com o desconto antigo."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Instrução Normativa RFB nº 2.349/2026",
+     "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155548",
+     "detalhe": "Revoga os trechos da IN RFB nº 2.021, de 16/04/2021, que tratavam do fator de ajuste."
+    }
+   ],
+   "baseNota": "O conteúdo foi conferido na notícia oficial da Receita, que não cita os artigos. O texto da instrução não abriu na data da verificação.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Fim do fator de ajuste em obras",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "estoque-credito-cbs",
+   "titulo": "Estoque de 28 de fevereiro pode virar crédito de CBS",
+   "resumo": "Empresas do regime regular podem ter crédito de 9,25% sobre certos produtos. É preciso contar o estoque e guardar as provas.",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "O crédito é calculado a partir de 1º/03/2027.",
+   "publicado": "2026-12-30",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "A Receita informou que a data do estoque passou de 31 de dezembro para 28 de fevereiro.",
+    "quem": "Empresas do regime regular da CBS com mercadorias ou insumos em estoque.",
+    "fazer": "Programar a contagem e separar as notas de compra.",
+    "prazo": "28/02/2027: posição do estoque. 31/08/2027: fim do prazo para apurar o crédito."
+   },
+   "entenda": [
+    "O crédito evita que a mercadoria comprada com PIS e Cofins embutidos pague também a CBS cheia na venda.",
+    "Entram os bens novos comprados no País ou importados, para revenda ou produção, em três casos: empresa do regime cumulativo de PIS e Cofins, produto com substituição tributária ou cobrança concentrada, e estoque com restrição parcial de crédito.",
+    "Não entram: itens comprados com alíquota zero, isenção ou suspensão, bens de uso pessoal, máquinas e imóveis.",
+    "Exceção explicada pela Receita: o produto de cobrança concentrada comprado de revendedor pode entrar, mesmo que a revenda tenha alíquota zero.",
+    "Como era: estoque de 31 de dezembro de 2026 e crédito até 30 de junho. Como fica: estoque de 28 de fevereiro e crédito até 31 de agosto.",
+    "O crédito é de 9,25% do valor do estoque comprado no País. No importado, é o PIS e a Cofins pagos na importação. O uso é em 12 parcelas mensais iguais, só para abater a CBS.",
+    "Exemplo: estoque de R$ 100 mil que atende às regras gera R$ 9.250,00 de crédito.",
+    "Mercadoria em trânsito pode entrar, se a compra estiver concluída e registrada na contabilidade até 28 de fevereiro.",
+    "Para a contabilidade: o Livro de Inventário deve trazer quantidade, valor e classificação fiscal de cada item, com a memória de cálculo."
+   ],
+   "jaVale": [
+    "A regra do crédito, prevista na lei."
+   ],
+   "depende": [
+    "O início em 1º de março vem de decisão que ainda será julgada no Plenário do STF.",
+    "A lei e o decreto ainda trazem as datas antigas. A mudança para 28 de fevereiro e 31 de agosto está no Perguntas e Respostas da Receita."
+   ],
+   "oQueFazer": [
+    "Guarde o inventário de 31 de dezembro, data que continua escrita no decreto.",
+    "Programe nova contagem para 28 de fevereiro, um domingo.",
+    "Separe o estoque nacional do importado.",
+    "Confirme com o escritório quais produtos dão direito ao crédito."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, art. 381",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Define quem tem direito, o percentual e a forma de uso."
+    },
+    {
+     "texto": "Decreto nº 12.955/2026, arts. 605 a 611",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+     "detalhe": "Trata da contagem, do valor do estoque e do registro no inventário."
+    }
+   ],
+   "baseNota": "O Perguntas e Respostas orienta, mas não é norma. Os arts. 605 a 607 do decreto foram conferidos pelo que a Receita cita nesse documento.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Perguntas e respostas sobre a transição, questões 1 a 3 (PDF)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria/PerguntaseRespostasRTCSutri20261230.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "reforma-datas-ato-30",
+   "titulo": "Reforma: CNPJ de pessoa física passa a ser obrigatório em 1º de março",
+   "resumo": "Um novo ato ajusta datas ao adiamento da cobrança. As demais obrigações acessórias mantêm os prazos próprios.",
+   "categorias": [
+    "reforma",
+    "irpf"
+   ],
+   "perfis": [
+    "empresario",
+    "pessoa"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "O ato vale enquanto durar a decisão do STF que adiou a cobrança.",
+   "publicado": "2026-12-31",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "Datas de 31 de dezembro e 1º de janeiro passaram para 28 de fevereiro e 1º de março em várias regras.",
+    "quem": "Pessoa física que vai pagar CBS e IBS, setor de imóveis, seguradoras e quem compra carro com isenção por deficiência ou autismo.",
+    "fazer": "Conferir se o seu caso está na lista e manter as notas em dia.",
+    "prazo": "1º/03/2027: CNPJ obrigatório para pessoa física contribuinte."
+   },
+   "entenda": [
+    "Como era: as regras usavam 31 de dezembro de 2026 e 1º de janeiro de 2027. Como fica: usam 28 de fevereiro e 1º de março de 2027.",
+    "A mudança alcança a estimativa do valor de mercado de imóveis, o recálculo em incorporações e loteamentos, o laudo para compra de automóvel com alíquota zero e a base de cálculo de seguros.",
+    "Imóveis: para comprovar o valor de mercado por comparação, contam as vendas de 1º de setembro de 2026 a 28 de fevereiro de 2027.",
+    "O saldo de CBS e IBS a recuperar apurado em 28 de fevereiro não passa para março e não é devolvido.",
+    "As obrigações acessórias, como a emissão de notas, não foram adiadas por este ato.",
+    "Para a contabilidade: não leve saldo de fevereiro para a apuração de março e revise o calendário de clientes com imóveis."
+   ],
+   "jaVale": [
+    "As novas datas, desde a publicação do ato.",
+    "As obrigações acessórias nas datas de cada norma."
+   ],
+   "depende": [
+    "O julgamento no Plenário do STF. Se a decisão perder efeito, este ato deixa de ser aplicado."
+   ],
+   "oQueFazer": [
+    "Pessoa física: veja se você precisa do CNPJ antes de março.",
+    "Imóveis: separe as avaliações e as vendas usadas na comparação.",
+    "Empresas: continue emitindo as notas com CBS e IBS, se já for obrigada."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026, arts. 2º a 8º",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+     "detalhe": "Ajusta as datas e cita o Decreto nº 12.955/2026 e a Resolução CGIBS nº 6/2026."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal e Comitê Gestor do IBS",
+    "titulo": "Ato Conjunto nº 30/2026 (PDF)",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "split-payment-opcional",
+   "titulo": "Split payment será opcional e só entre empresas",
+   "resumo": "O recolhimento de CBS e IBS no momento do pagamento começa aos poucos em 2027, sem venda ao consumidor.",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Publicada com vigência futura",
+   "situacaoNota": "Implantação gradual em 2027, com conclusão prevista para 2028.",
+   "publicado": "2026-12-30",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "A Receita e o Comitê Gestor informaram como será o começo do split payment.",
+    "quem": "Empresas que compram e vendem para outras empresas.",
+    "fazer": "Acompanhar quando o seu banco vai oferecer o serviço.",
+    "prazo": "2º semestre de 2027: previsão para os principais bancos."
+   },
+   "entenda": [
+    "No split payment, o valor de CBS e IBS é separado e recolhido na hora em que o pagamento é feito.",
+    "Como era: o recolhimento é feito pela empresa, por guia. Como fica: a empresa poderá escolher o split payment nas operações com outras empresas. As demais formas de pagamento continuam.",
+    "O split payment não cria tributo, não aumenta a carga e não tem taxa cobrada pelo governo.",
+    "Ele não muda o início da cobrança de CBS e IBS, em 1º de março.",
+    "Efeito no caixa: quem usar recebe a venda já sem o valor dos tributos.",
+    "Para a contabilidade: o crédito do comprador depende de o tributo ter sido pago, por qualquer das formas previstas na lei. Vale acompanhar o pagamento feito pelo fornecedor."
+   ],
+   "jaVale": [
+    "A previsão do split payment na lei."
+   ],
+   "depende": [
+    "A data em que cada banco vai oferecer o serviço."
+   ],
+   "oQueFazer": [
+    "Pergunte ao banco e ao fornecedor do sistema qual é o plano deles.",
+    "Simule o caixa sem o valor de CBS e IBS das vendas.",
+    "Não mude contratos agora só por causa do split payment."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, arts. 27 e 47",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Tratam das formas de pagar CBS e IBS e do direito ao crédito."
+    }
+   ],
+   "baseNota": "O calendário está em comunicado oficial, que informa uma previsão e não é norma.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal e Comitê Gestor do IBS",
+    "titulo": "Comunicado conjunto sobre o split payment",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "combustiveis-janeiro-2027",
+   "titulo": "Combustíveis: imposto menor na gasolina e no etanol vai até 31 de janeiro",
+   "resumo": "Postos e distribuidoras também têm nova regra para informar o volume na nota, sempre a 20 °C.",
+   "categorias": [
+    "tributos",
+    "reforma"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "A redução vale até 31/01/2027. A regra do volume vale desde 1º/01/2027.",
+   "publicado": "2026-12-31",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "Saíram o prazo da redução de tributos e a regra de conversão do volume.",
+    "quem": "Postos, distribuidoras e transportadores revendedores.",
+    "fazer": "Conferir o sistema de notas e acompanhar o fim da redução.",
+    "prazo": "31/01/2027: fim da redução."
+   },
+   "entenda": [
+    "Gasolina, exceto a de aviação: em janeiro, PIS e Cofins somam R$ 100,02 por metro cúbico, cerca de R$ 0,10 por litro. A Cide fica em zero.",
+    "Etanol hidratado: PIS e Cofins ficam em zero.",
+    "Como era: a Cide zero e o benefício do etanol já valiam desde 10 de outubro de 2026. Como fica: seguem até 31 de janeiro de 2027.",
+    "Volume: o combustível aumenta ou diminui com a temperatura. Para CBS e IBS, a base de cálculo usa o volume convertido a 20 °C.",
+    "Distribuidoras e transportadores revendedores que vendem à temperatura ambiente também informam o volume a 20 °C. No posto, a conversão usa o fator do estado, quando a informação for exigida.",
+    "O aumento de volume causado só pela temperatura, dentro do limite do estado, não é nova venda. A perda dentro do limite não gera crédito.",
+    "Para a contabilidade: diferença de estoque acima do limite pode ser tratada como venda sem nota."
+   ],
+   "jaVale": [
+    "A redução de tributos em janeiro.",
+    "A conversão do volume a 20 °C, para fatos desde 1º de janeiro."
+   ],
+   "depende": [
+    "A continuação da redução depois de 31 de janeiro, que exige nova norma.",
+    "Para o IBS, a base em volume só vale quando começarem as alíquotas próprias dos combustíveis."
+   ],
+   "oQueFazer": [
+    "Confirme com o fornecedor do sistema se a nota traz os campos de volume a 20 °C.",
+    "Guarde os registros de temperatura e de medição.",
+    "Não conte com a redução em fevereiro ao formar preço."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Decreto nº 13.226, de 30/12/2026, arts. 1º a 4º",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm",
+     "detalhe": "Reduz PIS, Cofins e Cide da gasolina e prorroga o benefício do etanol."
+    },
+    {
+     "texto": "Decreto nº 13.134/2026, art. 2º",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13134.htm",
+     "detalhe": "Fixa em zero PIS e Cofins do etanol hidratado."
+    },
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 31, de 30/12/2026, arts. 3º a 10",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf",
+     "detalhe": "Define a conversão do volume a 20 °C."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Presidência da República",
+    "titulo": "Decreto nº 13.226/2026 (DOU de 31/12/2026)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
    },
    "uf": null,
    "municipio": null
@@ -1342,7 +1743,7 @@
   },
   {
    "id": "salario-minimo-2027",
-   "titulo": "Salário mínimo passa a R$ 1.743,00 em 1º de janeiro",
+   "titulo": "Salário mínimo é de R$ 1.743,00 desde 1º de janeiro",
    "resumo": "O dia vale R$ 58,10. A hora muda duas vezes em 2027, por causa da redução da jornada.",
    "categorias": [
     "trabalho",
@@ -1354,19 +1755,19 @@
     "funcionario",
     "pessoa"
    ],
-   "situacao": "Publicada com vigência futura",
-   "situacaoNota": "Vale a partir de 1º/01/2027.",
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale desde 1º/01/2027.",
    "publicado": "2026-12-23",
    "verificado": "2026-12-29",
    "emDezSegundos": {
-    "mudou": "O salário mínimo sobe para R$ 1.743,00 por mês.",
+    "mudou": "O salário mínimo subiu para R$ 1.743,00 por mês.",
     "quem": "Quem recebe ou paga o mínimo, aposentados e o MEI.",
     "fazer": "Empresas: atualizar a folha de janeiro. Trabalhadores: conferir o holerite.",
-    "prazo": "Vale a partir de 1º/01/2027."
+    "prazo": "Vale desde 1º/01/2027."
    },
    "entenda": [
-    "O valor por dia passa a R$ 58,10.",
-    "A hora vale R$ 8,30 a partir de 1º de janeiro, com divisor 210, e R$ 8,72 a partir de 16 de dezembro de 2027, com divisor 200. O divisor é o número de horas usado para transformar o salário do mês em valor por hora."
+    "O valor por dia é de R$ 58,10.",
+    "A hora vale R$ 8,30 desde 1º de janeiro, com divisor 210, e R$ 8,72 a partir de 16 de dezembro de 2027, com divisor 200. O divisor é o número de horas usado para transformar o salário do mês em valor por hora."
    ],
    "jaVale": [],
    "depende": [],
@@ -1394,7 +1795,7 @@
   },
   {
    "id": "licenca-paternidade-10-dias",
-   "titulo": "Licença-paternidade passa a 10 dias em 1º de janeiro",
+   "titulo": "Licença-paternidade é de 10 dias desde 1º de janeiro",
    "resumo": "A empresa paga o salário do período e depois é reembolsada. MEI e autônomo pedem direto ao INSS.",
    "categorias": [
     "trabalho"
@@ -1405,15 +1806,15 @@
     "funcionario",
     "pessoa"
    ],
-   "situacao": "Publicada com vigência futura",
-   "situacaoNota": "Vale a partir de 1º/01/2027.",
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale desde 1º/01/2027.",
    "publicado": "2026-12-23",
    "verificado": "2026-12-30",
    "emDezSegundos": {
-    "mudou": "A licença-paternidade passa a 10 dias, e nasce o salário-paternidade.",
+    "mudou": "A licença-paternidade passou a 10 dias, e nasceu o salário-paternidade.",
     "quem": "Pais com carteira assinada, domésticos, MEI, autônomos e outros segurados do INSS. Vale também para adoção.",
     "fazer": "Empregado: avisar a empresa com 30 dias de antecedência. Empresa: ajustar a folha.",
-    "prazo": "Vale a partir de 1º/01/2027."
+    "prazo": "Vale desde 1º/01/2027."
    },
    "entenda": [
     "O prazo cresce aos poucos: 10 dias em 2027, 15 em 2028 e 20 em 2029. Os 20 dias dependem do cumprimento da meta fiscal do governo.",
@@ -1461,15 +1862,15 @@
    "perfis": [
     "empresario"
    ],
-   "situacao": "Publicada com vigência futura",
-   "situacaoNota": "IRPJ a partir de 1º/01/2027. CSLL a partir de 1º/03/2027.",
+   "situacao": "Em vigor",
+   "situacaoNota": "IRPJ desde 1º/01/2027. CSLL a partir de 1º/03/2027.",
    "publicado": "2026-11-24",
    "verificado": "2026-12-30",
    "emDezSegundos": {
     "mudou": "O acréscimo na base do lucro presumido sobe de 10% para 20%.",
     "quem": "Empresas do lucro presumido com receita acima de R$ 5 milhões por ano.",
     "fazer": "Projetar a receita de 2027 e comparar os regimes de tributação.",
-    "prazo": "1º/01/2027 para o IRPJ e 1º/03/2027 para a CSLL."
+    "prazo": "Desde 1º/01/2027 para o IRPJ. A partir de 1º/03/2027 para a CSLL."
    },
    "entenda": [
     "No lucro presumido, o imposto é calculado sobre uma porcentagem da receita. Na parcela acima do limite, essa porcentagem fica 20% maior.",
@@ -1512,6 +1913,72 @@
    "municipio": null
   },
   {
+   "id": "beneficiario-final-ebef",
+   "titulo": "Beneficiário final: empresas com receita acima de R$ 78 milhões entram na regra em 2027",
+   "resumo": "A empresa informa à Receita quem são as pessoas que a controlam de fato. Quem não informa pode ter o CNPJ suspenso.",
+   "categorias": [
+    "empresas",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "A segunda leva de empresas entrou em 1º/01/2027. A terceira entra em 1º/01/2028.",
+   "publicado": "2025-10-31",
+   "verificado": "2026-12-31",
+   "emDezSegundos": {
+    "mudou": "A informação passou a ser feita em um formulário próprio, o e-BEF, e a lista de obrigados cresce a cada ano.",
+    "quem": "Desde 2026, entre outras, as limitadas que têm outra empresa como sócia. Desde 1º/01/2027, as sociedades com receita acima de R$ 78 milhões.",
+    "fazer": "Confirmar com o escritório se a empresa é obrigada e se já enviou o formulário.",
+    "prazo": "30 dias após a inscrição, a mudança ou o fim da dispensa. Sem mudança, até 31/12/2027."
+   },
+   "entenda": [
+    "Beneficiário final é a pessoa física que, no fim da cadeia, controla a empresa ou tem influência significativa nela.",
+    "Como era: a informação fazia parte do cadastro do CNPJ. Como fica: ela vai no e-BEF, no Portal de Serviços da Receita, com conta gov.br prata ou ouro.",
+    "Desde 2026: a limitada com pessoa jurídica no quadro de sócios é obrigada, com qualquer faturamento.",
+    "Desde 1º de janeiro de 2027: sociedades simples e limitadas com receita acima de R$ 78 milhões no ano anterior. A partir de 1º de janeiro de 2028: acima de R$ 4,8 milhões.",
+    "Há dispensa para MEI, empresário individual e sociedade unipessoal, entre outros. A dispensa não precisa ser declarada, mas os documentos devem ser guardados.",
+    "Os prazos: 30 dias após a inscrição no CNPJ, a mudança de beneficiário ou o fim da dispensa. Se nada disso ocorrer no ano, o envio é feito até o último dia do ano.",
+    "Para a contabilidade: revise o quadro de sócios de cada cliente. Uma sócia pessoa jurídica muda a obrigação, mesmo em empresa pequena."
+   ],
+   "jaVale": [
+    "A obrigação das limitadas com sócia pessoa jurídica.",
+    "A obrigação das sociedades com receita acima de R$ 78 milhões.",
+    "A suspensão do CNPJ de quem não informa, depois de intimação com 30 dias para regularizar. O CNPJ suspenso impede operações bancárias. O atraso também gera multa."
+   ],
+   "depende": [
+    "O manual não traz uma data própria para o primeiro envio de quem entra em 2027. A regra geral dá 30 dias a quem deixa de ser dispensado."
+   ],
+   "oQueFazer": [
+    "Veja se há outra empresa entre os sócios.",
+    "Confira se a receita de 2026 passou de R$ 78 milhões.",
+    "Se a empresa já era obrigada em 2026 e não enviou, o prazo passou: regularize antes de receber a intimação.",
+    "Separe os documentos que mostram quem controla a empresa."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Instrução Normativa RFB nº 2.119, de 06/12/2022, arts. 53 a 56",
+     "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00002290&orgao=RFB%2FMF&seqAto=000&tipo=INM&valorAno=2025",
+     "detalhe": "Quem informa, prazos e sanções, na redação dada pela IN RFB nº 2.290/2025."
+    },
+    {
+     "texto": "Instrução Normativa RFB nº 2.290, de 30/10/2025, art. 5º e Anexo Único",
+     "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00002290&orgao=RFB%2FMF&seqAto=000&tipo=INM&valorAno=2025",
+     "detalhe": "Início da obrigação e etapas de 2027 e 2028."
+    }
+   ],
+   "baseNota": "O texto foi conferido na base de legislação da ANTT, órgão federal, e no manual da Receita. O valor da multa não aparece nesses documentos.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Manual do e-BEF",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-e-BEF/manual_ebef_v02_rev060426.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
    "id": "dirbi-novos-beneficios-2027",
    "titulo": "Declaração de benefícios fiscais, a Dirbi, ganha 38 itens em janeiro",
    "resumo": "Empresas que usam incentivos precisam conferir a nova lista, que passa a incluir a CBS.",
@@ -1522,8 +1989,8 @@
    "perfis": [
     "empresario"
    ],
-   "situacao": "Publicada com vigência futura",
-   "situacaoNota": "Os itens novos valem a partir dos benefícios usados em janeiro de 2027.",
+   "situacao": "Em vigor",
+   "situacaoNota": "Os itens novos valem para os benefícios usados desde janeiro de 2027.",
    "publicado": "2026-12-17",
    "verificado": "2026-12-31",
    "emDezSegundos": {
@@ -1575,14 +2042,14 @@
     "pessoa"
    ],
    "situacao": "Publicada com vigência futura",
-   "situacaoNota": "A cobrança começa em 1º/03/2027.",
+   "situacaoNota": "A cobrança e a obrigação do CNPJ começam em 1º/03/2027.",
    "publicado": "2026-12-24",
-   "verificado": "2026-12-30",
+   "verificado": "2027-01-01",
    "emDezSegundos": {
     "mudou": "A pessoa física com muitos aluguéis passa a ser contribuinte e precisa de CNPJ cadastral.",
     "quem": "Quem alugou quatro imóveis ou mais e passou do limite de receita em 2026.",
     "fazer": "Somar os aluguéis de 2026 e contar os imóveis alugados.",
-    "prazo": "28/02/2027: regularizar o cadastro sem penalidade."
+    "prazo": "1º/03/2027: CNPJ obrigatório. Até 28/02, o cadastro é feito sem penalidade."
    },
    "entenda": [
     "As duas condições precisam acontecer juntas: quatro imóveis ou mais alugados e receita de aluguéis acima do limite. O valor é corrigido pela inflação, e R$ 260,5 mil é a referência de outubro de 2026.",
@@ -1607,6 +2074,11 @@
      "texto": "Lei Complementar nº 214, de 16/01/2025, art. 251, §§ 1º e 2º",
      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
      "detalhe": "Define quando o aluguel de pessoa física paga CBS e IBS."
+    },
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026, art. 6º",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+     "detalhe": "Passa a obrigação do CNPJ para 1º de março de 2027."
     }
    ],
    "baseNota": "O valor do limite vem da cartilha da Receita Federal. O valor oficial atualizado é divulgado pela Receita e pelo Comitê Gestor.",
@@ -1871,7 +2343,7 @@
   },
   {
    "id": "mei-limite-110-mil",
-   "titulo": "MEI poderá faturar até R$ 110 mil em 2027 e ter dois empregados",
+   "titulo": "MEI pode faturar até R$ 110 mil em 2027 e ter dois empregados",
    "resumo": "O perdão das dívidas de INSS do MEI com a União será automático, mas o atraso das próximas guias pode cancelar o benefício.",
    "categorias": [
     "mei"
@@ -1879,15 +2351,15 @@
    "perfis": [
     "mei"
    ],
-   "situacao": "Publicada com vigência futura",
-   "situacaoNota": "Efeitos a partir de 1º/01/2027. O limite de R$ 140 mil vale a partir de 2028.",
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale desde 1º/01/2027. O limite de R$ 140 mil vale a partir de 2028.",
    "publicado": "2026-10-21",
    "verificado": "2026-12-31",
    "emDezSegundos": {
-    "mudou": "O limite anual sobe de R$ 81 mil para R$ 110 mil, e o MEI pode ter dois empregados.",
+    "mudou": "O limite anual subiu de R$ 81 mil para R$ 110 mil, e o MEI pode ter dois empregados.",
     "quem": "Quem é MEI, quem está perto do limite e quem deve guias antigas.",
     "fazer": "Somar o faturamento de 2026 e pagar em dia as próximas guias.",
-    "prazo": "1º/01/2027: novo limite."
+    "prazo": "Novo limite desde 1º/01/2027."
    },
    "entenda": [
     "Quem abrir o MEI durante 2027 usa R$ 9.166,67 por mês de atividade.",
@@ -1900,7 +2372,7 @@
    "jaVale": [],
    "depende": [],
    "oQueFazer": [
-    "Some o faturamento de 2026. O limite deste ano ainda é de R$ 81 mil.",
+    "Some o faturamento de 2026. O limite daquele ano era de R$ 81 mil.",
     "Pague em dia as próximas guias, inclusive a de 20 de janeiro.",
     "A partir de 10 de janeiro, confira no portal Regularize se a dívida foi baixada.",
     "Se discute a dívida na Justiça, procure orientação: a baixa depende de pedido e de desistência da ação."
@@ -2053,7 +2525,7 @@
   },
   {
    "id": "lci-lca-imposto-5",
-   "titulo": "LCI, LCA e outros títulos passam a ter 5% de Imposto de Renda em 2027",
+   "titulo": "LCI, LCA e outros títulos têm 5% de Imposto de Renda desde 1º de janeiro",
    "resumo": "O imposto vale para títulos novos. O que foi emitido e pago até 31 de dezembro de 2026 segue a regra antiga.",
    "categorias": [
     "irpf",
@@ -2064,15 +2536,15 @@
     "empresario",
     "funcionario"
    ],
-   "situacao": "Publicada com vigência futura",
-   "situacaoNota": "Efeitos a partir de 1º/01/2027.",
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale desde 1º/01/2027.",
    "publicado": "2026-12-16",
    "verificado": "2026-12-31",
    "emDezSegundos": {
-    "mudou": "O rendimento de LCI, LCA, CRI, CRA e LIG passa a ter desconto de 5% de Imposto de Renda.",
+    "mudou": "O rendimento de LCI, LCA, CRI, CRA e LIG passou a ter desconto de 5% de Imposto de Renda.",
     "quem": "Pessoas físicas que investem nesses títulos e cotistas de fundos imobiliários e Fiagros que aplicam neles.",
     "fazer": "Conferir no extrato a data de emissão de cada título.",
-    "prazo": "1º/01/2027: começo da nova regra."
+    "prazo": "Vale desde 1º/01/2027."
    },
    "entenda": [
     "Como era: a pessoa física não pagava Imposto de Renda sobre o rendimento desses títulos. Como fica: há retenção de 5% sobre o rendimento, e não sobre o valor aplicado.",
@@ -2302,53 +2774,6 @@
     "orgao": "Secretaria da Fazenda e Planejamento de São Paulo",
     "titulo": "Calendário do IPVA 2027",
     "url": "https://www.sfp.sp.gov.br/sefaz/noticias/calendarioipva"
-   },
-   "uf": "SP",
-   "municipio": null
-  },
-  {
-   "id": "cadin-isencao-ipva-sp",
-   "titulo": "Isenção de IPVA em São Paulo: dívida no Cadin deve ser resolvida até 31 de dezembro",
-   "resumo": "Quem tem isenção e está com débito vencido no Cadin Estadual pode perder o benefício em 2027.",
-   "categorias": [
-    "cidade",
-    "tributos"
-   ],
-   "perfis": [
-    "pessoa",
-    "empresario"
-   ],
-   "situacao": "Em vigor",
-   "situacaoNota": "",
-   "publicado": "2026-12-22",
-   "verificado": "2026-12-31",
-   "emDezSegundos": {
-    "mudou": "A regra não mudou. A Secretaria da Fazenda lembrou o prazo para manter a isenção de 2027.",
-    "quem": "Pessoas com deficiência, taxistas, mototaxistas, transporte escolar, ônibus e micro-ônibus que já têm isenção.",
-    "fazer": "Consultar o Cadin Estadual e quitar o que estiver vencido.",
-    "prazo": "31/12/2026."
-   },
-   "entenda": [
-    "O Cadin Estadual é a lista de quem tem dívida vencida com o estado de São Paulo.",
-    "A isenção não é permanente. Ela depende, entre outros requisitos, de não haver débito vencido nessa lista.",
-    "Quem perder a isenção recebe a cobrança do IPVA de 2027.",
-    "Depois do prazo ainda há dois caminhos: contestar por escrito no Sipet ou quitar o débito e fazer um novo pedido de isenção no Sivei.",
-    "Para a contabilidade: confira também as empresas de transporte escolar e de transporte público com veículos isentos."
-   ],
-   "jaVale": [],
-   "depende": [],
-   "oQueFazer": [
-    "Consulte o Cadin Estadual com o CPF ou o CNPJ do dono do veículo.",
-    "Pague o débito e guarde o comprovante.",
-    "Se receber a cobrança do IPVA, procure o escritório antes de pagar ou contestar."
-   ],
-   "baseLegal": [],
-   "baseNota": "A Secretaria cita a legislação paulista, sem informar o número da norma.",
-   "apoio": [],
-   "fonte": {
-    "orgao": "Secretaria da Fazenda e Planejamento de São Paulo",
-    "titulo": "Cadin e isenção do IPVA 2027",
-    "url": "https://www.sfp.sp.gov.br/sefaz/noticias/contribuintes_tem_ate_31_de_dezembro_para_regularizar_pendencias_no_cadin_e_manter_isencao_do_ipva_2027."
    },
    "uf": "SP",
    "municipio": null
