@@ -1,5 +1,50 @@
 # Registro de atualizações
 
+## 01/01/2027, segunda atualização (12:17)
+
+- Varredura de 01/01/2027, às 12:08, aprovada no mesmo dia: 4 notícias novas e 3 prazos novos.
+- Nenhuma notícia foi retirada ou alterada.
+
+### Notícias novas
+
+- **Bancos, planos de saúde e planos funerários têm declaração da Reforma já em janeiro**
+  - Fonte: Comitê Gestor do IBS, https://cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1
+  - Base legal: Ato Conjunto RFB/CGIBS nº 12, de 09/12/2026, arts. 163 a 166, 174 e 175. A versão 1.4.1 da documentação foi aprovada pelo Ato Técnico Conjunto nº 18, de 23/12/2026, citado pelo Comitê Gestor. Não conferimos o texto desse ato. A página do Comitê não trata de multa.
+- **Compra de recicláveis de catadores e cooperativas dá crédito maior de CBS**
+  - Fonte: Presidência da República, https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm
+  - Base legal: Lei Complementar nº 242, de 18/12/2026, arts. 3º e 8º; Lei Complementar nº 214, de 16/01/2025, arts. 170 e 170-A.
+- **Verba de projeto cultural incentivado deixa de contar como receita**
+  - Fonte: Presidência da República, https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm
+  - Base legal: Lei Complementar nº 242, de 18/12/2026, arts. 2º e 8º.
+- **Novo comitê vai unificar a interpretação de CBS e IBS**
+  - Fonte: Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais
+  - Base legal: Lei Complementar nº 214, de 16/01/2025, arts. 318 a 323. Os artigos e a Resolução CHAT nº 1/2026, publicada em 30/12/2026, são citados na notícia oficial da Receita. Não conferimos o texto da resolução.
+
+### Agenda
+
+- Entraram: DeRE em 10/01, 14/01 e 06/02/2027.
+
+### A retirar na próxima atualização
+
+- Aviso de fechamento da Prefeitura de Marília, a partir de 04/01/2027.
+- Parada do Receitanet, depois das 8h de 04/01/2027.
+
+### Pendente de confirmação
+
+- Retenção na fonte entre empresas: a Instrução Normativa RFB nº 2.356, de 15/12/2026, foi lida na base da ANTT e traz início em 1º/01/2027. Sites privados informam que a Instrução Normativa RFB nº 2.359, de 30/12/2026, mudou o início para 1º/03/2027. O texto da nº 2.359 não abriu. Não foi publicada.
+  - https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409
+- Instrução Normativa RFB nº 2.360, de 30/12/2026: sites privados indicam regra própria para o lucro presumido no 1º trimestre de 2027. Se confirmada, rever lucro-presumido-2027.
+  - https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.360-de-30-de-dezembro-de-2026-753682761
+- Mês do acerto do regime de caixa no Simples: uma cópia privada da Resolução CGSN nº 196/2026 (art. 144-C) indica dezembro de 2026. O Perguntas e Respostas da Receita indica fevereiro de 2027. Consultar a Receita antes de 20/01/2027.
+- Pedido de Fenacon e CFC sobre o regime de caixa: sem resposta localizada.
+- Portarias Conjuntas MF/CGIBS nº 16 e nº 17/2026 (crédito nas compras de transportador autônomo e de produtor rural): constam da lista oficial, mas os arquivos não abriram.
+- Portaria Conjunta MF/CGIBS nº 20, de 31/12/2026 (medicamentos com alíquota zero): localizada só em site privado.
+- Instruções Normativas RFB nº 2.349, nº 2.353 e nº 2.357/2026 e Resolução CGSN nº 200/2026: textos oficiais não abriram.
+- São Paulo: Decreto nº 71.135, de 23/12/2026, e Comunicado DICAR nº 89/2026 (UFESP de 2027): textos oficiais não abriram.
+- Continuam da atualização anterior: datas do estoque para a CBS, retificação da Lei nº 15.588/2026, Portaria Conjunta RFB/PGFN nº 740/2026 e Portaria PGFN/MF nº 3.759/2026.
+- Ainda não localizados: Ato Conjunto RFB/CGIBS nº 34, Resolução CGSN nº 201, tabela do INSS de 2027, seguro-desemprego de 2027 e data do julgamento no STF.
+- Sem acesso em 01/01/2027, às 12:08: Diário Oficial da União, Confaz, Portal da NF-e, notícias do STF, Banco Central e Caixa.
+
 ## 01/01/2027 (09:44)
 
 - Varredura de 01/01/2027, às 06:12, aprovada no mesmo dia: 7 notícias novas, 4 notícias atualizadas, 6 notícias com situação revista e 1 notícia retirada.

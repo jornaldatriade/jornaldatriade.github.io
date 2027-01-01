@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T09:44:00-03:00",
+ "atualizadoEm": "2027-01-01T12:17:00-03:00",
  "manchete": "cbs-ibs-marco",
  "categorias": [
   [
@@ -272,6 +272,20 @@
     "inicio": true
    },
    {
+    "data": "2027-01-10",
+    "ate": null,
+    "titulo": "DeRE: meios de pagamento",
+    "texto": "Operações de 1º a 5 de janeiro. Cai em um domingo e não é prorrogado. Depois, há novos envios no mês.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null
+   },
+   {
     "data": "2027-01-11",
     "ate": "2027-01-22",
     "titulo": "IPVA de São Paulo",
@@ -318,6 +332,20 @@
     "uf": "SP",
     "municipio": "Ourinhos",
     "inicio": false
+   },
+   {
+    "data": "2027-01-14",
+    "ate": null,
+    "titulo": "DeRE: bancos, planos de saúde e outros",
+    "texto": "Operações de 1º a 7 de janeiro. Depois, há novos envios no mês.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null
    },
    {
     "data": "2027-01-15",
@@ -565,6 +593,20 @@
     "uf": null,
     "municipio": null,
     "inicio": true
+   },
+   {
+    "data": "2027-02-06",
+    "ate": null,
+    "titulo": "DeRE: seguros de ramos elementares",
+    "texto": "Operações de todo o mês de janeiro. Cai em um sábado e não é prorrogado.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal e CGIBS",
+    "url": "https://cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+    "perfis": [
+     "empresario"
+    ],
+    "uf": null,
+    "municipio": null
    },
    {
     "data": "2027-02-15",
@@ -975,6 +1017,73 @@
     "orgao": "Receita Federal",
     "titulo": "Parada programada do Receitanet",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "dere-prazos-janeiro",
+   "titulo": "Bancos, planos de saúde e planos funerários têm declaração da Reforma já em janeiro",
+   "resumo": "Os primeiros envios da DeRE vencem em 10 e 14 de janeiro. O prazo não muda quando cai em fim de semana.",
+   "categorias": [
+    "reforma",
+    "empresas"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "Os eventos das operações são recebidos desde 1º/01/2027.",
+   "publicado": "2026-12-31",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "A Declaração de Regimes Específicos, a DeRE, passou a receber os dados de cada operação.",
+    "quem": "Serviços financeiros, planos de saúde, planos funerários, planos de saúde animal e loterias.",
+    "fazer": "Confirmar se a empresa é obrigada e se o sistema já envia os eventos.",
+    "prazo": "10/01/2027 para meios de pagamento. 14/01/2027 para a maioria dos demais."
+   },
+   "entenda": [
+    "A DeRE é a declaração de CBS e IBS dos setores que têm regra própria de cálculo.",
+    "Como era: a declaração ainda não recebia os dados de cada operação. Como fica: desde 1º de janeiro, eles são enviados várias vezes por mês.",
+    "Meios de pagamento: as operações de 1º a 5 de janeiro vão até o dia 10, um domingo. Depois, há um envio a cada período de cerca de cinco dias.",
+    "Maioria dos demais eventos: as operações de 1º a 7 de janeiro vão até o dia 14. Depois, há um envio a cada período de até sete dias.",
+    "Seguros de ramos elementares e de pessoas sem cobertura por sobrevivência: todas as operações de janeiro vão até 6 de fevereiro, um sábado.",
+    "Estão dispensados o MEI e quem é só corretor de seguros ou só correspondente bancário. A empresa do Simples só entrega se escolheu pagar CBS e IBS pelo regime regular ou se passou do limite para pagar o IBS dentro do Simples.",
+    "Até 28 de fevereiro não há pagamento de CBS e IBS. Mesmo assim, a entrega da declaração não foi adiada.",
+    "Para a contabilidade: identifique os clientes desses setores pela atividade exercida e monte um calendário de envios, e não só um prazo mensal."
+   ],
+   "jaVale": [
+    "O envio dos eventos das operações, desde 1º de janeiro.",
+    "A contagem em dias corridos, sem prorrogação em dia não útil."
+   ],
+   "depende": [
+    "Se o sistema oficial ficar fora do ar no último dia, o prazo só é prorrogado quando a Receita e o Comitê Gestor reconhecem a falha."
+   ],
+   "oQueFazer": [
+    "Pergunte ao fornecedor do sistema se ele usa a versão 1.4.1 da documentação da DeRE.",
+    "Não deixe o primeiro envio para o domingo, dia 10.",
+    "Guarde o comprovante de cada envio.",
+    "Na dúvida sobre a obrigação, fale com o escritório."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Ato Conjunto RFB/CGIBS nº 12, de 09/12/2026, arts. 163 a 166, 174 e 175",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
+     "detalhe": "Define quem entrega, as dispensas e os prazos."
+    }
+   ],
+   "baseNota": "A versão 1.4.1 da documentação foi aprovada pelo Ato Técnico Conjunto nº 18, de 23/12/2026, citado pelo Comitê Gestor. Não conferimos o texto desse ato. A página do Comitê não trata de multa.",
+   "apoio": [
+    {
+     "texto": "Receita Federal: perguntas frequentes sobre a DeRE, com as dispensas",
+     "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/dere/dere",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Comitê Gestor do IBS",
+    "titulo": "DeRE recebe os eventos das operações em 1º de janeiro",
+    "url": "https://cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1"
    },
    "uf": null,
    "municipio": null
@@ -2285,6 +2394,188 @@
     "orgao": "Receita Federal",
     "titulo": "Orientação às empresas exportadoras",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "reciclaveis-credito-cbs",
+   "titulo": "Compra de recicláveis de catadores e cooperativas dá crédito maior de CBS",
+   "resumo": "O percentual sobe de 7% para 9,5% do valor da compra com nota. A cobrança da CBS começa em 1º de março.",
+   "categorias": [
+    "reforma",
+    "empresas"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "A lei vale desde 1º/01/2027. A cobrança da CBS começa em 1º/03/2027.",
+   "publicado": "2026-12-18",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "O crédito presumido de CBS nessas compras subiu de 7% para 9,5%.",
+    "quem": "Empresas do regime regular que compram resíduos de catadores, associações e cooperativas.",
+    "fazer": "Cadastrar os fornecedores e exigir documento fiscal em toda compra.",
+    "prazo": "1º/03/2027: início da cobrança da CBS."
+   },
+   "entenda": [
+    "Crédito presumido é um desconto calculado sobre o valor da compra, mesmo quando o vendedor não paga o imposto.",
+    "Como era: a lei previa 7% de crédito de CBS. Como fica: 9,5%, a partir de 2027.",
+    "Exemplo: uma compra de R$ 10 mil gera R$ 950 de crédito. Antes, seriam R$ 700.",
+    "No IBS, o crédito começa em 2029, com 1,7%, e sobe até 17% em 2033.",
+    "O vendedor precisa ser catador pessoa física, ou associação ou cooperativa formada só por catadores. O material deve ter destino ambiental adequado, como a reciclagem.",
+    "Não dão esse crédito: pneus, pilhas, baterias, eletroeletrônicos de uso doméstico, óleos lubrificantes, lâmpadas, embalagens de agrotóxicos, remédios domiciliares e sucata de cobre.",
+    "A lei também adia o recolhimento de CBS e IBS na venda e em serviços feitos por esses coletores, com condições.",
+    "Para a contabilidade: o crédito só abate CBS e IBS devidos e não é devolvido em dinheiro. Separe essas compras das demais sucatas."
+   ],
+   "jaVale": [
+    "A lei, desde 1º de janeiro."
+   ],
+   "depende": [
+    "O uso do crédito depende do início da cobrança, em 1º de março, data que o Plenário do STF ainda vai julgar."
+   ],
+   "oQueFazer": [
+    "Liste os fornecedores de recicláveis e confira quem se enquadra.",
+    "Exija documento fiscal com o valor da compra.",
+    "Ajuste o sistema para o percentual de 9,5%."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 242, de 18/12/2026, arts. 3º e 8º",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm",
+     "detalhe": "Muda os percentuais, cria o adiamento do recolhimento e fixa a vigência."
+    },
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, arts. 170 e 170-A",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Define quem vende, quem compra e quais materiais ficam de fora."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [
+    {
+     "texto": "Rádio Senado: como era e como fica o crédito",
+     "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/16/senado-aprova-incentivos-para-compra-de-reciclados-de-cooperativas-de-catadores",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Presidência da República",
+    "titulo": "Lei Complementar nº 242/2026 (DOU de 18/12/2026, edição extra)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "projetos-culturais-receita",
+   "titulo": "Verba de projeto cultural incentivado deixa de contar como receita",
+   "resumo": "Recursos da Lei Rouanet, da Ancine e de fomento à cultura saem do cálculo do Simples e do Imposto de Renda. O pagamento do próprio artista continua tributado.",
+   "categorias": [
+    "tributos",
+    "empresas",
+    "irpf"
+   ],
+   "perfis": [
+    "empresario",
+    "mei",
+    "pessoa"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "Vale desde 1º/01/2027.",
+   "publicado": "2026-12-18",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "A verba recebida para executar o projeto não entra mais na receita tributada.",
+    "quem": "Artistas, produtores e empresas com projetos culturais ou audiovisuais incentivados.",
+    "fazer": "Separar a verba do projeto do pagamento pessoal.",
+    "prazo": "Vale desde 1º/01/2027."
+   },
+   "entenda": [
+    "Como fica: a verba do projeto não entra na receita bruta do Simples e do MEI nem na base do Imposto de Renda e da CSLL.",
+    "A regra alcança os instrumentos de fomento à cultura previstos na lei, os projetos aprovados no Pronac, com doações, patrocínios ou recursos não reembolsáveis do Fundo Nacional da Cultura, e os projetos audiovisuais aprovados pela Ancine.",
+    "O rendimento da aplicação desse dinheiro também fica de fora, se permanecer na conta do projeto e for todo usado nele.",
+    "A parte que paga o trabalho do próprio artista ou proponente, inclusive sócios e dirigentes, continua tributada.",
+    "Exemplo: de uma verba de R$ 100 mil, com R$ 15 mil para o pagamento do próprio produtor, só os R$ 15 mil entram na receita.",
+    "Para a contabilidade: os gastos pagos com essa verba não podem ser deduzidos no lucro real, na CSLL e no Imposto de Renda da pessoa física. Controle cada projeto em contas separadas."
+   ],
+   "jaVale": [
+    "A exclusão da verba do projeto, desde 1º de janeiro.",
+    "A tributação normal do pagamento pessoal."
+   ],
+   "depende": [],
+   "oQueFazer": [
+    "Mantenha uma conta bancária só para o projeto.",
+    "Guarde o termo de aprovação, os contratos e os comprovantes.",
+    "Informe ao escritório quanto da verba paga o seu próprio trabalho."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 242, de 18/12/2026, arts. 2º e 8º",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm",
+     "detalhe": "Lista os recursos que ficam de fora, as condições e a vigência."
+    }
+   ],
+   "baseNota": "",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Presidência da República",
+    "titulo": "Lei Complementar nº 242/2026 (DOU de 18/12/2026, edição extra)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "comite-interpretacao-cbs-ibs",
+   "titulo": "Novo comitê vai unificar a interpretação de CBS e IBS",
+   "resumo": "As decisões valem para União, estados e municípios. A ideia é evitar respostas diferentes sobre a mesma regra.",
+   "categorias": [
+    "reforma"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "O comitê foi instalado em 28/12/2026. Suas decisões obrigam o Fisco depois de publicadas.",
+   "publicado": "2026-12-31",
+   "verificado": "2027-01-01",
+   "emDezSegundos": {
+    "mudou": "Um comitê nacional passa a definir como o Fisco interpreta as regras comuns de CBS e IBS.",
+    "quem": "Empresas que vão pagar CBS e IBS.",
+    "fazer": "Nada agora. Acompanhar as decisões publicadas.",
+    "prazo": "Sem prazo para o contribuinte."
+   },
+   "entenda": [
+    "A CBS é federal, e o IBS é de estados e municípios, mas os dois seguem muitas regras iguais.",
+    "Como era: não havia um órgão em funcionamento para unificar o entendimento. Como fica: o comitê reúne a Receita Federal e os Fiscos estaduais e municipais e decide por unanimidade dos presentes.",
+    "O contribuinte não pede diretamente ao comitê. Os pedidos cabem ao ministro da Fazenda, ao presidente do Comitê Gestor do IBS e a certas entidades.",
+    "O comitê não muda a lei e não julga processos.",
+    "Para a contabilidade: acompanhe as resoluções publicadas, porque elas vão orientar as respostas a consultas."
+   ],
+   "jaVale": [
+    "A instalação do comitê e o regimento interno."
+   ],
+   "depende": [
+    "As primeiras decisões sobre as regras de CBS e IBS."
+   ],
+   "oQueFazer": [
+    "Anote as dúvidas de interpretação da sua atividade e envie ao escritório."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, arts. 318 a 323",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "Prevê o comitê e suas atribuições."
+    }
+   ],
+   "baseNota": "Os artigos e a Resolução CHAT nº 1/2026, publicada em 30/12/2026, são citados na notícia oficial da Receita. Não conferimos o texto da resolução.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Receita Federal",
+    "titulo": "Comitê vai unificar a interpretação dos novos tributos",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais"
    },
    "uf": null,
    "municipio": null
