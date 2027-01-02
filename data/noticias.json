@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T12:17:00-03:00",
+ "atualizadoEm": "2027-01-02T09:30:00-03:00",
  "manchete": "cbs-ibs-marco",
  "categorias": [
   [
@@ -381,6 +381,21 @@
     "inicio": false
    },
    {
+    "data": "2027-01-15",
+    "ate": null,
+    "titulo": "INSS de quem paga por conta própria",
+    "texto": "Autônomo e facultativo: guia de dezembro ou do 4º trimestre.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-15-01-2027",
+    "perfis": [
+     "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
     "data": "2027-01-20",
     "ate": null,
     "titulo": "DAS do MEI",
@@ -558,6 +573,37 @@
      "empresario",
      "mei",
      "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-29",
+    "ate": null,
+    "titulo": "Carnê-leão",
+    "texto": "Imposto de renda sobre rendimentos de dezembro recebidos de pessoa física ou do exterior.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-29-01-2027",
+    "perfis": [
+     "pessoa"
+    ],
+    "uf": null,
+    "municipio": null,
+    "inicio": false
+   },
+   {
+    "data": "2027-01-29",
+    "ate": null,
+    "titulo": "Parcelamentos do Simples e do MEI",
+    "texto": "Parcela de janeiro.",
+    "esfera": "Federal",
+    "orgao": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-29-01-2027",
+    "perfis": [
+     "empresario",
+     "mei"
     ],
     "uf": null,
     "municipio": null,
@@ -1651,6 +1697,77 @@
     "orgao": "Receita Federal e Comitê Gestor do IBS",
     "titulo": "Ato Conjunto nº 29/2026",
     "url": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "medicamentos-aliquota-zero",
+   "titulo": "Sai a lista de remédios com CBS e IBS zerados",
+   "resumo": "São 875 itens, com princípio ativo, código fiscal e registro. Farmácias, distribuidoras e clínicas devem conferir o cadastro.",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "perfis": [
+    "empresario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "A lista vale desde 31/12/2026. A cobrança da CBS e das novas alíquotas do IBS só começa em 1º de março, data que ainda depende do STF.",
+   "publicado": "2026-12-31",
+   "verificado": "2027-01-02",
+   "emDezSegundos": {
+    "mudou": "Saiu a lista dos medicamentos que terão CBS e IBS zerados.",
+    "quem": "Farmácias, distribuidoras, clínicas, hospitais e outras empresas que vendem medicamentos.",
+    "fazer": "Comparar o cadastro de produtos com a lista, pelo registro e pelo código NCM.",
+    "prazo": "1º/03/2027: início da cobrança da CBS e das novas alíquotas do IBS."
+   },
+   "entenda": [
+    "Como era: a lei já previa alíquota zero para remédios de certas doenças, mas faltava a lista dos produtos.",
+    "Como fica: a lista tem 875 itens. Cada um traz o princípio ativo, a doença ou o programa, o código NCM e o número de registro.",
+    "Entram medicamentos para câncer, diabetes, doenças cardiovasculares, doenças raras, doenças negligenciadas, HIV/aids e outras infecções sexualmente transmissíveis, além dos ligados ao Farmácia Popular.",
+    "Remédio fora da lista não fica zerado só por ter nome ou uso parecido. Ele pode ter redução de 60% ou seguir outra regra da lei, como a das compras públicas e a de soros e vacinas.",
+    "Até 28 de fevereiro, PIS e Cofins seguem as regras atuais, e o destaque de CBS e IBS na nota é teste, sem pagamento.",
+    "A portaria trata de imposto, não de preço. Ela não garante remédio mais barato.",
+    "Para a contabilidade: revise a tributação item a item e guarde a versão da lista usada. A lei prevê uma nova divulgação a cada 120 dias."
+   ],
+   "jaVale": [
+    "A lista de 875 itens, desde 31 de dezembro de 2026.",
+    "PIS e Cofins pelas regras atuais, até 28 de fevereiro."
+   ],
+   "depende": [
+    "O julgamento do acordo no Plenário do STF, que pode mudar a data de 1º de março.",
+    "As próximas listas, que podem incluir ou retirar produtos."
+   ],
+   "oQueFazer": [
+    "Separe os medicamentos do cadastro com o código NCM e o número de registro.",
+    "Compare cada item com a lista oficial. Não use só o nome do produto.",
+    "Peça ao fornecedor do sistema a atualização da tributação antes de 1º de março.",
+    "Em caso de dúvida sobre um item, fale com o escritório."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Portaria Conjunta MF/CGIBS nº 20, de 31/12/2026, arts. 1º e 2º e Anexo Único",
+     "url": "https://cgibs.gov.br/upload/arquivos/202612/31221917-portaria-conjunta-mf-cgibs-n-20-261231-221317.pdf",
+     "detalhe": "Divulga a lista de medicamentos com alíquota zero."
+    },
+    {
+     "texto": "Lei Complementar nº 214, de 16/01/2025, arts. 133 e 146",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+     "detalhe": "O art. 146 traz a alíquota zero e a lista a cada 120 dias. O art. 133 traz a redução de 60% para os demais medicamentos."
+    },
+    {
+     "texto": "Decreto nº 12.955/2026, art. 222",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+     "detalhe": "Regulamenta a alíquota zero da CBS para medicamentos."
+    }
+   ],
+   "baseNota": "Para o IBS, a portaria cita a Resolução CGIBS nº 6/2026. Não conferimos o texto dessa resolução.",
+   "apoio": [],
+   "fonte": {
+    "orgao": "Ministério da Fazenda e Comitê Gestor do IBS",
+    "titulo": "Portaria Conjunta nº 20 e lista de medicamentos (PDF)",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/31221917-portaria-conjunta-mf-cgibs-n-20-261231-221317.pdf"
    },
    "uf": null,
    "municipio": null
@@ -2915,6 +3032,77 @@
     "orgao": "Ministério do Trabalho e Emprego",
     "titulo": "Abono Salarial 2027 começa a ser pago em 15 de fevereiro",
     "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores"
+   },
+   "uf": null,
+   "municipio": null
+  },
+  {
+   "id": "inss-biometria-cnh-titulo",
+   "titulo": "INSS: biometria da CNH e do título continua valendo",
+   "resumo": "O prazo acabaria em 31 de dezembro. A biometria coletada até 30 de junho de 2027 poderá ser usada até 30 de junho de 2028.",
+   "categorias": [
+    "irpf",
+    "trabalho"
+   ],
+   "perfis": [
+    "pessoa",
+    "funcionario"
+   ],
+   "situacao": "Em vigor",
+   "situacaoNota": "As novas regras valem desde 31/12/2026.",
+   "publicado": "2026-12-30",
+   "verificado": "2027-01-02",
+   "emDezSegundos": {
+    "mudou": "O governo ampliou o prazo para usar a biometria da CNH, do título de eleitor e da Polícia Federal.",
+    "quem": "Quem vai pedir aposentadoria, auxílio, pensão, seguro-desemprego ou abono salarial.",
+    "fazer": "Conferir se já tem biometria na CNH ou no título antes de fazer o pedido.",
+    "prazo": "30/06/2027: último dia para coletar a biometria nessas bases."
+   },
+   "entenda": [
+    "Como era: a biometria desses documentos seria aceita até 31 de dezembro de 2026.",
+    "Como fica: a biometria coletada até 30 de junho de 2027 vale até 30 de junho de 2028.",
+    "A partir de 1º de julho de 2027, novos cadastros devem ser feitos pela Carteira de Identidade Nacional, a CIN. A partir de 1º de julho de 2028, só a biometria da CIN será aceita, salvo os casos de dispensa.",
+    "Quem não tem biometria fica dispensado até 30 de junho de 2027 ao pedir salário-maternidade, salário-paternidade, afastamento da Lei Maria da Penha, benefício por incapacidade, pensão por morte ou seguro-desemprego. A dispensa também alcança quem cumpre os critérios do abono salarial.",
+    "Atenção: o pedido de aposentadoria continua exigindo biometria, como já ocorre desde 21 de novembro de 2025. O novo pedido de BPC também não entra nessa dispensa.",
+    "Há dispensa própria para quem tem mais de 80 anos, mora no exterior ou não pode se deslocar por mais de 30 dias por motivo de saúde, entre outros casos. É preciso comprovar.",
+    "Para a contabilidade e o DP: avise quem está perto de se aposentar e inclua a biometria na lista de documentos."
+   ],
+   "jaVale": [],
+   "depende": [],
+   "oQueFazer": [
+    "Veja se a sua CNH ou o seu título tem biometria cadastrada.",
+    "Se vai pedir aposentadoria, resolva isso antes de fazer o pedido.",
+    "Se puder, já emita a CIN. A primeira via em papel é gratuita. Leve a certidão de nascimento ou de casamento."
+   ],
+   "baseLegal": [
+    {
+     "texto": "Portaria Conjunta MGI/MDS/MPS nº 86/2026",
+     "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-amplia-prazos-para-exigencia-de-cadastro-biometrico-em-beneficios-sociais",
+     "detalhe": "Amplia a dispensa temporária de biometria. O link leva à notícia oficial."
+    },
+    {
+     "texto": "Portaria SGD/MGI nº 10.089/2026",
+     "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-amplia-prazos-para-exigencia-de-cadastro-biometrico-em-beneficios-sociais",
+     "detalhe": "Amplia o uso das biometrias da CNH, do título e da Polícia Federal. O link leva à notícia oficial."
+    }
+   ],
+   "baseNota": "O conteúdo foi conferido nas notícias oficiais, que não citam os artigos. Não conferimos o texto das portarias. A notícia do INSS resume o prazo como 30/06/2027. Usamos a explicação do Ministério da Gestão, que detalha as duas datas.",
+   "apoio": [
+    {
+     "texto": "Ministério da Previdência: benefícios sem exigência de biometria",
+     "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/varios-beneficios-do-inss-seguem-sem-a-exigencia-de-biometria-ate-30-de-junho-de-2027",
+     "detalhe": null
+    },
+    {
+     "texto": "INSS: prazo para usar CNH e título",
+     "url": "https://www.gov.br/inss/pt-br/noticias/prazo-para-usar-cnh-e-titulo-de-eleitor-para-pedir-beneficios-do-inss-e-ampliado-ate-final-de-junho-de-2027",
+     "detalhe": null
+    }
+   ],
+   "fonte": {
+    "orgao": "Ministério da Gestão e da Inovação em Serviços Públicos",
+    "titulo": "Prazos da biometria em benefícios sociais",
+    "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-amplia-prazos-para-exigencia-de-cadastro-biometrico-em-beneficios-sociais"
    },
    "uf": null,
    "municipio": null

@@ -1,5 +1,49 @@
 # Registro de atualizações
 
+## 02/01/2027 (09:30)
+
+- Varredura de 02/01/2027, às 06:09, aprovada no mesmo dia: 2 notícias novas e 3 prazos novos.
+- Nenhuma notícia foi retirada ou alterada.
+
+### Notícias novas
+
+- **Sai a lista de remédios com CBS e IBS zerados**
+  - Fonte: Ministério da Fazenda e Comitê Gestor do IBS, https://cgibs.gov.br/upload/arquivos/202612/31221917-portaria-conjunta-mf-cgibs-n-20-261231-221317.pdf
+  - Base legal: Portaria Conjunta MF/CGIBS nº 20, de 31/12/2026, arts. 1º e 2º e Anexo Único; Lei Complementar nº 214, de 16/01/2025, arts. 133 e 146; Decreto nº 12.955/2026, art. 222. A Resolução CGIBS nº 6/2026 é citada na portaria. Não conferimos o texto dela.
+- **INSS: biometria da CNH e do título continua valendo**
+  - Fonte: Ministério da Gestão, https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-amplia-prazos-para-exigencia-de-cadastro-biometrico-em-beneficios-sociais
+  - Base legal: Portaria Conjunta MGI/MDS/MPS nº 86/2026 e Portaria SGD/MGI nº 10.089/2026, citadas nas notícias oficiais. Não conferimos o texto das portarias. A notícia do INSS resume o prazo como 30/06/2027; foi usada a explicação do Ministério da Gestão.
+
+### Agenda
+
+- Entraram: INSS de quem paga por conta própria, em 15/01/2027; carnê-leão e parcelamentos do Simples e do MEI, em 29/01/2027.
+  - Fonte: Agenda Tributária da Receita Federal, https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-15-01-2027 e https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2027/Janeiro/dia-29-01-2027
+
+### A retirar na próxima atualização
+
+- Aviso de fechamento da Prefeitura de Marília, a partir de 04/01/2027.
+- Parada do Receitanet, depois das 8h de 04/01/2027.
+
+### Avaliado e não publicado
+
+- Portaria Conjunta MF/CGIBS nº 19, de 31/12/2026: redução de 60% da CBS e do IBS para 116 insumos de defensivos agrícolas. Interessa só a fabricantes.
+
+### Pendente de confirmação
+
+- Retenção na fonte entre empresas: sites privados informam que a Instrução Normativa RFB nº 2.359, de 30/12/2026, mudou o início de 1º/01 para 1º/03/2027. O texto oficial não abriu em nova tentativa, em 02/01/2027, às 09:24. Não foi publicada.
+  - https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409
+- Instrução Normativa RFB nº 2.360, de 30/12/2026: site privado indica acréscimo na CSLL do lucro presumido de 10% em janeiro e fevereiro e de 20% em março. O texto oficial não abriu. Se confirmada, rever lucro-presumido-2027.
+  - https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.360-de-30-de-dezembro-de-2026-753682761
+- Mês do acerto do regime de caixa no Simples: dezembro ou fevereiro. Consultar a Receita antes de 20/01/2027.
+- Pedido de Fenacon e CFC sobre o regime de caixa: sem resposta localizada.
+- Marília, Lei Complementar nº 1.049, de 11/12/2026: a página da Prefeitura indica que tributos fixos e multas passam a seguir a UFESP. O texto e a vigência não foram conferidos.
+  - https://www.marilia.sp.gov.br/portal/leis_decretos/61094
+- Portarias Conjuntas MF/CGIBS nº 16 e nº 17/2026 (crédito nas compras de transportador autônomo e de produtor rural): os arquivos não puderam ser lidos.
+- IPTU 2027 de São Paulo e de Araraquara: as páginas oficiais não abriram.
+- Continuam das atualizações anteriores: Instruções Normativas RFB nº 2.349, nº 2.353 e nº 2.357/2026, Resolução CGSN nº 200/2026, Decreto nº 71.135/2026 e Comunicado DICAR nº 89/2026 de São Paulo, datas do estoque para a CBS, retificação da Lei nº 15.588/2026, Portaria Conjunta RFB/PGFN nº 740/2026 e Portaria PGFN/MF nº 3.759/2026.
+- Ainda não localizados: Ato Conjunto RFB/CGIBS nº 34, Resolução CGSN nº 201, tabela do INSS de 2027, seguro-desemprego de 2027 e data do julgamento no STF.
+- Sem acesso em 02/01/2027, às 06:09: Diário Oficial da União, Confaz, Portal da NF-e e notícias do STF. Não consultados: Caixa, Soluções de Consulta Cosit e a maioria das prefeituras.
+
 ## 01/01/2027, segunda atualização (12:17)
 
 - Varredura de 01/01/2027, às 12:08, aprovada no mesmo dia: 4 notícias novas e 3 prazos novos.
